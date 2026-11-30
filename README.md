@@ -511,7 +511,7 @@ Treat named exploits, CVE numbers and affected-patch claims as unverified until 
 | **boot.img**       | Devices with kernel here; ramdisk location varies                 | Kernel, and sometimes generic ramdisk | Magisk if boot ramdisk is here; APatch patches this kernel image     |
 | **init\_boot.img** | Many devices launched with Android 13+; not every upgraded device | Generic ramdisk, not kernel           | Magisk where this partition exists and the device guide specifies it |
 
-**Important:** Follow the framework and model-specific guide. Upgrading to Android 13+ does not automatically add `init_boot`. Some Magisk devices use recovery; Samsung commonly uses a patched AP archive. See [upstream Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24.
+**Important:** Follow the framework and model-specific guide. Upgrading to Android 13+ does not automatically add `init_boot`. Some Magisk devices use recovery; Samsung commonly uses a patched AP archive. See [upstream Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24.
 
 **Q: What are A/B partitions?**
 
@@ -546,7 +546,7 @@ Often, but the update path depends on the device, updater, root framework, and w
 4. Follow Magisk's completion instructions; current upstream directs you to the system updater's **Restart now** button.
 5. Verify the updated build and root before restoring modules.
 
-See the [upstream OTA instructions](https://github.com/topjohnwu/Magisk/blob/master/docs/ota.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24. This is not a universal Samsung or custom-ROM update procedure. Never use inactive-slot installation as a general repair action.
+See the [upstream OTA instructions](https://github.com/topjohnwu/Magisk/blob/master/docs/ota.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24. This is not a universal Samsung or custom-ROM update procedure. Never use inactive-slot installation as a general repair action.
 
 **Non-A/B devices:** follow the device's stock update instructions and reinstall root from the appropriate new-build image if supported. Samsung uses its [separate manual firmware upgrade procedure](https://topjohnwu.github.io/Magisk/install.html#upgrading-the-os).
 
@@ -611,7 +611,7 @@ Start with [Play Integrity and Banking Apps](https://github.com/awesome-android-
 
 **There is no universal warranty rule.** Manufacturer commercial warranties, carrier terms and statutory consumer rights differ by region. Modification-related damage may be excluded without eliminating all rights for unrelated hardware faults.
 
-* On supported Samsung devices, installing Magisk trips the **irreversible Knox Warranty Bit**. Restoring stock firmware does not reset it; affected Knox-dependent services may remain unavailable. See [Magisk's Samsung warnings](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24.
+* On supported Samsung devices, installing Magisk trips the **irreversible Knox Warranty Bit**. Restoring stock firmware does not reset it; affected Knox-dependent services may remain unavailable. See [Magisk's Samsung warnings](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24.
 * Read the current warranty and unlock warning for your exact model and country.
 * Do not assume relocking restores warranty coverage or erases an unlock record.
 * Some devices have irreversible DRM/provisioning consequences; verify the manufacturer's warning before unlocking.
@@ -854,9 +854,9 @@ Follow only the manufacturer/model-specific relock procedure after restoring and
 
 **Official Resources:**
 
-* [Magisk GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
-* [KernelSU GitHub](https://github.com/tiann/KernelSU) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28
-* [APatch GitHub](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28
+* [Magisk GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
+* [KernelSU GitHub](https://github.com/tiann/KernelSU) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29
+* [APatch GitHub](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29
 
 **When Asking for Help:**
 
@@ -1138,7 +1138,7 @@ There is no supported way around FRP on a device you cannot prove you own.
 
 Advanced app modification framework for rooted devices. The ecosystem has evolved: the original LSPosed was archived in January 2024, and current builds are either closed-source (lsposed.zip) or the fully open-source **Vector** fork.
 
-* **Vector (Recommended):** [GitHub](https://github.com/JingMatrix/Vector) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 - Fully open-source (GPLv3), actively maintained, supports Android 8.1–17 Beta
+* **Vector (Recommended):** [GitHub](https://github.com/JingMatrix/Vector) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 - Fully open-source (GPLv3), actively maintained, supports Android 8.1–17 Beta
 * **LSPosed (Closed-Source):** [lsposed.zip](https://lsposed.zip/) - Original team's builds, API 101 stable
 * Requires Zygisk (Magisk) or Zygisk Next/NeoZygisk (KernelSU)
 * Enables Xposed modules for per-app customization, privacy, and UI tweaks
@@ -1273,7 +1273,7 @@ Do not flash both A/B slots with one image: the inactive slot may contain a diff
 
 A factory reset erases data but does not restore a damaged kernel or remove every root modification. Use it only when the device-specific recovery instructions require it and you accept the loss.
 
-**Upstream references:** [Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24, [Magisk module markers](https://github.com/topjohnwu/Magisk/blob/master/docs/guides.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24, [KernelSU rescue](https://kernelsu.org/guide/rescue-from-bootloop.html).
+**Upstream references:** [Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24, [Magisk module markers](https://github.com/topjohnwu/Magisk/blob/master/docs/guides.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24, [KernelSU rescue](https://kernelsu.org/guide/rescue-from-bootloop.html).
 
 ***
 
@@ -1301,7 +1301,7 @@ A factory reset erases data but does not restore a damaged kernel or remove ever
 **Magisk:**
 
 1. **Reinstall to Current Slot**
-   * Download the latest stable Magisk APK from [official GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
+   * Download the latest stable Magisk APK from [official GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
    * If root still works, open → Install → Direct Install. If installed status is N/A and root is unavailable, patch a matching stock image instead. Use inactive-slot installation only during the documented OTA flow.
    * Reboot
    * See [complete Magisk guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/magisk-guide.md) for detailed instructions
@@ -1320,7 +1320,7 @@ A factory reset erases data but does not restore a damaged kernel or remove ever
    * See [Emergency Recovery](#emergency-recovery)
 
 5. **Android 16 QPR2 Compatibility**
-   * Check the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 for your Android build and Zygisk requirements before updating or re-patching.
+   * Check the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 for your Android build and Zygisk requirements before updating or re-patching.
 
 **KernelSU:**
 
@@ -1391,8 +1391,8 @@ Recovery options vary by SoC/manufacturer:
 
 Check that the file was fully extracted from firmware for the exact device/build and that there is enough free storage. `file boot.img` can identify an image format, but cannot prove it belongs to your device.
 
-* Confirm the correct Magisk target in [upstream installation instructions](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24. Samsung normally requires patching the AP archive rather than an arbitrary standalone image.
-* For OTA payloads, prefer a full package and extract the required partition using [payload-dumper-go](https://github.com/ssut/payload-dumper-go) ⭐ 3,649 | 🐛 1 | 🌐 Go | 📅 2026-09-23. Incremental payloads may need source images.
+* Confirm the correct Magisk target in [upstream installation instructions](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24. Samsung normally requires patching the AP archive rather than an arbitrary standalone image.
+* For OTA payloads, prefer a full package and extract the required partition using [payload-dumper-go](https://github.com/ssut/payload-dumper-go) ⭐ 3,650 | 🐛 1 | 🌐 Go | 📅 2026-09-23. Incremental payloads may need source images.
 * Compare published checksums where available. A checksum you compute yourself detects later file changes, not authenticity by itself.
 * Save the patching log and report the image format and exact error. Do not try random firmware, switch to recovery patching blindly, or patch on a different phone.
 
@@ -1403,7 +1403,7 @@ Check that the file was fully extracted from firmware for the exact device/build
 **Solutions:**
 
 1. **Update Magisk**
-   * Check the official [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 for your firmware and Android build
+   * Check the official [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 for your firmware and Android build
    * Do not assume a beta or another root framework supports your device without checking its requirements
 
 2. **Check device compatibility**
@@ -1528,7 +1528,7 @@ First distinguish a temporary `fastboot boot` session from a persistent installa
 
 ### KernelSU-Next (Fork)
 
-[KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 | 🐛 29 | 🌐 C | 📅 2026-11-28 is maintained separately from KernelSU. Supported kernels, modes, manager protocol and mounting behavior can differ across releases. Match the manager to the kernel integration and read this fork's release notes; do not install a mainline manager or image solely because its version number is higher.
+[KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 | 🐛 31 | 🌐 C | 📅 2026-11-29 is maintained separately from KernelSU. Supported kernels, modes, manager protocol and mounting behavior can differ across releases. Match the manager to the kernel integration and read this fork's release notes; do not install a mainline manager or image solely because its version number is higher.
 
 ***
 
@@ -1566,7 +1566,7 @@ APatch patches the kernel in **`boot.img`**, not the generic ramdisk in `init_bo
 
 Set a strong, unique **SuperKey** according to the current manager's validation rules. Treat it like a password: never publish it in screenshots, logs or issue reports.
 
-The [upstream README](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28 lists ARM64 kernels 3.18–6.12 and `CONFIG_KALLSYMS` requirements, with additional device restrictions. Use the installed release's instructions for recovery or desktop patching rather than assuming Magisk procedures apply. Do not combine APatch with another root framework on the same active installation.
+The [upstream README](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 lists ARM64 kernels 3.18–6.12 and `CONFIG_KALLSYMS` requirements, with additional device restrictions. Use the installed release's instructions for recovery or desktop patching rather than assuming Magisk procedures apply. Do not combine APatch with another root framework on the same active installation.
 
 ***
 
@@ -1576,7 +1576,7 @@ APatch supports **APM** Android modules for systemless changes and **KPM** kerne
 
 Use the documentation and release notes for the installed APatch version before changing mount behavior or adding undocumented marker files. Install one module at a time and retain a recovery path. Kernel code can compromise the entire device; never load an untrusted KPM merely to test whether it fixes an app.
 
-[APatch upstream README and releases](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28
+[APatch upstream README and releases](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29
 
 ***
 
@@ -1598,7 +1598,7 @@ Root survival with APatch is image-based, so OTAs usually require repatching the
 
 Check the exact model, carrier, region and current firmware's unlock eligibility before trying commands. Enabling USB debugging is not the same as enabling OEM unlocking, and neither overrides carrier/manufacturer restrictions.
 
-* **Samsung:** inspect OEM Lock and KnoxGuard status in Download Mode using the [upstream prerequisites](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24. A missing OEM unlock option may reflect a model, region or firmware restriction, not a missing driver.
+* **Samsung:** inspect OEM Lock and KnoxGuard status in Download Mode using the [upstream prerequisites](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24. A missing OEM unlock option may reflect a model, region or firmware restriction, not a missing driver.
 * **Pixel/Nothing/OnePlus:** follow the exact device guide. Do not use `unlock_critical` as a fallback when ordinary unlock fails.
 * **Xiaomi:** confirm current account/region eligibility and use the official Mi Unlock tool. Follow its actual wait message; a fixed wait period from an old guide is not a guarantee.
 * **Motorola:** check the manufacturer's unlock-code eligibility for the exact variant.
@@ -1637,7 +1637,7 @@ Capture the exact error and distinguish the expected unlocked-bootloader warning
 
 Restore the matching original image or documented firmware package if a flash caused the failure. Do not flash empty/random `vbmeta` files, disable verification on both slots, or relock a modified device to dismiss a warning.
 
-Most Magisk installations do not need AVB disabled. Only follow a verification-disable procedure if the exact device/ROM instructions require it; it weakens verified boot and may force a data wipe. See [Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24.
+Most Magisk installations do not need AVB disabled. Only follow a verification-disable procedure if the exact device/ROM instructions require it; it weakens verified boot and may force a data wipe. See [Magisk installation](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24.
 
 ***
 
@@ -1645,7 +1645,7 @@ Most Magisk installations do not need AVB disabled. Only follow a verification-d
 
 ### OTA Survival with Magisk (A/B Devices)
 
-Follow the [upstream OTA guide](https://github.com/topjohnwu/Magisk/blob/master/docs/ota.md) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 and any device-specific exceptions. Back up data and stock images first; disable suspect modules. This flow requires working root, a supported A/B updater, and unmodified read-only partitions.
+Follow the [upstream OTA guide](https://github.com/topjohnwu/Magisk/blob/master/docs/ota.md) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 and any device-specific exceptions. Back up data and stock images first; disable suspect modules. This flow requires working root, a supported A/B updater, and unmodified read-only partitions.
 
 1. If the update needs stock images, choose **Uninstall → Restore Images** in Magisk. **Do not reboot.** If a required stock backup is unavailable, stop and use the device's documented full-update method. Upstream notes that Pixel and Googlebook devices normally receive a full OTA when modified, so restoration is not needed there.
 2. Install the OTA in the system updater and wait until installation/optimization is complete. **Do not reboot yet.**
@@ -1709,7 +1709,7 @@ See the [root-management tool index](https://github.com/awesome-android-root/awe
    * For Magisk, confirm the documented `init_boot` workflow for the exact model
 
 3. **Android 16 QPR2 Rooting Issues**
-   * Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 for support for your exact Android build
+   * Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 for support for your exact Android build
    * After certain 2026 firmware updates, some users lost root and re-rooting failed, resulting in bootloops.
    * If rooting fails after a firmware update, try waiting for a Magisk update that addresses your specific build
 
@@ -1735,7 +1735,7 @@ See the [root-management tool index](https://github.com/awesome-android-root/awe
 
 Samsung support varies by model, region, carrier and firmware. Do not infer unlock eligibility from the Galaxy series name or assume an older One UI guide applies to a newer build.
 
-1. **Check Download Mode first:** verify OEM Lock/KnoxGuard state and the bootloader binary revision using [Magisk's Samsung prerequisites](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24. Missing unlock controls may be a firmware restriction; do not downgrade blindly.
+1. **Check Download Mode first:** verify OEM Lock/KnoxGuard state and the bootloader binary revision using [Magisk's Samsung prerequisites](https://github.com/topjohnwu/Magisk/blob/master/docs/install.md#samsung-devices) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24. Missing unlock controls may be a firmware restriction; do not downgrade blindly.
 2. **Understand irreversible effects:** installing Magisk trips the Knox Warranty Bit. Returning to stock does not reset it; Knox-dependent services may remain unavailable.
 3. **Use the correct AP workflow:** patch the AP archive from your exact firmware on the target device and follow the matching Odin instructions. First installation requires a data wipe. HOME\_CSC is only appropriate in documented upgrade scenarios and cannot guarantee data preservation.
 4. **Respect rollback protection:** do not flash a lower bootloader binary revision or mix BL/AP/CP files from unrelated builds.
@@ -2082,9 +2082,9 @@ Error: Stuck on OnePlus logo, no response
 
 **GitHub Issues**
 
-* Magisk: [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
-* KernelSU: [tiann/KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28
-* APatch: [bmax121/APatch](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28
+* Magisk: [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
+* KernelSU: [tiann/KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29
+* APatch: [bmax121/APatch](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29
 
 ### Best Practices
 
@@ -2157,7 +2157,7 @@ DirtyFrag and GhostLock can provide temporary root on specific vulnerable Androi
 > Back up your data and check recovery options first. An exploit, incompatible module or failed recovery can cause crashes, bootloops or data loss. Do not downgrade or skip security updates just to keep root.
 
 > \[!TIP]
-> Our sister project [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 233 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28) maintains device/build lists, tool links and module reports. Use it alongside the loader's own instructions.
+> Our sister project [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 239 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29) maintains device/build lists, tool links and module reports. Use it alongside the loader's own instructions.
 
 ## On this page {#table-of-contents}
 
@@ -2184,7 +2184,7 @@ Choose a tool that supports your device and firmware or kernel profile under its
 <details>
 <summary id="research-foundations-supporting-projects">Technical details and sources</summary>
 
-DirtyFrag ([CVE-2026-43284](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/43xxx/CVE-2026-43284.json) ⭐ 3,338 | 🐛 52 | 📅 2026-11-28) uses a page-cache write. GhostLock ([CVE-2026-43499](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/43xxx/CVE-2026-43499.json) ⭐ 3,338 | 🐛 52 | 📅 2026-11-28) uses a futex priority-inheritance race. Kernel configuration, vendor backports and device-specific profiles affect both methods. See the [sister project's overview](https://awesome-temporary-root.pages.dev/guide/#what-is-temporary-root) for more details.
+DirtyFrag ([CVE-2026-43284](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/43xxx/CVE-2026-43284.json) ⭐ 3,339 | 🐛 52 | 📅 2026-11-30) uses a page-cache write. GhostLock ([CVE-2026-43499](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/43xxx/CVE-2026-43499.json) ⭐ 3,339 | 🐛 52 | 📅 2026-11-30) uses a futex priority-inheritance race. Kernel configuration, vendor backports and device-specific profiles affect both methods. See the [sister project's overview](https://awesome-temporary-root.pages.dev/guide/#what-is-temporary-root) for more details.
 
 </details>
 
@@ -2323,7 +2323,7 @@ There is no guarantee. Results depend on the device, modifications and each app'
 
 ## Related pages
 
-* [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 233 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28) - maintained support information and module reports
+* [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 239 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29) - maintained support information and module reports
 * [Temporary-root project directory](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/temporary-root-solutions.md) - project comparison and separately categorized bootloader research
 * [Root Framework Comparison](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-framework-comparison.md) - compare standard root installations
 * [Legal & Safety](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/legal-disclaimer.md) · [Troubleshooting](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/troubleshooting.md)
@@ -2399,7 +2399,7 @@ Staying unrooted also keeps Play Integrity in its strongest state, which banking
 
 **Setup:**
 
-1. Install Shizuku from the [GitHub release](https://github.com/RikkaApps/Shizuku) ⭐ 34,973 | 🐛 550 | 🌐 Kotlin | 📅 2025-06-18 (most current) or Google Play
+1. Install Shizuku from the [GitHub release](https://github.com/RikkaApps/Shizuku) ⭐ 35,092 | 🐛 552 | 🌐 Kotlin | 📅 2025-06-18 (most current) or Google Play
 2. Android 11+: enable Wireless Debugging and start Shizuku from the app
 3. Android 7-10: run the ADB start command shown in the app from a PC
 4. Android 13+: enable auto-start on a trusted WLAN so the service restarts after reboot (current releases)
@@ -2425,7 +2425,7 @@ Staying unrooted also keeps Play Integrity in its strongest state, which banking
 
 **Catch:** Android only allows a device owner on a device with no accounts, so it suits freshly provisioned devices. Activation uses ADB once (`dpm set-device-owner`). Supported by Hail and a small set of apps.
 
-[GitHub](https://github.com/iamr0s/Dhizuku) ⭐ 4,347 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27
+[GitHub](https://github.com/iamr0s/Dhizuku) ⭐ 4,401 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28
 
 ## Solutions by Need
 
@@ -2435,7 +2435,7 @@ Staying unrooted also keeps Play Integrity in its strongest state, which banking
 
 Cross-platform GUI (Windows, macOS, Linux) written in Rust that uses ADB to debloat non-rooted devices. Maintains curated package lists with safety ratings and supports reversible disable and per-user uninstall.
 
-[GitHub](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) ⭐ 10,398 | 🐛 291 | 🌐 Rust | 📅 2026-11-28
+[GitHub](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) ⭐ 10,430 | 🐛 292 | 🌐 Rust | 📅 2026-11-28
 
 **Pros:**
 
@@ -2452,7 +2452,7 @@ Cross-platform GUI (Windows, macOS, Linux) written in Rust that uses ADB to debl
 
 On-device debloater that uses Shizuku and the same Universal Debloat List as UAD-ng, so no PC is needed. Requires Android 9+.
 
-[GitHub](https://github.com/samolego/Canta) ⭐ 7,896 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26 | [F-Droid](https://f-droid.org/packages/io.github.samolego.canta/)
+[GitHub](https://github.com/samolego/Canta) ⭐ 7,932 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26 | [F-Droid](https://f-droid.org/packages/io.github.samolego.canta/)
 
 **Note:** On Android 16+, use a maintained [Shizuku fork](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/development) if the official app fails to start Canta.
 
@@ -2460,7 +2460,7 @@ On-device debloater that uses Shizuku and the same Universal Debloat List as UAD
 
 Full package manager with Shizuku support: disable or uninstall system apps, block components, and manage permissions.
 
-[GitHub](https://github.com/MuntashirAkon/AppManager) ⭐ 9,755 | 🐛 197 | 🌐 Java | 📅 2026-11-03
+[GitHub](https://github.com/MuntashirAkon/AppManager) ⭐ 9,764 | 🐛 198 | 🌐 Java | 📅 2026-11-03
 
 **Quick ADB alternative:**
 
@@ -2497,19 +2497,19 @@ adb shell pm enable com.package.name
 
 Local DNS filter (DoH, DoT, DNSCrypt), per-app firewall, and WireGuard proxifier in one FOSS app, with custom blocklists and per-app rules.
 
-[GitHub](https://github.com/celzero/rethink-app) ⭐ 6,003 | 🐛 661 | 🌐 Kotlin | 📅 2026-11-23 | [F-Droid](https://f-droid.org/packages/com.celzero.bravedns/)
+[GitHub](https://github.com/celzero/rethink-app) ⭐ 6,008 | 🐛 661 | 🌐 Kotlin | 📅 2026-11-23 | [F-Droid](https://f-droid.org/packages/com.celzero.bravedns/)
 
 #### Method 3: PersonalDNSFilter
 
 Lightweight local DNS-based blocker using host lists. Filtering runs fully on the device with no data sent anywhere.
 
-[GitHub](https://github.com/IngoZenz/personaldnsfilter) ⭐ 960 | 🐛 68 | 🌐 Java | 📅 2026-11-28 | [F-Droid](https://f-droid.org/en/packages/dnsfilter.android/)
+[GitHub](https://github.com/IngoZenz/personaldnsfilter) ⭐ 962 | 🐛 68 | 🌐 Java | 📅 2026-11-28 | [F-Droid](https://f-droid.org/en/packages/dnsfilter.android/)
 
 #### Method 4: AdGuard for Android
 
 Commercial app with local VPN filtering, custom filters, and per-app rules. Requires Android 9+.
 
-[GitHub](https://github.com/AdguardTeam/AdguardForAndroid) ⭐ 1,979 | 🐛 230 | 📅 2026-11-24
+[GitHub](https://github.com/AdguardTeam/AdguardForAndroid) ⭐ 1,979 | 🐛 235 | 📅 2026-11-24
 
 #### Method 5: Browser-based
 
@@ -2520,7 +2520,7 @@ Firefox for Android supports the full uBlock Origin extension, which gives deskt
 
 #### Method 6: Patched apps (ReVanced, Morphe)
 
-ReVanced patches YouTube and other apps to remove ads and add features. Non-root builds need [GmsCore](https://github.com/ReVanced/GmsCore) ⭐ 4,829 | 🐛 36 | 🌐 Java | 📅 2026-07-04 for Google sign-in. [Morphe](https://morphe.software) is a newer patcher from former ReVanced Extended contributors with its own MicroG-RE fork.
+ReVanced patches YouTube and other apps to remove ads and add features. Non-root builds need [GmsCore](https://github.com/ReVanced/GmsCore) ⭐ 4,834 | 🐛 36 | 🌐 Java | 📅 2026-07-04 for Google sign-in. [Morphe](https://morphe.software) is a newer patcher from former ReVanced Extended contributors with its own MicroG-RE fork.
 
 **Limits to accept:**
 
@@ -2538,13 +2538,13 @@ Per-app firewall with connection logging, DNS filtering, and optional WireGuard 
 
 Per-app internet blocking on Wi-Fi and mobile data with traffic logging. Free, no root required.
 
-[GitHub](https://github.com/M66B/NetGuard) ⭐ 4,041 | 🐛 1 | 🌐 Java | 📅 2026-08-01
+[GitHub](https://github.com/M66B/NetGuard) ⭐ 4,043 | 🐛 1 | 🌐 Java | 📅 2026-08-01
 
 #### TrackerControl
 
 Monitors and blocks trackers per app using the Disconnect list, DuckDuckGo Tracker Radar, and an in-house list built from analyzing about two million apps. Can also detect tracker libraries inside app code.
 
-[GitHub](https://github.com/TrackerControl/tracker-control-android) ⭐ 2,771 | 🐛 10 | 🌐 Java | 📅 2026-11-23 | [F-Droid](https://f-droid.org/packages/net.kollnig.missioncontrol.fdroid/)
+[GitHub](https://github.com/TrackerControl/tracker-control-android) ⭐ 2,774 | 🐛 10 | 🌐 Java | 📅 2026-11-23 | [F-Droid](https://f-droid.org/packages/net.kollnig.missioncontrol.fdroid/)
 
 **Note:** All three use the local VPN API, so only one can run at a time, and fully blocking system apps remains limited without root.
 
@@ -2563,7 +2563,7 @@ Free with an optional premium tier.
 
 Freezes apps by disabling, hiding, or suspending them, which cuts background activity and saves battery. Works with Shizuku, Dhizuku, device owner, or root.
 
-[GitHub](https://github.com/aistra0528/Hail) ⭐ 7,525 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26 | [F-Droid](https://f-droid.org/packages/com.aistra.hail/)
+[GitHub](https://github.com/aistra0528/Hail) ⭐ 7,546 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26 | [F-Droid](https://f-droid.org/packages/com.aistra.hail/)
 
 **Built-in options:** Settings → Apps can disable user apps, and Android 11+ auto-revokes permissions for apps not used in months.
 
@@ -2571,7 +2571,7 @@ Freezes apps by disabling, hiding, or suspending them, which cuts background act
 
 Android work profiles run a second, isolated profile on the same device. Apps installed there cannot read main-profile contacts, files, or accounts, and can be frozen when not in use.
 
-* **[Island](https://github.com/oasisfeng/island) ⭐ 4,014 | 🐛 743 | 🌐 Java | 📅 2025-04-24** - Original work profile sandbox app
+* **[Island](https://github.com/oasisfeng/island) ⭐ 4,017 | 🐛 747 | 🌐 Java | 📅 2025-04-24** - Original work profile sandbox app
 * **[Shelter](https://github.com/PeterCxy/Shelter) ⭐ 3,716 | 🐛 166 | 🌐 Java | 📅 2026-09-27** - FOSS work profile manager. In maintenance mode, still adapted to new Android versions. [F-Droid](https://f-droid.org/packages/net.typeblog.shelter/)
 * **[Insular](https://f-droid.org/en/packages/com.oasisfeng.island.fdroid/)** - F-Droid build of Island
 
@@ -2583,13 +2583,13 @@ Android work profiles run a second, isolated profile on the same device. Apps in
 
 Rootless Xposed framework that patches an APK to embed the Vector runtime, so modules run inside the patched app without root or Zygisk. Supports modern libxposed modules and legacy Xposed modules.
 
-The original LSPosed/LSPatch repo was archived in December 2023. Use the maintained [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch) ⭐ 4,467 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-15 fork.
+The original LSPosed/LSPatch repo was archived in December 2023. Use the maintained [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch) ⭐ 4,475 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-15 fork.
 
 #### ReVanced Manager
 
 Patches YouTube, YouTube Music, and other apps with community patches (ad removal, SponsorBlock, and more). Non-root installs need GmsCore for Google account sign-in.
 
-[Manager](https://github.com/ReVanced/revanced-manager) ⭐ 30,271 | 🐛 237 | 🌐 Kotlin | 📅 2026-07-29 | [Download](https://revanced.app/download)
+[Manager](https://github.com/ReVanced/revanced-manager) ⭐ 30,281 | 🐛 237 | 🌐 Kotlin | 📅 2026-07-29 | [Download](https://revanced.app/download)
 
 **Caveats:** patched apps must be re-patched after each update, carry a different signature from store builds, and some apps detect patched copies.
 
@@ -2639,21 +2639,21 @@ Extracts APKs from installed apps for archival or sideloading.
 
 ### Utilities
 
-* **[scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,023 | 🐛 2,966 | 🌐 C | 📅 2026-11-26** - Mirrors and controls the device from a PC over USB or Wi-Fi with low latency. Nothing is installed on the phone.
-* **[Termux](https://github.com/termux/termux-app) ⭐ 65,931 | 🐛 665 | 🌐 Java | 📅 2026-11-05** - Terminal emulator with a package ecosystem and SSH server. Install from [F-Droid](https://f-droid.org/en/packages/com.termux/); the Play Store build is deprecated. Termux:API adds device APIs.
+* **[scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,111 | 🐛 2,966 | 🌐 C | 📅 2026-11-26** - Mirrors and controls the device from a PC over USB or Wi-Fi with low latency. Nothing is installed on the phone.
+* **[Termux](https://github.com/termux/termux-app) ⭐ 66,008 | 🐛 666 | 🌐 Java | 📅 2026-11-05** - Terminal emulator with a package ecosystem and SSH server. Install from [F-Droid](https://f-droid.org/en/packages/com.termux/); the Play Store build is deprecated. Termux:API adds device APIs.
 
 ### App Stores and Updates
 
-* **[Obtainium](https://github.com/ImranR98/Obtainium) ⭐ 22,021 | 🐛 387 | 🌐 Dart | 📅 2026-11-23** - Automatically updates sideloaded apps from GitHub releases, websites, and other sources
-* **[Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,760 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23** - Modern F-Droid client
+* **[Obtainium](https://github.com/ImranR98/Obtainium) ⭐ 22,081 | 🐛 387 | 🌐 Dart | 📅 2026-11-23** - Automatically updates sideloaded apps from GitHub releases, websites, and other sources
+* **[Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,767 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23** - Modern F-Droid client
 * **[Aurora Store](https://github.com/AuroraOSS/AuroraStore) ⭐ 98 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28** - Unofficial Play Store client with anonymous account support. The shared anonymous account pool can be unavailable, so be ready to log in with a personal Google account as a fallback.
 * **[F-Droid](https://f-droid.org/)** - FOSS app repository
 
 ### Customization
 
-* **[Lawnchair](https://github.com/LawnchairLauncher/lawnchair) ⭐ 14,041 | 🐛 855 | 🌐 Java | 📅 2026-11-27** - Pixel-style launcher with icon packs, icon shaping, and Material You theming
-* **[Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,583 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15** - File manager with archive, SMB, and SFTP support
-* **[HeliBoard](https://github.com/HeliBorg/HeliBoard) ⭐ 6,703 | 🐛 896 | 🌐 Kotlin | 📅 2026-11-15** and **[FlorisBoard](https://github.com/florisboard/florisboard) ⭐ 8,810 | 🐛 476 | 🌐 Kotlin | 📅 2026-11-18** - Open-source keyboards
+* **[Lawnchair](https://github.com/LawnchairLauncher/lawnchair) ⭐ 14,054 | 🐛 851 | 🌐 Java | 📅 2026-11-29** - Pixel-style launcher with icon packs, icon shaping, and Material You theming
+* **[Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,586 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15** - File manager with archive, SMB, and SFTP support
+* **[HeliBoard](https://github.com/HeliBorg/HeliBoard) ⭐ 6,708 | 🐛 897 | 🌐 Kotlin | 📅 2026-11-15** and **[FlorisBoard](https://github.com/florisboard/florisboard) ⭐ 8,811 | 🐛 476 | 🌐 Kotlin | 📅 2026-11-18** - Open-source keyboards
 * KWGT and KLWP widgets (paid)
 * Android 14+ supports system-wide icon packs and fonts via Settings on supported devices
 
@@ -2746,7 +2746,7 @@ adb shell cmd appops set [package] RUN_ANY_IN_BACKGROUND ignore
 
 ## Resources
 
-* [UAD-ng Wiki](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki) ⭐ 10,398 | 🐛 291 | 🌐 Rust | 📅 2026-11-28
+* [UAD-ng Wiki](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki) ⭐ 10,430 | 🐛 292 | 🌐 Rust | 📅 2026-11-28
 * [Platform Tools](https://developer.android.com/studio/releases/platform-tools)
 * [ADB Command Reference](https://developer.android.com/studio/command-line/adb)
 * [Shizuku Documentation](https://shizuku.rikka.app/)
@@ -2775,7 +2775,7 @@ adb shell cmd appops set [package] RUN_ANY_IN_BACKGROUND ignore
 > \[!TIP]
 > **New to rooting?** Start with the [Complete Rooting Guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md) before exploring the
 > lists below. For privacy-friendly installs, use the F-Droid ecosystem: install
-> [Droid-ify](https://github.com/Droid-ify/client/releases) ⭐ 7,824 | 🐛 207 | 🌐 Kotlin | 📅 2026-11-22 (modern F-Droid client) and enable the
+> [Droid-ify](https://github.com/Droid-ify/client/releases) ⭐ 7,832 | 🐛 209 | 🌐 Kotlin | 📅 2026-11-22 (modern F-Droid client) and enable the
 > [IzzyOnDroid](https://apt.izzysoft.de/fdroid/) repo for many additional packages.
 
 > \[!NOTE]
@@ -2818,8 +2818,8 @@ Apps and modules are grouped by **what you want to accomplish**, not by whether 
 
 |                                                                                                                                      App                                                                                                                                      | Why it's essential                                       |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------- |
-|           **[Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24** <br><small> [Root Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/root-management.md) </small>           | If you chose Magisk, this is your manager.               |
-| **[App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,755 \| 🐛 197 \| 🌐 Java \| 📅 2026-11-03** <br><small> [System → App & Package Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/system.md) </small> | Inspect and manage apps with root privileges.            |
+|           **[Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24** <br><small> [Root Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/root-management.md) </small>           | If you chose Magisk, this is your manager.               |
+| **[App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,764 \| 🐛 198 \| 🌐 Java \| 📅 2026-11-03** <br><small> [System → App & Package Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/system.md) </small> | Inspect and manage apps with root privileges.            |
 |                                        **[MiXplorer](https://mixplorer.com/)** <br><small> [File Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/file-management.md) </small>                                        | A powerful file manager with full root access.           |
 |                                               **[AdAway](https://adaway.org/)** <br><small> [Ad Blocking](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/ad-blocking.md) </small>                                               | Open-source system-wide ad blocker.                      |
 |                       **[Droid-ify](https://f-droid.org/packages/com.looker.droidify)** <br><small> [System → App & Package Management](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/system.md) </small>                      | A modern F-Droid client for installing open-source apps. |
@@ -2945,23 +2945,23 @@ problem - controlling root access.
 
 ## Root Managers
 
-* **[⭐ Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24** - Provides systemless root access and module management. `FOSS`
-* **[⭐ KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28** - Provides kernel-based root access and module management. `FOSS`
-* **[APatch](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28** - Provides kernel-based root access with userspace and kernel module support. `FOSS`
-* **[SukiSU Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,543 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-17** - KernelSU fork formerly known as SukiSU-Ultra, with KPM support, a bundled mount engine, built-in NyaZygisk, SUSFS controls and a theme store. `FOSS`
-* **[KernelSU-next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 | 🐛 29 | 🌐 C | 📅 2026-11-28** - Provides kernel-based root access, module management and SUSFS LKM support. `FOSS`
-* **[BakaSU](https://github.com/Baka-SU/BakaSU) ⭐ 2,309 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-28** - Kernel-based root solution formerly known as ReSukiSU, with metamodule mounting, tracepoint, manual and SUSFS inline hook modes, and built-in SUSFS management. `FOSS`
-* **[FolkPatch](https://github.com/LyraVoid/FolkPatch) ⭐ 1,344 | 🐛 50 | 🌐 Kotlin | 📅 2026-10-30** - Manages root access and modules using an APatch-based interface. `FOSS`
-* **[MKSU](https://github.com/5ec1cff/KernelSU) ⭐ 682 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-31** - KernelSU maintainer's research branches where Magic Mount and the no-mount and no-tmpfs options were developed; builds are research releases rather than versioned forks. `FOSS`
-* **[RKSU](https://github.com/rksuorg/KernelSU) ⭐ 662 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - KernelSU fork that keeps non-GKI and GKI 1.0 support, with Magic Mount, manual hooks and spoofed-package manager builds. `FOSS`
-* **[FinaSU](https://github.com/LyraVoid/FinaSU) ⭐ 398 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-27** - KernelSU fork with the built-in FolkZygisk engine, a Sui Shizuku backend, Folk-Mount with an optional NoMount backend, kernel-level hiding and a theme store. `FOSS`
+* **[⭐ Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24** - Provides systemless root access and module management. `FOSS`
+* **[⭐ KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29** - Provides kernel-based root access and module management. `FOSS`
+* **[APatch](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29** - Provides kernel-based root access with userspace and kernel module support. `FOSS`
+* **[SukiSU Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,569 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-17** - KernelSU fork formerly known as SukiSU-Ultra, with KPM support, a bundled mount engine, built-in NyaZygisk, SUSFS controls and a theme store. `FOSS`
+* **[KernelSU-next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 | 🐛 31 | 🌐 C | 📅 2026-11-29** - Provides kernel-based root access, module management and SUSFS LKM support. `FOSS`
+* **[BakaSU](https://github.com/Baka-SU/BakaSU) ⭐ 2,315 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-29** - Kernel-based root solution formerly known as ReSukiSU, with metamodule mounting, tracepoint, manual and SUSFS inline hook modes, and built-in SUSFS management. `FOSS`
+* **[FolkPatch](https://github.com/LyraVoid/FolkPatch) ⭐ 1,346 | 🐛 50 | 🌐 Kotlin | 📅 2026-10-30** - Manages root access and modules using an APatch-based interface. `FOSS`
+* **[MKSU](https://github.com/5ec1cff/KernelSU) ⭐ 683 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-31** - KernelSU maintainer's research branches where Magic Mount and the no-mount and no-tmpfs options were developed; builds are research releases rather than versioned forks. `FOSS`
+* **[RKSU](https://github.com/rksuorg/KernelSU) ⭐ 663 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - KernelSU fork that keeps non-GKI and GKI 1.0 support, with Magic Mount, manual hooks and spoofed-package manager builds. `FOSS`
+* **[FinaSU](https://github.com/LyraVoid/FinaSU) ⭐ 406 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-29** - KernelSU fork with the built-in FolkZygisk engine, a Sui Shizuku backend, Folk-Mount with an optional NoMount backend, kernel-level hiding and a theme store. `FOSS`
 * **[QuestStack](https://github.com/starseed12345/QuestStack) ⭐ 238 | 🐛 2 | 🌐 C# | 📅 2026-08-28** - Desktop workflow for Windows, Linux and macOS that roots Meta Quest 1 and Quest 2 headsets through the GhostLock chain and the CVE-2021-1931 ABL/fastboot bug, with temporary boot of a vulnerable ABL, verified backups, A/B slot handling and bootloader unlocking. `FOSS`
-* **[KOWSU](https://github.com/KOWX712/KernelSU) ⭐ 237 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-24** - KernelSU fork with a re-themed manager and wider translation coverage; its manager can also administrate BakaSU kernels. `FOSS`
-* **[YukiSU](https://github.com/Rouyashiki/YukiSU) ⭐ 211 | 🐛 0 | 🌐 C++ | 📅 2026-11-28** - Kernel-based root solution forked from SukiSU-Ultra with the userspace manager rewritten in C++, external MetaModule lifecycle and script integration, app profiles and dynamic manager support. `FOSS`
+* **[KOWSU](https://github.com/KOWX712/KernelSU) ⭐ 237 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - KernelSU fork with a re-themed manager and wider translation coverage; its manager can also administrate BakaSU kernels. `FOSS`
+* **[YukiSU](https://github.com/Rouyashiki/YukiSU) ⭐ 212 | 🐛 0 | 🌐 C++ | 📅 2026-11-28** - Kernel-based root solution forked from SukiSU-Ultra with the userspace manager rewritten in C++, external MetaModule lifecycle and script integration, app profiles and dynamic manager support. `FOSS`
 * **[Aster](https://github.com/LyraVoid/Aster) ⭐ 111 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-26** - Root manager built on KernelPatch and continuing the APatch capability chain, with APM and KPM modules, a module repository and protected runtime operations. `FOSS`
 * **[SakiSU](https://github.com/XingChenRS/SakiSU) ⭐ 83 | 🐛 0 | 🌐 Kotlin | 📅 2026-08-13** - KernelSU downstream for vivo and iQOO devices that adapts one generic LKM's vermagic at runtime and removes conflicting vendor modules from `vendor_boot`. `FOSS`
-* **[KazeSU](https://github.com/KazeSU/KazeSU) ⭐ 41 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26** - Kernel-based root solution in the SukiSU lineage, with per-app profiles, KPM modules, a built-in Zygisk, SUSFS tooling, themes and a kernel extension center in the manager. Install only the release APK whose name ends in `-release.apk`; other builds are rejected as unofficial. `FOSS`
-* **[XECKernel Ultra](https://github.com/byBOOK10086/XECKernelPro) ⭐ 31 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-25** - KernelSU fork with its own manager, per-app profiles, hot-loadable `kernelsu.ko` per KMI, a late-load route that avoids flashing boot, module backup and restore, and SUSFS support in GKI builds. GKI 2.0 kernels 5.10 and newer; older kernels use the KernelPatch or Magisk mount route. `FOSS`
+* **[KazeSU](https://github.com/KazeSU/KazeSU) ⭐ 42 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26** - Kernel-based root solution in the SukiSU lineage, with per-app profiles, KPM modules, a built-in Zygisk, SUSFS tooling, themes and a kernel extension center in the manager. Install only the release APK whose name ends in `-release.apk`; other builds are rejected as unofficial. `FOSS`
+* **[XECKernel Ultra](https://github.com/byBOOK10086/XECKernelPro) ⭐ 31 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-29** - KernelSU fork with its own manager, per-app profiles, hot-loadable `kernelsu.ko` per KMI, a late-load route that avoids flashing boot, module backup and restore, and SUSFS support in GKI builds. GKI 2.0 kernels 5.10 and newer; older kernels use the KernelPatch or Magisk mount route. `FOSS`
 * **[xxKSU](https://github.com/backslashxx/KernelSU)** - Upstream-compliant KernelSU driver for Linux 3.0 to 5.4+ kernels, developed on per-topic staging branches for older kernel trees. `FOSS`
 
 ## Temporary Root (Locked Bootloader)
@@ -2975,18 +2975,18 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 <br>
 </details>
 
-* **[GhostLock](https://github.com/YuKongA/ghostlock-app) ⭐ 3,309 | 🐛 419 | 🌐 Kotlin | 📅 2026-11-27** - Uses GhostLock and device-specific profiles for temporary root and KernelSU; some profiles require Shizuku. `FOSS`
-* **[⭐ Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) ⭐ 1,689 | 🐛 683 | 🌐 Kotlin | 📅 2026-09-03** - Temporary root via GhostLock on supported Samsung Galaxy device and firmware combinations, with the bootloader locked. `FOSS`
-* **[DirtyFrag](https://github.com/mitschud/DirtyFrag) ⭐ 1,576 | 🐛 11 | 🌐 Java | 📅 2026-11-17** - Ephemeral root exploit for CVE-2026-43284 that grants in-memory root via page-cache and can load KernelSU without bootloader unlock. `FOSS`
-* **[DFRoot](https://github.com/diabl0w/DFRoot) ⭐ 1,173 | 🐛 5 | 🌐 C | 📅 2026-11-06** - Uses DirtyFrag to late-load a KernelSU-compatible module on vulnerable Android 12L+ arm64 builds without Shizuku; Samsung requires its named manager fork. `FOSS`
+* **[GhostLock](https://github.com/YuKongA/ghostlock-app) ⭐ 3,371 | 🐛 427 | 🌐 Kotlin | 📅 2026-11-29** - Uses GhostLock and device-specific profiles for temporary root and KernelSU; some profiles require Shizuku. `FOSS`
+* **[⭐ Root My Galaxy](https://github.com/BuSung-dev/Root-My-Galaxy) ⭐ 1,692 | 🐛 688 | 🌐 Kotlin | 📅 2026-09-03** - Temporary root via GhostLock on supported Samsung Galaxy device and firmware combinations, with the bootloader locked. `FOSS`
+* **[DirtyFrag](https://github.com/mitschud/DirtyFrag) ⭐ 1,589 | 🐛 12 | 🌐 Java | 📅 2026-11-17** - Ephemeral root exploit for CVE-2026-43284 that grants in-memory root via page-cache and can load KernelSU without bootloader unlock. `FOSS`
+* **[DFRoot](https://github.com/diabl0w/DFRoot) ⭐ 1,186 | 🐛 5 | 🌐 C | 📅 2026-11-06** - Uses DirtyFrag to late-load a KernelSU-compatible module on vulnerable Android 12L+ arm64 builds without Shizuku; Samsung requires its named manager fork. `FOSS`
 * **[Root My Pixel](https://github.com/alex193a/Root-My-Pixel) ⭐ 529 | 🐛 32 | 🌐 Kotlin | 📅 2026-09-13** - Uses Shizuku, GhostLock and the ReSukiSU manager on exact supported Pixel builds. Source has no project-wide license. `Proprietary`
-* **[GhostLock OnePlus](https://github.com/JoinChang/ghostlock-oneplus) ⭐ 498 | 🐛 55 | 🌐 C | 📅 2026-09-17** - Uses ADB and device-specific GhostLock profiles for supported OnePlus, OPPO and Xiaomi builds. Upstream restricts use to authorized research and education; source has no project-wide license. `Proprietary`
-* **[RootMyS24](https://github.com/NanoTurtle1145/root-my-s24) ⭐ 155 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-28** - Uses Shizuku with GhostLock or a timer exploit on selected Galaxy builds. The app is GPL-3.0, but its payload build chain is not included in the repository. `Proprietary`
-* **[RootMyVivo](https://github.com/zenyxx-xd/RootMyVivo) ⭐ 131 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-28** - Uses Shizuku or ADB for temporary root on supported vivo and iQOO builds; it can enable TCP debugging. Source has no project-wide license. `Proprietary`
-* **[GhostSam](https://github.com/snothin/GhostSam) ⭐ 105 | 🐛 13 | 🌐 C | 📅 2026-10-15** - Runs DirtyFrag or GhostLock with ADB on supported Samsung builds. The [MocLG fork](https://github.com/MocLG/GhostSam) ⭐ 2 | 🐛 0 | 🌐 C | 📅 2026-10-10 has its own device profiles. `FOSS`
-* **[DirtyInit](https://github.com/combeng6th/DirtyInit) ⭐ 75 | 🐛 2 | 🌐 C | 📅 2026-09-19** - Uses DirtyFrag to provide restricted init-context root commands on vulnerable Samsung builds through ADB; it is not a general su installer. `Proprietary`
-* **[Shark](https://github.com/Yunnijian/Shark-Releases) ⭐ 54 | 🐛 9 | 📅 2026-11-27** - Uses Shizuku or Stellar and a POSIX-timer exploit to load a KernelSU-compatible module on selected vulnerable OnePlus, OPPO, Realme and iQOO builds. Some bundled component licensing is unclear. `Proprietary`
-* **[SamTimer (yoro1836)](https://github.com/yoro1836/SamTimer) ⭐ 51 | 🐛 14 | 🌐 C | 📅 2026-11-08** - One-tap CVE-2026-98260 timer exploit for tested Samsung builds that late-loads a KernelSU-Next module through Shizuku, with auto-root after reboot and a safe-boot switch. Root lasts until reboot. Source has no project-wide license. `Proprietary`
+* **[GhostLock OnePlus](https://github.com/JoinChang/ghostlock-oneplus) ⭐ 499 | 🐛 55 | 🌐 C | 📅 2026-09-17** - Uses ADB and device-specific GhostLock profiles for supported OnePlus, OPPO and Xiaomi builds. Upstream restricts use to authorized research and education; source has no project-wide license. `Proprietary`
+* **[RootMyS24](https://github.com/NanoTurtle1145/root-my-s24) ⭐ 155 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-29** - Uses Shizuku with GhostLock or a timer exploit on selected Galaxy builds. The app is GPL-3.0, but its payload build chain is not included in the repository. `Proprietary`
+* **[RootMyVivo](https://github.com/zenyxx-xd/RootMyVivo) ⭐ 135 | 🐛 74 | 🌐 Kotlin | 📅 2026-11-29** - Uses Shizuku or ADB for temporary root on supported vivo and iQOO builds; it can enable TCP debugging. Source has no project-wide license. `Proprietary`
+* **[GhostSam](https://github.com/snothin/GhostSam) ⭐ 107 | 🐛 13 | 🌐 C | 📅 2026-10-15** - Runs DirtyFrag or GhostLock with ADB on supported Samsung builds. The [MocLG fork](https://github.com/MocLG/GhostSam) ⭐ 2 | 🐛 0 | 🌐 C | 📅 2026-10-10 has its own device profiles. `FOSS`
+* **[DirtyInit](https://github.com/combeng6th/DirtyInit) ⭐ 74 | 🐛 2 | 🌐 C | 📅 2026-09-19** - Uses DirtyFrag to provide restricted init-context root commands on vulnerable Samsung builds through ADB; it is not a general su installer. `Proprietary`
+* **[Shark](https://github.com/Yunnijian/Shark-Releases) ⭐ 59 | 🐛 10 | 📅 2026-11-27** - Uses Shizuku or Stellar and a POSIX-timer exploit to load a KernelSU-compatible module on selected vulnerable OnePlus, OPPO, Realme and iQOO builds. Some bundled component licensing is unclear. `Proprietary`
+* **[SamTimer (yoro1836)](https://github.com/yoro1836/SamTimer) ⭐ 57 | 🐛 14 | 🌐 C | 📅 2026-11-08** - One-tap CVE-2026-98260 timer exploit for tested Samsung builds that late-loads a KernelSU-Next module through Shizuku, with auto-root after reboot and a safe-boot switch. Root lasts until reboot. Source has no project-wide license. `Proprietary`
 * **[SamTimer (RiosWesley)](https://github.com/RiosWesley/SamTimer) ⭐ 46 | 🐛 1 | 🌐 C | 📅 2026-11-04** - Galaxy S24 Ultra port of the CVE-2026-98260 timer exploit that late-loads a KDP-patched KernelSU 3.2.5 module through Shizuku. Root lasts until reboot, and a failed run can leave the device unstable until one. Source has no project-wide license. `Proprietary`
 * **[GhostLock Galaxy](https://github.com/wxxsfxyzm/GhostLock-Galaxy) ⚠️ Archived** - Runs GhostLock using ADB or Shizuku on specific Galaxy Z Fold6 kernel builds. `FOSS`
 * **[Anchor](https://github.com/byemaxx/ghostlock-anchor) ⭐ 36 | 🐛 8 | 🌐 C | 📅 2026-10-26** - Runs the ghostlock-oneplus chain through local ADB on supported builds for authorized research and education. Initial TCP ADB setup needs a computer and may expose a network debugging port. `Proprietary`
@@ -2996,20 +2996,20 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 * **[ANB Root](https://github.com/Chuniex-0631/honor-anb-an00-root) ⭐ 5 | 🐛 1 | 🌐 Java | 📅 2026-11-11** - Uses Shizuku and GhostLock to load KernelSU on specific HONOR 80 Pro Flat builds. `FOSS`
 
 > \[!TIP]
-> Our sister project [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 233 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28) maintains device/build sections, tools and module reports. Also see [Root Without Unlocking the Bootloader](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-without-unlocking-bootloader.md) and [Bootloader Mods & Temporary Root Solutions](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/temporary-root-solutions.md).
+> Our sister project [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 239 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29) maintains device/build sections, tools and module reports. Also see [Root Without Unlocking the Bootloader](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-without-unlocking-bootloader.md) and [Bootloader Mods & Temporary Root Solutions](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/temporary-root-solutions.md).
 
 ## Bootloop Protection
 
 * **[AshReXcue - Bootloop Protector](https://github.com/RipperHybrid/AshLooper) ⭐ 223 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-05** - Prevents boot loops caused by problematic root modules. `FOSS` `[M]` `[K]` `[A]`
-* **[YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) ⭐ 211 | 🐛 6 | 🌐 Shell | 📅 2026-09-06** - Monitors for boot loops and SystemUI failures and attempts recovery. `FOSS` `[M]` `[A]`
+* **[YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) ⭐ 212 | 🐛 6 | 🌐 Shell | 📅 2026-09-06** - Monitors for boot loops and SystemUI failures and attempts recovery. `FOSS` `[M]` `[A]`
 
 ## LSPosed & Xposed
 
 > \[!NOTE]
 > LSPosed allows you to use Xposed modules, that can modify or extend the functionality of your Android system and apps.
 
-* **[⭐ Vector](https://github.com/JingMatrix/Vector) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24** - Provides an LSPosed-based hooking framework with dynamic module loading. `FOSS` `[M]`
-* **[Vector-SR](https://github.com/byemaxx/Vector-SR) ⭐ 104 | 🐛 2 | 🌐 Java | 📅 2026-11-12** - Improves soft-restart recovery for Vector's ART hooking framework under Magisk or KernelSU with Zygisk. Android 8.1 to 17. `FOSS` `[M]` `[K]`
+* **[⭐ Vector](https://github.com/JingMatrix/Vector) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24** - Provides an LSPosed-based hooking framework with dynamic module loading. `FOSS` `[M]`
+* **[Vector-SR](https://github.com/byemaxx/Vector-SR) ⭐ 105 | 🐛 2 | 🌐 Java | 📅 2026-11-12** - Improves soft-restart recovery for Vector's ART hooking framework under Magisk or KernelSU with Zygisk. Android 8.1 to 17. `FOSS` `[M]` `[K]`
 * **[LSPosed](https://lsposed.zip)** - Provides an ART hooking framework using LSPlant and APIs compatible with the original Xposed. Runs through Riru or Zygisk. `Proprietary`
 
 > \[!TIP]
@@ -3020,9 +3020,9 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 > \[!NOTE]
 > **Metamodules** provides the core mounting infrastructure for the module system. Unlike regular modules that modify system files, metamodules control *how* regular modules are installed and mounted.
 
-* **[Meta-hybrid\_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) ⭐ 1,882 | 🐛 2 | 🌐 Rust | 📅 2026-11-28** - Three-engine mount orchestration (OverlayFS + Magic Mount + Kasumi LKM) with conflict monitor, SolidJS WebUI, auto-fallback, and EROFS storage backend support. `FOSS` `[K]` `[A]`
-* **[⭐ NoMount](https://github.com/maxsteeel/nomount) ⭐ 757 | 🐛 5 | 🌐 C | 📅 2026-11-26** - Mountless module injection: kernel VFS path redirection with per-app UID isolation and a WebUI, so injected files never appear in `/proc/mounts`. Needs kernel integration; prebuilt modules cover GKI kernels. `FOSS` `[K]` `[A]`
-* **[Magic Mount Metamodule](https://github.com/Tools-cx-app/meta-magic_mount-rs) ⭐ 642 | 🐛 3 | 🌐 Rust | 📅 2026-11-28** - Mounts root modules using an MKSU-based Magic Mount implementation. `FOSS` `[M]` `[K]` `[A]`
+* **[Meta-hybrid\_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) ⭐ 1,887 | 🐛 2 | 🌐 Rust | 📅 2026-11-28** - Three-engine mount orchestration (OverlayFS + Magic Mount + Kasumi LKM) with conflict monitor, SolidJS WebUI, auto-fallback, and EROFS storage backend support. `FOSS` `[K]` `[A]`
+* **[⭐ NoMount](https://github.com/maxsteeel/nomount) ⭐ 769 | 🐛 6 | 🌐 C | 📅 2026-11-26** - Mountless module injection: kernel VFS path redirection with per-app UID isolation and a WebUI, so injected files never appear in `/proc/mounts`. Needs kernel integration; prebuilt modules cover GKI kernels. `FOSS` `[K]` `[A]`
+* **[Magic Mount Metamodule](https://github.com/Tools-cx-app/meta-magic_mount-rs) ⭐ 645 | 🐛 3 | 🌐 Rust | 📅 2026-11-29** - Mounts root modules using an MKSU-based Magic Mount implementation. `FOSS` `[M]` `[K]` `[A]`
 * **[ZeroMount](https://github.com/Enginex0/zeromount) ⭐ 148 | 🐛 3 | 🌐 Rust | 📅 2026-04-15** - Mountless module loading with Kernel-level VFS path redirection & SUSFS integration, WebUI, bootloop guard, and strategy fallback. `FOSS` `[M]` `[K]` `[A]`
 * **[OverlayFS Enhanced](https://github.com/RipperHybrid/meta-overlayfsx) ⭐ 47 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-15** - Manages modules on an ext4 image overlay with a WebUI, mount inspector and conflict detection. `FOSS` `[K]`
 * **[NoMount Suite](https://github.com/Bouteillepleine/NoMount-Suite) ⭐ 33 | 🐛 1 | 🌐 Rust | 📅 2026-11-27** - Mountless module loading on the Prism kernel VFS engine, RRO theme overlays included, classifying every file under `/data/adb/modules/` at boot and programming the kernel over netlink. Needs a custom kernel carrying the Prism driver; beta, and OnePlus/Oppo `my_*` partitions still take a visible bind mount. `FOSS` `[M]` `[K]` `[A]`
@@ -3031,11 +3031,11 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 
 ## Module Managers
 
-* **[⭐ MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,279 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12** - Manages module repositories. `FOSS` `[M]` `[K]` `[A]` | [▶️](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl)
-* **[WebUI X Portable](https://github.com/MMRLApp/WebUI-X-Portable) ⭐ 719 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28** - Runs module WebUIs outside a module manager, with a DOM inspector, network monitor, file editor and plugin support across KernelSU, Magisk, APatch and ADB setups. `FOSS`
+* **[⭐ MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,281 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12** - Manages module repositories. `FOSS` `[M]` `[K]` `[A]` | [▶️](https://play.google.com/store/apps/details?id=com.dergoogler.mmrl)
+* **[WebUI X Portable](https://github.com/MMRLApp/WebUI-X-Portable) ⭐ 720 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-29** - Runs module WebUIs outside a module manager, with a DOM inspector, network monitor, file editor and plugin support across KernelSU, Magisk, APatch and ADB setups. `FOSS`
 * **[KPatch Next Module](https://github.com/KernelSU-Next/KPatch-Next-Module) ⭐ 536 | 🐛 9 | 🌐 JavaScript | 📅 2026-03-05** - Standalone implementation of KPM (KernelSU Patch Module) support for Magisk/KernelSU with WebUI. `FOSS` `[M]` `[K]` `[A]`
 * **[Magisk Manager for Recovery Mode](https://github.com/Rikj000/Magisk-Manager-for-Recovery-Mode) ⭐ 289 | 🐛 0 | 🌐 Shell | 📅 2026-04-04** - Manages Magisk modules from a custom recovery terminal. `FOSS` `[M]`
-* **[ScopeView](https://github.com/Xposed-Modules-Repo/io.github.zhongjitianqianguai.scopeview) ⭐ 62 | 🐛 0 | 📅 2026-11-23** - Shows which LSPosed modules target an app and updates installed modules individually or in batch. `Proprietary` `[LSP]`
+* **[ScopeView](https://github.com/Xposed-Modules-Repo/io.github.zhongjitianqianguai.scopeview) ⭐ 63 | 🐛 0 | 📅 2026-11-23** - Shows which LSPosed modules target an app and updates installed modules individually or in batch. `Proprietary` `[LSP]`
 * **[Modules Manager](https://github.com/rushiranpise/lsposed-modules-manager) ⭐ 30 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-07** - Finds, installs and updates Xposed/LSPosed modules. Declares itself as a self-scoped module for updates but does not hook apps. `FOSS` `[LSP]`
 * **[LSP Store](https://github.com/Xposed-Modules-Repo/io.github.tophtab.lspstore) ⭐ 20 | 🐛 0 | 📅 2026-11-21** - Updater and browser for LSPosed modules. `Proprietary` `[LSP]`
 * **[AROMA-Next-Installer](https://github.com/Miustone/AROMA-Next-Installer) ⭐ 6 | 🐛 0 | 🌐 C | 📅 2026-11-27** - Provides a touch installer and file manager for custom recovery, with templates for root modules. `FOSS`
@@ -3043,10 +3043,10 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 ## Root Detection & Testing
 
 * **[⭐ Android-Native-Root-Detector](https://github.com/reveny/Android-Native-Root-Detector) ⭐ 1,433 | 🐛 18 | 🌐 Kotlin | 📅 2026-04-11** - Detects root on Android devices. `FOSS`
-* **[Duck Detector](https://github.com/eltavine/Duck-Detector-Refactoring) ⭐ 1,390 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-28** - Android environment integrity inspection tool for root, hook, bootloader, SELinux, virtualization, and attestation signals. `FOSS`
+* **[Duck Detector](https://github.com/eltavine/Duck-Detector-Refactoring) ⭐ 1,398 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-29** - Android environment integrity inspection tool for root, hook, bootloader, SELinux, virtualization, and attestation signals. `FOSS`
 * **[MagiskDetection](https://github.com/apkunpacker/MagiskDetection) ⭐ 1,102 | 🐛 5 | 📅 2026-05-10** - Collects proof-of-concept apps for detecting root and Magisk. `Proprietary`
-* **[Detection](https://github.com/rushiranpise/detection) ⭐ 791 | 🐛 0 | 📅 2026-08-08** - Lists Android apps and tools that test a device for root, Xposed/LSPosed modules, custom ROMs, unlocked bootloaders, SafetyNet and Play Integrity, with package names and versions. `Proprietary`
-* **[Chunqiu Detector](https://github.com/mingzun09/Chunqiu-Detector-Problem-solution) ⭐ 614 | 🐛 0 | 🌐 HTML | 📅 2026-11-20** - Solutions, scripts, and modules for bypassing and troubleshooting Chunqiu Detector checks on rooted Android devices. `FOSS`
+* **[Detection](https://github.com/rushiranpise/detection) ⭐ 790 | 🐛 0 | 📅 2026-08-08** - Lists Android apps and tools that test a device for root, Xposed/LSPosed modules, custom ROMs, unlocked bootloaders, SafetyNet and Play Integrity, with package names and versions. `Proprietary`
+* **[Chunqiu Detector](https://github.com/mingzun09/Chunqiu-Detector-Problem-solution) ⭐ 617 | 🐛 0 | 🌐 HTML | 📅 2026-11-20** - Solutions, scripts, and modules for bypassing and troubleshooting Chunqiu Detector checks on rooted Android devices. `FOSS`
 * **[Key Attestation](https://github.com/VisionR1/KeyAttestation) ⭐ 598 | 🐛 1 | 🌐 Java | 📅 2026-10-17** - Generates, saves, parses and verifies Android key and ID attestation certificate chains for self-testing and diagnostics. `FOSS`
 * **[DirtySepolicy](https://github.com/LSPosed/DirtySepolicy) ⭐ 489 | 🐛 0 | 🌐 Java | 📅 2026-05-29** - Queries the device SELinux policy from an app zygote and reports the dirty rules injected by userspace root and hooking solutions. `FOSS`
 * **[GarudaDefender](https://github.com/kikyps/GarudaDefender) ⭐ 425 | 🐛 2 | 📅 2026-10-15** - RASP sample that reports root, hooking, emulator, debugger and memory-patch signals, shipped as an APK to test the framework's detection. `Proprietary`
@@ -3054,7 +3054,7 @@ Exploits such as **DirtyFrag (CVE-2026-43284)** and **GhostLock (CVE-2026-43499)
 * **[Demo](https://github.com/JingMatrix/Demo) ⭐ 125 | 🐛 6 | 🌐 C++ | 📅 2026-10-01** - Asks whether a library is injected into its address space, mounts are missing from its mount table, or a dirty SELinux policy is present; the detection target paired with NeoZygisk. `FOSS`
 * **[Kknd Root Detector](https://github.com/juanma0511/Kknd_Root_Detector) ⭐ 120 | 🐛 7 | 🌐 Kotlin | 📅 2026-10-01** - Deep root, hook framework, SELinux and system integrity detection combining native C++ and Kotlin checks. `FOSS`
 * **[FOSS Root Checker](https://github.com/Chill-Astro/FOSS-Root-Checker) ⭐ 104 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23** - Root checker that shows the checks it runs, with an offline build that leaves out the update checker. `FOSS`
-* **[PIF Detector](https://github.com/IR0NBYTE/playIntegrityFixDetector) ⭐ 85 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-20** - Detects modifications, bypasses or fixes applied to the Google Play Integrity API. `FOSS` `[M]` `[K]` `[A]`
+* **[PIF Detector](https://github.com/IR0NBYTE/playIntegrityFixDetector) ⭐ 86 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-20** - Detects modifications, bypasses or fixes applied to the Google Play Integrity API. `FOSS` `[M]` `[K]` `[A]`
 * **[⭐ Duck Detector Fork](https://github.com/rrr333nnn333/Duck-Detector-Refactoring) ⚠️ Archived** - Checks Android devices for root, hooking, boot-state, attestation and virtualization signals. `FOSS`
 * **[Android-Device-Trust](https://github.com/reveny/Android-Device-Trust) ⭐ 58 | 🐛 0 | 🌐 Python | 📅 2026-08-20** - Android device attestation and fingerprinting tool. `FOSS`
 * **[Play Integrity Alert](https://github.com/Xiddoc/PlayIntegrityAlert) ⭐ 45 | 🐛 2 | 🌐 Kotlin | 📅 2026-07-02** - Notifies when an app calls the Play Integrity API. `FOSS` `[LSP]`
@@ -3081,30 +3081,30 @@ Since Google's mid-2025 changes, `DEVICE_INTEGRITY` requires a **locked bootload
 
 </details>
 
-* **[TrickyStore](https://github.com/5ec1cff/TrickyStore) ⭐ 6,520 | 🐛 8 | 📅 2025-11-30** - Modifies the certificate chain for Android key attestation (keybox-based). The original/reference module. `Proprietary` `[M]` `[K]`
+* **[TrickyStore](https://github.com/5ec1cff/TrickyStore) ⭐ 6,523 | 🐛 8 | 📅 2025-11-30** - Modifies the certificate chain for Android key attestation (keybox-based). The original/reference module. `Proprietary` `[M]` `[K]`
 * **[⭐ Shamiko](https://github.com/LSPosed/LSPosed.github.io/releases) ⭐ 6,376 | 🐛 0 | 🌐 HTML | 📅 2026-07-29** - Hides Magisk root from detection. `Proprietary` `[M]`
-* **[Play Integrity Fork (PIF)](https://github.com/osm0sis/PlayIntegrityFork) ⭐ 4,732 | 🐛 0 | 🌐 Shell | 📅 2026-11-23** - Spoofs device properties to help obtain a Play Integrity device verdict; results depend on Google and the configured fingerprint. `FOSS` `[M]` `[A]`
-* **[⭐ HMA-OSS](https://github.com/frknkrc44/HMA-OSS) ⭐ 4,331 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - FOSS rewrite of Hide My Applist; hides your app list, settings, and package installers. `FOSS` `[LSP]`
-* **[Play Integrity Fix (inject)](https://github.com/KOWX712/PlayIntegrityFix) ⭐ 4,262 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** - Actively maintained fork using injected GMS/Play Store spoofing with a WebUI. `FOSS` `[M]`
-* **[Tricky Addon – Update Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) ⭐ 3,560 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-22** - KSU WebUI to configure TrickyStore's `target.txt`. `FOSS` `[K]` `[A]`
-* **[Integrity-Box](https://github.com/MeowDump/Integrity-Box) ⭐ 2,878 | 🐛 2 | 🌐 HTML | 📅 2026-11-28** - Combines Play Integrity fixes with keybox and target management, property spoofing and system environment cleanup in one module with a WebUI. `FOSS` `[M]` `[K]`
-* **[⭐ TEESimulator](https://github.com/JingMatrix/TEESimulator) ⭐ 2,850 | 🐛 22 | 🌐 C++ | 📅 2026-11-25** - Provides a software KeyMint for selected apps and signs attestations using a user-supplied keybox. `FOSS` `[M]` `[K]` `[A]`
+* **[Play Integrity Fork (PIF)](https://github.com/osm0sis/PlayIntegrityFork) ⭐ 4,736 | 🐛 0 | 🌐 Shell | 📅 2026-11-29** - Spoofs device properties to help obtain a Play Integrity device verdict; results depend on Google and the configured fingerprint. `FOSS` `[M]` `[A]`
+* **[⭐ HMA-OSS](https://github.com/frknkrc44/HMA-OSS) ⭐ 4,341 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28** - FOSS rewrite of Hide My Applist; hides your app list, settings, and package installers. `FOSS` `[LSP]`
+* **[Play Integrity Fix (inject)](https://github.com/KOWX712/PlayIntegrityFix) ⭐ 4,267 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** - Actively maintained fork using injected GMS/Play Store spoofing with a WebUI. `FOSS` `[M]`
+* **[Tricky Addon – Update Target List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List) ⭐ 3,565 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29** - KSU WebUI to configure TrickyStore's `target.txt`. `FOSS` `[K]` `[A]`
+* **[Integrity-Box](https://github.com/MeowDump/Integrity-Box) ⭐ 2,884 | 🐛 2 | 🌐 HTML | 📅 2026-11-29** - Combines Play Integrity fixes with keybox and target management, property spoofing and system environment cleanup in one module with a WebUI. `FOSS` `[M]` `[K]`
+* **[⭐ TEESimulator](https://github.com/JingMatrix/TEESimulator) ⭐ 2,851 | 🐛 22 | 🌐 C++ | 📅 2026-11-25** - Provides a software KeyMint for selected apps and signs attestations using a user-supplied keybox. `FOSS` `[M]` `[K]` `[A]`
 * **[Zygisk Assistant](https://github.com/snake-4/Zygisk-Assistant) ⭐ 2,693 | 🐛 19 | 🌐 C++ | 📅 2026-05-04** - Hides root on KernelSU, Magisk and APatch using Zygisk. `FOSS` `[M]` `[A]`
-* **[TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS) ⭐ 2,090 | 🐛 40 | 🌐 Kotlin | 📅 2026-07-11** - Fork of TEESimulator with native Rust certificate generation, key persistence, and AOSP-compliant attestation behavior. `FOSS` `[M]` `[K]` `[A]`
-* **[YuriKey](https://github.com/dpejoh/yurikey) ⭐ 1,984 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-22** - Configures keybox-based attestation with Tricky Store or TEESimulator for Play Integrity. `FOSS` `[M]` `[K]` `[A]`
-* **[TrickyStore OSS](https://github.com/beakthoven/TrickyStoreOSS) ⭐ 1,592 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-26** - Modifies Android key attestations using an optional keybox and configurable target apps. `FOSS` `[M]` `[K]`
-* **[Specter](https://github.com/dpejoh/specter) ⭐ 849 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-26** - Unified Play Integrity and root hiding stack for Android. Successor of Yurikey. `FOSS` `[M]` `[K]` `[A]`
-* **[OhMyKeymint](https://github.com/qwq233/OhMyKeymint) ⭐ 792 | 🐛 4 | 🌐 Rust | 📅 2026-11-28** - Custom keystore implementation for Android Keystore Spoofer. `FOSS` `[M]` `[K]`
+* **[TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS) ⭐ 2,091 | 🐛 40 | 🌐 Kotlin | 📅 2026-07-11** - Fork of TEESimulator with native Rust certificate generation, key persistence, and AOSP-compliant attestation behavior. `FOSS` `[M]` `[K]` `[A]`
+* **[YuriKey](https://github.com/dpejoh/yurikey) ⭐ 1,989 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-22** - Configures keybox-based attestation with Tricky Store or TEESimulator for Play Integrity. `FOSS` `[M]` `[K]` `[A]`
+* **[TrickyStore OSS](https://github.com/beakthoven/TrickyStoreOSS) ⭐ 1,594 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-26** - Modifies Android key attestations using an optional keybox and configurable target apps. `FOSS` `[M]` `[K]`
+* **[Specter](https://github.com/dpejoh/specter) ⭐ 850 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-26** - Unified Play Integrity and root hiding stack for Android. Successor of Yurikey. `FOSS` `[M]` `[K]` `[A]`
+* **[OhMyKeymint](https://github.com/qwq233/OhMyKeymint) ⭐ 796 | 🐛 4 | 🌐 Rust | 📅 2026-11-28** - Custom keystore implementation for Android Keystore Spoofer. `FOSS` `[M]` `[K]`
 * **[PlaycurlNEXT](https://github.com/daboynb/playcurlNEXT) ⭐ 773 | 🐛 0 | 🌐 Shell | 📅 2026-01-23** - Downloads and refreshes fingerprints for a supported Play Integrity Fix module. `FOSS` `[M]` `[K]`
-* **[Duck ToolBox](https://github.com/eltavine/Duck-ToolBox) ⭐ 506 | 🐛 16 | 🌐 Rust | 📅 2026-11-23** - Provides a WebUI for Tricky Store, TEESimulator and OhMyKeymint configuration, Remote Key Provisioning CSR creation and verification, and Qualcomm Keymaster device ID provisioning. `FOSS` `[M]` `[K]` `[A]`
+* **[Duck ToolBox](https://github.com/eltavine/Duck-ToolBox) ⭐ 508 | 🐛 16 | 🌐 Rust | 📅 2026-11-23** - Provides a WebUI for Tricky Store, TEESimulator and OhMyKeymint configuration, Remote Key Provisioning CSR creation and verification, and Qualcomm Keymaster device ID provisioning. `FOSS` `[M]` `[K]` `[A]`
 * **[Sensitive Props](https://github.com/Pixel-Props/sensitive-props) ⭐ 420 | 🐛 0 | 🌐 Shell | 📅 2026-09-12** - Modifies system properties and applies device-specific fixes to bypass SafetyNet/Play Integrity. `FOSS` `[M]` `[A]`
-* **[ReZygisk's Treat Wheel](https://github.com/PerformanC/Treat-Wheel-Zygisk) ⭐ 371 | 🐛 5 | 🌐 C | 📅 2026-11-12** - Hides Magisk and root traces for ReZygisk. `FOSS` `[M]` `[K]` `[A]`
-* **[fgetpriority](https://github.com/aerath-stuff/fgetpriority) ⭐ 283 | 🐛 4 | 🌐 C | 📅 2026-11-18** - Filters getpriority calls to assist app-list hiding; requires a matching loadable kernel module. `FOSS`
+* **[ReZygisk's Treat Wheel](https://github.com/PerformanC/Treat-Wheel-Zygisk) ⭐ 373 | 🐛 5 | 🌐 C | 📅 2026-11-12** - Hides Magisk and root traces for ReZygisk. `FOSS` `[M]` `[K]` `[A]`
+* **[fgetpriority](https://github.com/aerath-stuff/fgetpriority) ⭐ 286 | 🐛 4 | 🌐 C | 📅 2026-11-18** - Filters getpriority calls to assist app-list hiding; requires a matching loadable kernel module. `FOSS`
 * **[COPG-VD](https://github.com/VD171/COPG-VD) ⭐ 179 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28** - Global device fingerprint spoofing for Play Integrity across the whole device, including system apps, with per-app scope and a WebUI. `FOSS` `[M]` `[K]` `[A]`
 * **[UID Filter](https://github.com/longze777/UID-) ⭐ 104 | 🐛 0 | 🌐 C++ | 📅 2026-10-17** - Filters getpriority UID checks for selected apps using Zygisk on arm64 Android 13+. `FOSS`
 * **[DirtySepolicy Bypass](https://github.com/flipphoneguy/DirtySepolicy_Bypass) ⭐ 93 | 🐛 9 | 🌐 C++ | 📅 2026-06-19** - Bypasses new DirtySepolicy on rooted Android devices to keep apps working. `FOSS` `[M]` `[K]` `[A]`
+* **[RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match) ⭐ 46 | 🐛 2 | 🌐 Shell | 📅 2026-11-28** - Matches manufacturer properties to the active RKP keybox at boot for supported keystore modules. `FOSS` `[M]` `[K]` `[A]`
 * **[Komodo Build Props](https://github.com/Elcapitanoe/Komodo-Build-Prop#komodo-build-props) ⭐ 39 | 🐛 1 | 🌐 Python | 📅 2026-11-15** - Spoofs your device as a Pixel 9 Pro XL (komodo). `FOSS` `[M]` `[A]`
-* **[RKP Manufacturer Auto-Match](https://github.com/Najip/RKP-Mfr-Auto-Match) ⭐ 31 | 🐛 0 | 🌐 Shell | 📅 2026-11-28** - Matches manufacturer properties to the active RKP keybox at boot for supported keystore modules. `FOSS` `[M]` `[K]` `[A]`
 * **[AuditPatch](https://github.com/silvzr/AuditPatch) ⭐ 12 | 🐛 0 | 🌐 Shell | 📅 2026-05-04** - Hooks `logd` to replace sensitive SELinux contexts in the audit log, fixing AVC log leak detection without SUSFS or ZygiskNext. `Proprietary` `[M]` `[K]`
 * **[KernelNoSu](https://github.com/fatalcoder524/kernelnosu) ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2025-07-23** - Replaces KernelSU's kprobe-based su compatibility with a stealth su binary. Needs a kernel carrying the KernelNoSU core\_hook patch. `FOSS` `[K]`
 * **[Always Strong](https://gitlab.com/Evokerr/AlwaysStrong)** - Bundles TEESimulator-RS and PlayIntegrityFork into a single module for strong integrity on rooted devices. `FOSS` `[M]` `[K]` `[A]`
@@ -3125,11 +3125,11 @@ SUSFS (Systemless User Space File System) is a kernel-level module that allows r
 
 </details>
 
-* **[⭐ SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,810 | 🐛 4 | 🌐 HTML | 📅 2026-11-22** - Provides userspace controls and root hiding for SUSFS-patched KernelSU kernels. `FOSS` `[K]`
-* **[susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-for-lkm/) ⭐ 458 | 🐛 9 | 🌐 C | 📅 2026-11-28** - SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud. `FOSS` `[K]`
-* **[⭐ BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 455 | 🐛 5 | 🌐 HTML | 📅 2026-11-25** - Provides root hiding and spoofing using SUSFS on patched KernelSU kernels. `FOSS` `[K]`
-* **[SUSFS LKM Loader](https://github.com/matsuzaka-yuki/susfs-lkm-module) ⭐ 165 | 🐛 2 | 🌐 Python | 📅 2026-11-28** - KernelSU ZIP wrapper around a pinned inforcqb SUSFS LKM release, selecting the matching arm64 binary from `/proc/sys/kernel/osrelease` at install and every boot with no nearest-version fallback. `FOSS` `[K]`
-* **[SUSFS Studio](https://github.com/LyraVoid/SUSFS-Studio) ⭐ 31 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20** - Independent WebUI for SUSFS-capable devices with capability diagnostics, versioned rule archives and per-operation result reports. It does not install SUSFS itself. `FOSS` `[K]`
+* **[⭐ SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,814 | 🐛 4 | 🌐 HTML | 📅 2026-11-22** - Provides userspace controls and root hiding for SUSFS-patched KernelSU kernels. `FOSS` `[K]`
+* **[susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-for-lkm/) ⭐ 462 | 🐛 6 | 🌐 C | 📅 2026-11-29** - SUSFS ported to a loadable kernel module (LKM) for GKI/CFI devices, loaded via KernelSU ksud. `FOSS` `[K]`
+* **[⭐ BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 456 | 🐛 5 | 🌐 HTML | 📅 2026-11-29** - Provides root hiding and spoofing using SUSFS on patched KernelSU kernels. `FOSS` `[K]`
+* **[SUSFS LKM Loader](https://github.com/matsuzaka-yuki/susfs-lkm-module) ⭐ 166 | 🐛 3 | 🌐 Python | 📅 2026-11-28** - KernelSU ZIP wrapper around a pinned inforcqb SUSFS LKM release, selecting the matching arm64 binary from `/proc/sys/kernel/osrelease` at install and every boot with no nearest-version fallback. `FOSS` `[K]`
+* **[SUSFS Studio](https://github.com/LyraVoid/SUSFS-Studio) ⭐ 34 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29** - Independent WebUI for SUSFS-capable devices with capability diagnostics, versioned rule archives and per-operation result reports. It does not install SUSFS itself. `FOSS` `[K]`
 * **[SusDock](https://github.com/Nixie24/susdock) ⭐ 9 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-07** - Picks and installs the prebuilt SUSFS loadable kernel module that matches the device from upstream releases, with a WebUI for status, updates, log level and boot autoload. KernelSU, arm64, Android 12+. `FOSS` `[K]`
 * ~~ReSuSFS~~: Removed on author's request
 
@@ -3149,13 +3149,13 @@ A feature that lets modules inject code into Android's Zygote process for system
 <br>
 </details>
 
-* **[⭐ Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,204 | 🐛 7 | 🌐 C | 📅 2026-11-08** - Provides a standalone Zygisk implementation for root managers and a WebUI. `Proprietary` `[M]` `[K]` `[A]`
-* **[ReZygisk](https://github.com/PerformanC/ReZygisk) ⭐ 4,185 | 🐛 11 | 🌐 C | 📅 2026-11-21** - Provides a standalone Zygisk implementation with custom linkers and a status WebUI. `FOSS` `[M]` `[K]` `[A]`
-* **[NeoZygisk](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,669 | 🐛 11 | 🌐 C++ | 📅 2026-11-10** - Loads Zygisk modules using ptrace injection, with per-app mount isolation and trace-cleaning features. `FOSS` `[M]` `[K]` `[A]`
+* **[⭐ Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,217 | 🐛 7 | 🌐 C | 📅 2026-11-08** - Provides a standalone Zygisk implementation for root managers and a WebUI. `Proprietary` `[M]` `[K]` `[A]`
+* **[ReZygisk](https://github.com/PerformanC/ReZygisk) ⭐ 4,188 | 🐛 11 | 🌐 C | 📅 2026-11-21** - Provides a standalone Zygisk implementation with custom linkers and a status WebUI. `FOSS` `[M]` `[K]` `[A]`
+* **[NeoZygisk](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,673 | 🐛 11 | 🌐 C++ | 📅 2026-11-10** - Loads Zygisk modules using ptrace injection, with per-app mount isolation and trace-cleaning features. `FOSS` `[M]` `[K]` `[A]`
 * **[OnyxZygisk](https://github.com/OnyxZygisk/OnyxZygisk/) ⭐ 173 | 🐛 7 | 🌐 C++ | 📅 2026-11-27** - Loads Zygisk modules using ptrace, with a WebUI, hot-swappable FN modules and a denylist. `FOSS` `[M]` `[K]` `[A]`
-* **[YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) ⭐ 166 | 🐛 0 | 🌐 C++ | 📅 2026-11-28** - Runs Zygisk and ZN native modules using a kernel-based implementation with a status and settings WebUI. `FOSS` `[M]` `[K]` `[A]`
-* **[ZNNext](https://github.com/VeryBaaad/ZNNext) ⭐ 124 | 🐛 4 | 🌐 Rust | 📅 2026-11-28** - Loads Zygisk Next API modules on Android 5 and newer through Magisk, KernelSU or APatch. Not a Zygisk implementation itself. `FOSS` `[M]` `[K]` `[A]`
-* **[VexZygisk](https://github.com/LxyaoX/VexZygisk/) ⭐ 91 | 🐛 3 | 🌐 C | 📅 2026-11-18** - Standalone implementation of Zygisk for KernelSU and APatch. `FOSS` `[M]` `[K]` `[A]`
+* **[YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) ⭐ 169 | 🐛 0 | 🌐 C++ | 📅 2026-11-28** - Runs Zygisk and ZN native modules using a kernel-based implementation with a status and settings WebUI. `FOSS` `[M]` `[K]` `[A]`
+* **[ZNNext](https://github.com/VeryBaaad/ZNNext) ⭐ 126 | 🐛 4 | 🌐 Rust | 📅 2026-11-29** - Loads Zygisk Next API modules on Android 5 and newer through Magisk, KernelSU or APatch. Not a Zygisk implementation itself. `FOSS` `[M]` `[K]` `[A]`
+* **[VexZygisk](https://github.com/LxyaoX/VexZygisk/) ⭐ 90 | 🐛 3 | 🌐 C | 📅 2026-11-18** - Standalone implementation of Zygisk for KernelSU and APatch. `FOSS` `[M]` `[K]` `[A]`
 
 <details><summary><strong>Comparison table</strong></summary><br>
 
@@ -3180,29 +3180,29 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ## App & Package Management
 
-* **[⭐ App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,755 | 🐛 197 | 🌐 Java | 📅 2026-11-03** - A full-featured package manager and viewer for Android. `FOSS` | [🌱](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)
-* **[⭐ Droid-ify](https://github.com/Droid-ify/client) ⭐ 7,824 | 🐛 207 | 🌐 Kotlin | 📅 2026-11-22** - F-Droid client with Material UI and auto updating apps using root. `FOSS` | [🌱](https://f-droid.org/packages/com.looker.droidify)
-* **[⭐ InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) ⭐ 7,728 | 🐛 42 | 🌐 Kotlin | 📅 2026-11-28** - Installs APKs and split packages using Shizuku, root, Dhizuku or the system installer. `FOSS` `[LSP]`
-* **[⭐ Hail](https://github.com/aistra0528/Hail) ⭐ 7,525 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26** - Disable / Hide / Suspend / Uninstall Android apps. `FOSS` | [🌱](https://f-droid.org/packages/com.aistra.hail/)
-* **[Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,760 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23** - Browses and installs apps from F-Droid repositories. `FOSS` | [🌱](https://f-droid.org/packages/com.machiav3lli.fdroid)
-* **[Aurora Store](https://github.com/whyorean/AuroraStore) ⭐ 3,375 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-28** - A Google Play Store client to search, view app details, and download APKs directly to your device. `FOSS` | [🌱](https://f-droid.org/packages/com.aurora.store/)
-* **[⭐ Zygisk Detach](https://github.com/j-hc/zygisk-detach) ⭐ 2,226 | 🐛 2 | 🌐 Rust | 📅 2026-09-20** - Detaches installed apps from the Play Store by hooking Binder. `FOSS` `[M]` `[K]`
-* **[Inure](https://github.com/Hamza417/Inure) ⭐ 2,023 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-25** - Manages apps, APKs and app components with root or Shizuku; some features require a paid license. `FOSS` | [🌱](https://f-droid.org/en/packages/app.simple.inure/) | [▶️](https://play.google.com/store/apps/details?id=app.simple.inure.play)
-* **[Universal Installer](https://github.com/pass-with-high-score/universal-installer) ⭐ 1,859 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-28** - Install and manage APK packages with split APK support. `FOSS` `[LSP]`
-* **[InxLocker](https://github.com/Chimioo/InxLocker) ⭐ 1,168 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-18** - Intercepts/forwards Android system application installation and uninstallation requests, redirecting them to your specified installer app. `FOSS` `[LSP]`
-* **[Package Manager](https://github.com/SmartPack/PackageManager) ⭐ 876 | 🐛 76 | 🌐 Java | 📅 2026-11-28** - Manages system and user apps installed on an Android device. `FOSS` | [🌱](https://f-droid.org/packages/com.smartpack.packagemanager) | [▶️](https://play.google.com/store/apps/details?id=com.smartpack.packagemanager)
+* **[⭐ App Manager](https://github.com/MuntashirAkon/AppManager) ⭐ 9,764 | 🐛 198 | 🌐 Java | 📅 2026-11-03** - A full-featured package manager and viewer for Android. `FOSS` | [🌱](https://f-droid.org/packages/io.github.muntashirakon.AppManager/)
+* **[⭐ Droid-ify](https://github.com/Droid-ify/client) ⭐ 7,832 | 🐛 209 | 🌐 Kotlin | 📅 2026-11-22** - F-Droid client with Material UI and auto updating apps using root. `FOSS` | [🌱](https://f-droid.org/packages/com.looker.droidify)
+* **[⭐ InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived) ⭐ 7,743 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-29** - Installs APKs and split packages using Shizuku, root, Dhizuku or the system installer. `FOSS` `[LSP]`
+* **[⭐ Hail](https://github.com/aistra0528/Hail) ⭐ 7,546 | 🐛 184 | 🌐 Kotlin | 📅 2026-11-26** - Disable / Hide / Suspend / Uninstall Android apps. `FOSS` | [🌱](https://f-droid.org/packages/com.aistra.hail/)
+* **[Neo Store](https://github.com/NeoApplications/Neo-Store) ⭐ 5,767 | 🐛 126 | 🌐 Kotlin | 📅 2026-10-23** - Browses and installs apps from F-Droid repositories. `FOSS` | [🌱](https://f-droid.org/packages/com.machiav3lli.fdroid)
+* **[Aurora Store](https://github.com/whyorean/AuroraStore) ⭐ 3,384 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-28** - A Google Play Store client to search, view app details, and download APKs directly to your device. `FOSS` | [🌱](https://f-droid.org/packages/com.aurora.store/)
+* **[⭐ Zygisk Detach](https://github.com/j-hc/zygisk-detach) ⭐ 2,227 | 🐛 2 | 🌐 Rust | 📅 2026-09-20** - Detaches installed apps from the Play Store by hooking Binder. `FOSS` `[M]` `[K]`
+* **[Inure](https://github.com/Hamza417/Inure) ⭐ 2,024 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Manages apps, APKs and app components with root or Shizuku; some features require a paid license. `FOSS` | [🌱](https://f-droid.org/en/packages/app.simple.inure/) | [▶️](https://play.google.com/store/apps/details?id=app.simple.inure.play)
+* **[Universal Installer](https://github.com/pass-with-high-score/universal-installer) ⭐ 1,866 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-29** - Install and manage APK packages with split APK support. `FOSS` `[LSP]`
+* **[InxLocker](https://github.com/Chimioo/InxLocker) ⭐ 1,175 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-18** - Intercepts/forwards Android system application installation and uninstallation requests, redirecting them to your specified installer app. `FOSS` `[LSP]`
+* **[Package Manager](https://github.com/SmartPack/PackageManager) ⭐ 879 | 🐛 76 | 🌐 Java | 📅 2026-11-29** - Manages system and user apps installed on an Android device. `FOSS` | [🌱](https://f-droid.org/packages/com.smartpack.packagemanager) | [▶️](https://play.google.com/store/apps/details?id=com.smartpack.packagemanager)
 * **[PI (PackageInstaller)](https://github.com/SanmerApps/PI) ⭐ 710 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Package installer that installs and updates APKs through a root or Shizuku installation service. `FOSS`
-* **[Thor](https://github.com/trinadhthatakula/Thor) ⭐ 676 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-28** - Android App Manager and App Installer utility. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.valhalla.thor) | [▶️](https://play.google.com/store/apps/details?id=com.valhalla.thor)
-* **[BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) ⭐ 597 | 🐛 0 | 🌐 Shell | 📅 2026-09-11** - Patches packages to fix DroidGuard UNKNOWN\_INSTALLED issues. `FOSS` `[LSP]`
-* **[Buge App Manager](https://github.com/BugeStudioTeam/Buge-App-Manager) ⭐ 366 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Manages apps and permissions using Shizuku, Dhizuku, root or ADB. `FOSS`
-* **[Let Me Downgrade](https://github.com/DavidBerdik/Let-Me-Downgrade) ⭐ 320 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23** - Add support for downgrading apps on Android 12 through 15 QPR1. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/com.berdik.letmedowngrade/) | [▶️](https://play.google.com/store/apps/details?id=com.berdik.letmedowngrade)
+* **[Thor](https://github.com/trinadhthatakula/Thor) ⭐ 676 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-29** - Android App Manager and App Installer utility. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.valhalla.thor) | [▶️](https://play.google.com/store/apps/details?id=com.valhalla.thor)
+* **[BetterKnownInstalled](https://github.com/Pixel-Props/BetterKnownInstalled) ⭐ 599 | 🐛 0 | 🌐 Shell | 📅 2026-09-11** - Patches packages to fix DroidGuard UNKNOWN\_INSTALLED issues. `FOSS` `[LSP]`
+* **[Buge App Manager](https://github.com/BugeStudioTeam/Buge-App-Manager) ⭐ 368 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Manages apps and permissions using Shizuku, Dhizuku, root or ADB. `FOSS`
+* **[Let Me Downgrade](https://github.com/DavidBerdik/Let-Me-Downgrade) ⭐ 321 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23** - Add support for downgrading apps on Android 12 through 15 QPR1. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/com.berdik.letmedowngrade/) | [▶️](https://play.google.com/store/apps/details?id=com.berdik.letmedowngrade)
 * **[Update Locker](https://github.com/Xposed-Modules-Repo/ru.mike.updatelocker/) ⭐ 255 | 🐛 7 | 📅 2026-03-10** - Block updates (and auto-updates) selected apps via popular markets including Google Play Market, Huawei AppGallery and Samsung Galaxy Store. `Proprietary`
 * **[Disable Target API Block](https://github.com/buttercookie42/DisableTargetAPIBlock) ⭐ 241 | 🐛 2 | 🌐 Java | 📅 2025-10-18** - Allows installing apps that target old API levels on Android 14 and later. `FOSS` `[LSP]`
 * **[Play Version Spoofer](https://github.com/byemaxx/PlayVersionSpoofer) ⭐ 176 | 🐛 0 | 🌐 Kotlin | 📅 2026-08-18** - Prevents the Google Play Store from automatically updating itself. `FOSS` `[LSP]`
 * **[AlterInstaller](https://github.com/chenxiaolong/AlterInstaller) ⭐ 139 | 🐛 1 | 🌐 Java | 📅 2026-09-27** - Spoof Android package manager installer fields to bypass installation restrictions. `FOSS` `[M]` `[K]`
 * **[BanUninstall](https://github.com/TinyHai/BanUninstall/) ⭐ 64 | 🐛 2 | 🌐 Kotlin | 📅 2026-07-19** - Prevents apps from being uninstalled or apps' data from being cleared. `FOSS` `[LSP]`
-* **[VD-Installer](https://github.com/VD171/VD-Installer) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27** - Installs single, batch and split APKs (xapk/apkm/apks) from a root WebUI, with a Play Protect verifier toggle and install-source spoofing. `FOSS` `[M]` `[K]` `[A]`
-* **[Updates Manager Extended](https://github.com/Senliast/xposed-modules/tree/main/Updates_Manager_Extended) ⭐ 24 | 🐛 0 | 🌐 Java | 📅 2026-11-24** - Allows to block app updates (including automatic updates) for specific apps, no matter from which app store they were installed. `FOSS` `[LSP]`
+* **[VD-Installer](https://github.com/VD171/VD-Installer) ⭐ 28 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29** - Installs single, batch and split APKs (xapk/apkm/apks) from a root WebUI, with a Play Protect verifier toggle and install-source spoofing. `FOSS` `[M]` `[K]` `[A]`
+* **[Updates Manager Extended](https://github.com/Senliast/xposed-modules/tree/main/Updates_Manager_Extended) ⭐ 25 | 🐛 0 | 🌐 Java | 📅 2026-11-24** - Allows to block app updates (including automatic updates) for specific apps, no matter from which app store they were installed. `FOSS` `[LSP]`
 * **[Auto Uninstaller](https://github.com/meerazi/auto-uninstaller) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2025-11-24** - Automatically uninstall blacklisted apps. `FOSS` `[K]` `[A]`
 * **[pm-install-from-anywhere](https://github.com/1ndevelopment/pm-install-from-anywhere) ⭐ 1 | 🐛 0 | 📅 2026-10-09** - Lets the pm CLI install APKs from any filesystem path by relaxing SELinux rules. Tested on Android 14. `FOSS` `[M]` `[K]`
 * **[App Manager](https://play.google.com/store/apps/details?id=com.lb.app_manager)** - A feature rich app manager with batch operation support. `Proprietary`
@@ -3216,9 +3216,9 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ## Boot & Startup
 
-* **[Live Boot Module](https://github.com/symbuzzer/livebootmodule) ⭐ 469 | 🐛 7 | 🌐 Shell | 📅 2026-09-03** - Enables unix-style (verbose) boot animation for Android devices. `FOSS` `[M]` `[K]` `[A]`
+* **[Live Boot Module](https://github.com/symbuzzer/livebootmodule) ⭐ 470 | 🐛 7 | 🌐 Shell | 📅 2026-09-03** - Enables unix-style (verbose) boot animation for Android devices. `FOSS` `[M]` `[K]` `[A]`
 * **[video-to-bootanimation](https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation) ⭐ 133 | 🐛 12 | 🌐 Shell | 📅 2026-09-06** - Sets videos as Android boot animations. `FOSS` `[M]`
-* **[Samsung Boot Animation Module](https://github.com/John0n1/SMbootFX) ⭐ 99 | 🐛 2 | 🌐 Shell | 📅 2026-10-05** - Custom boot animations for Samsung devices via Magisk. `FOSS` `[M]`
+* **[Samsung Boot Animation Module](https://github.com/John0n1/SMbootFX) ⭐ 100 | 🐛 2 | 🌐 Shell | 📅 2026-10-05** - Custom boot animations for Samsung devices via Magisk. `FOSS` `[M]`
 * **[fancyboot](https://github.com/Dr-TSNG/fancyboot) ⭐ 23 | 🐛 0 | 🌐 Rust | 📅 2026-09-09** - Takes over the boot animation through Zygisk Next to show live kernel and logcat output or play your own bootanimation.zip, with a WebUI for fonts, margins and log levels and on-device preview. Android 17 arm64, Zygisk Next 1.5.0+. `Proprietary` `[M]` `[K]` `[A]`
 * **[BootStudio](https://github.com/gauthier1024/BootStudio) ⭐ 19 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-09** - Boot animation manager and creator that bind-mounts custom animations systemlessly through a module, with import/export, in-app live preview and a community store. Magisk, KernelSU and APatch; Samsung devices are not supported. `FOSS` `[M]` `[K]` `[A]`
 * **[Bootanimation Module](https://github.com/readonlynux/bootanimation-module) ⭐ 16 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-02** - A systemless boot animation replacer using early-boot (post-fs-data) bind-mounts, without requiring OverlayFS. OneUI (Samsung) ROMS are not supported. `FOSS` `[M]` `[K]` `[A]`
@@ -3227,7 +3227,7 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ## Permissions & AppOps
 
-* **[Thanox](https://github.com/Tornaco/Thanox) ⭐ 3,374 | 🐛 475 | 🌐 Java | 📅 2026-11-19** - A system management tool that provide convenient functions like application startup management, background management, permission management etc. `FOSS` `[LSP]` | [▶️](https://play.google.com/store/apps/details?id=github.tornaco.android.thanos.pro\&hl=en\&gl=US)
+* **[Thanox](https://github.com/Tornaco/Thanox) ⭐ 3,377 | 🐛 474 | 🌐 Java | 📅 2026-11-19** - A system management tool that provide convenient functions like application startup management, background management, permission management etc. `FOSS` `[LSP]` | [▶️](https://play.google.com/store/apps/details?id=github.tornaco.android.thanos.pro\&hl=en\&gl=US)
 * **[PermissionManagerX](https://github.com/mirfatif/PermissionManagerX) ⭐ 826 | 🐛 10 | 🌐 HTML | 📅 2026-09-29** - eXtended Permission Manager for Android to view and set Manifest Permissions and AppOps. `FOSS` | [🌱](https://f-droid.org/packages/com.mirfatif.permissionmanagerx) | [▶️](https://play.google.com/store/apps/details?id=com.mirfatif.permissionmanagerx)
 * **[AppOps](https://play.google.com/store/apps/details?id=rikka.appops)** - Control the hidden appops conveniently. `Proprietary`
 * **[Permission Ruler](https://play.google.com/store/apps/details?id=com.stefanosiano.permissionruler\&hl=en)** - Automatically manages app permissions when the screen is off for enhanced privacy. `Proprietary`
@@ -3237,19 +3237,19 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ## System Information & Diagnostics
 
-* **[VD Google](https://github.com/VD171/VD-Google) ⭐ 151 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - Shows locally stored Google RCS, Wallet and Play Integrity information without network access. `FOSS` `[M]` `[K]` `[A]`
+* **[VD Google](https://github.com/VD171/VD-Google) ⭐ 151 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Shows locally stored Google RCS, Wallet and Play Integrity information without network access. `FOSS` `[M]` `[K]` `[A]`
 * **[Infamick Script](https://github.com/Infamousmick/Infamick-script/) ⭐ 91 | 🐛 0 | 🌐 Shell | 📅 2026-04-15** - Provides access to system information and settings. `FOSS` `[M]` `[A]`
 * **[Castro - system info](https://play.google.com/store/apps/details?id=com.itemstudio.castro)** - A huge collection of information about your device and a set of tools for monitoring its status. `Proprietary`
 * **[Device Info HW](https://play.google.com/store/apps/details?id=ru.andr7e.deviceinfohw)** - A hardware and software information app for Android devices. `Proprietary`
 
 ## System Tweaks
 
-* **[AnyWebView](https://github.com/neoblackxt/AnyWebView) ⭐ 350 | 🐛 2 | 🌐 Java | 📅 2026-11-25** - Detects every installed WebView and adds it to the Developer options WebView implementation list. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/packages/com.thinkdifferent.anywebview)
+* **[AnyWebView](https://github.com/neoblackxt/AnyWebView) ⭐ 352 | 🐛 2 | 🌐 Java | 📅 2026-11-25** - Detects every installed WebView and adds it to the Developer options WebView implementation list. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/packages/com.thinkdifferent.anywebview)
 * **[TWRP A/B Retention Script](https://github.com/Magisk-Modules-Repo/twrp-keep) ⭐ 281 | 🐛 0 | 🌐 Shell | 📅 2026-08-08** - Keep TWRP installed after an A/B OTA. `FOSS` `[M]`
 * **[Noogle Magisk](https://github.com/SelfRef/noogle-magisk) ⭐ 159 | 🐛 3 | 🌐 Shell | 📅 2026-11-13** - Magisk modules for removing/replacing Google applications on stock Android 11-15. `FOSS` `[M]`
-* **[MiPushFramework](https://github.com/magisk317/MiPushFramework) ⭐ 137 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Provides Xiaomi system-level push service as com.xiaomi.xmsf on non-MIUI devices with notification rewriting and HyperIsland support. `FOSS` `[LSP]`
-* **[Vanadium WebView & Browser](https://github.com/NoneBaiano/Vanadium-WebViewBrowser) ⭐ 83 | 🐛 10 | 🌐 Shell | 📅 2026-10-29** - Replaces the system WebView with Vanadium WebView and installs the Vanadium browser. `FOSS` `[M]` `[K]`
-* **[Dsu Extended](https://github.com/kerneldroid/Dsu-Extended) ⭐ 52 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Installs GSIs over DSU with a pre-install compatibility check that reads the image and verifies Treble, ABI, SDK and storage before writing anything. Runs with root, Shizuku or Dhizuku. `FOSS`
+* **[MiPushFramework](https://github.com/magisk317/MiPushFramework) ⭐ 137 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Provides Xiaomi system-level push service as com.xiaomi.xmsf on non-MIUI devices with notification rewriting and HyperIsland support. `FOSS` `[LSP]`
+* **[Vanadium WebView & Browser](https://github.com/NoneBaiano/Vanadium-WebViewBrowser) ⭐ 84 | 🐛 10 | 🌐 Shell | 📅 2026-10-29** - Replaces the system WebView with Vanadium WebView and installs the Vanadium browser. `FOSS` `[M]` `[K]`
+* **[Dsu Extended](https://github.com/kerneldroid/Dsu-Extended) ⭐ 52 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Installs GSIs over DSU with a pre-install compatibility check that reads the image and verifies Treble, ABI, SDK and storage before writing anything. Runs with root, Shizuku or Dhizuku. `FOSS`
 * **[Secure Element Access](https://github.com/jqssun/android-se-access) ⭐ 38 | 🐛 0 | 🌐 Kotlin | 📅 2026-04-25** - Enable access to secure element for trusted apps. `FOSS`
 * **[Cromite SystemWebView](https://github.com/hddq/magisk-cromite-webview) ⭐ 29 | 🐛 0 | 🌐 Shell | 📅 2026-11-06** - Replaces the Android System WebView with Cromite WebView. `FOSS` `[M]`
 * **[HyperOS Accessibility Fix](https://github.com/chkndrp/hyperos-accessibility-fix) ⭐ 23 | 🐛 0 | 🌐 Shell | 📅 2026-11-26** - Stop HyperOS from randomly disabling accessibility services. `FOSS` `[M]` `[K]`
@@ -3257,7 +3257,7 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 * **[Disable Low Ram Flag](https://github.com/Magisk-Modules-Alt-Repo/disable-low-ram) ⭐ 17 | 🐛 0 | 🌐 Shell | 📅 2026-05-11** - Disable Low‑RAM flag on Android Go devices. `FOSS` `[M]`
 * **[Multi Userui Enabler](https://github.com/InsertX2k/multiuseruienabler) ⭐ 10 | 🐛 0 | 🌐 Shell | 📅 2025-12-19** - Attempts to enable the multi-user interface. `FOSS` `[M]`
 * **[Block OTA Update](https://github.com/manhgdev/Block-OTA-Update) ⭐ 9 | 🐛 1 | 🌐 Shell | 📅 2026-08-11** - Blocks Pixel system-update prompts and background OTA flows with intent firewall rules. Other vendors need the manual block command; reboot required. `FOSS` `[M]` `[K]` `[A]`
-* **[Asrish](https://github.com/otouotouotou/Asrish) ⭐ 6 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - Adjusts per-app orientation, fullscreen, DPI and screenshot settings on Android 11+. `FOSS` `[LSP]`
+* **[Asrish](https://github.com/otouotouotou/Asrish) ⭐ 7 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - Adjusts per-app orientation, fullscreen, DPI and screenshot settings on Android 11+. `FOSS` `[LSP]`
 * **[Legacy WebView Magisk](https://github.com/tangshui9527/legacy-webview-magisk) ⭐ 1 | 🐛 0 | 🌐 Shell | 📅 2026-09-11** - Build script that downloads an upstream AOSP Chromium prebuilt and produces a Magisk module replacing the system WebView on Android 5.1-7.1, where the RRO overlay and `webviewupdate` mechanisms used by Android 8+ modules do not exist. `FOSS` `[M]`
 
 ### VBMeta Mods
@@ -3282,22 +3282,22 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 * **[⭐ PixelXpert](https://github.com/siavash79/PixelXpert) ⚠️ Archived** - Customizes system UI and framework settings on stock Google Pixel firmware; the project is archived. `FOSS` `[M]` `[LSP]`
 * **[SystemUI Tuner](https://github.com/zacharee/Tweaker?tab=readme-ov-file) ⭐ 1,785 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-04** - View and modify hidden settings on Android devices. `FOSS` `[M]`
-* **[PIXELIFY NEXT](https://github.com/BasGame1/Pixelify-Next) ⭐ 346 | 🐛 3 | 🌐 Shell | 📅 2026-11-24** - Enables the Pixel UI and some Pixel-exclusive features. `FOSS` `[M]`
-* **[PixelUpdater](https://github.com/PixelUpdater/PixelUpdater) ⭐ 241 | 🐛 7 | 🌐 Kotlin | 📅 2026-05-11** - Installs Google Pixel A/B OTA updates and patches Magisk afterward; incremental updates are not supported. `FOSS` `[M]`
-* **[PixelXpert-Next](https://github.com/anirudhgupta109/PixelXpert-Next) ⭐ 138 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Continues PixelXpert customizations for Google Pixel stock firmware on Android 17+; uses both Xposed and Magisk. `FOSS` `[M]` `[LSP]`
+* **[PIXELIFY NEXT](https://github.com/BasGame1/Pixelify-Next) ⭐ 348 | 🐛 3 | 🌐 Shell | 📅 2026-11-24** - Enables the Pixel UI and some Pixel-exclusive features. `FOSS` `[M]`
+* **[PixelUpdater](https://github.com/PixelUpdater/PixelUpdater) ⭐ 240 | 🐛 7 | 🌐 Kotlin | 📅 2026-05-11** - Installs Google Pixel A/B OTA updates and patches Magisk afterward; incremental updates are not supported. `FOSS` `[M]`
+* **[PixelXpert-Next](https://github.com/anirudhgupta109/PixelXpert-Next) ⭐ 140 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Continues PixelXpert customizations for Google Pixel stock firmware on Android 17+; uses both Xposed and Magisk. `FOSS` `[M]` `[LSP]`
 
 ### ColorOS (Oppo)
 
-* **[LuckyTool](https://github.com/Xposed-Modules-Repo/com.luckyzyx.luckytool/blob/main/README_EN.md) ⭐ 2,000 | 🐛 8 | 📅 2026-04-26** - Adds functionality and optimizations to ColorOS. `Proprietary` `[LSP]`
-* **[OShin](https://github.com/suqi8/OShin/blob/master/README_EN.md) ⭐ 1,329 | 🐛 73 | 🌐 Kotlin | 📅 2026-11-17** - Customizes the status bar, Control Center, launcher and lock screen on ColorOS 16. `FOSS` `[LSP]`
+* **[LuckyTool](https://github.com/Xposed-Modules-Repo/com.luckyzyx.luckytool/blob/main/README_EN.md) ⭐ 2,001 | 🐛 8 | 📅 2026-04-26** - Adds functionality and optimizations to ColorOS. `Proprietary` `[LSP]`
+* **[OShin](https://github.com/suqi8/OShin/blob/master/README_EN.md) ⭐ 1,332 | 🐛 74 | 🌐 Kotlin | 📅 2026-11-17** - Customizes the status bar, Control Center, launcher and lock screen on ColorOS 16. `FOSS` `[LSP]`
 * **[ColorOSNotifyIcon](https://github.com/fankes/ColorOSNotifyIcon) ⭐ 308 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Normalizes ColorOS notification icons to the stock monochrome specification, including colorful third-party icons that ColorOS 15 and newer force to the app icon. `FOSS` `[LSP]`
-* **[NeXtep](https://github.com/lujinxin/NeXtep) ⭐ 201 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-22** - Adds a Smartisan OneStep-style side workspace to ColorOS 16/17 with a main window and three live task slots. `FOSS` `[LSP]`
+* **[NeXtep](https://github.com/lujinxin/NeXtep) ⭐ 202 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-22** - Adds a Smartisan OneStep-style side workspace to ColorOS 16/17 with a main window and three live task slots. `FOSS` `[LSP]`
 * **[OPCameraPro](https://github.com/Xposed-Modules-Repo/com.tlsu.opluscamerapro) ⭐ 154 | 🐛 0 | 📅 2026-05-31** - Adds AI functions and camera and photo tweaks to ColorOS and realme UI. `Proprietary` `[LSP]`
-* **[FCMFix ColorOS](https://github.com/ByteJuno/fcmfix-coloros) ⭐ 152 | 🐛 2 | 🌐 Java | 📅 2026-11-06** - Restores Google FCM push delivery on Chinese ColorOS 16/17 by lifting the background restrictions that block Google services. `FOSS` `[LSP]`
+* **[FCMFix ColorOS](https://github.com/ByteJuno/fcmfix-coloros) ⭐ 153 | 🐛 1 | 🌐 Java | 📅 2026-11-29** - Restores Google FCM push delivery on Chinese ColorOS 16/17 by lifting the background restrictions that block Google services. `FOSS` `[LSP]`
 * **[AstraFlow](https://github.com/Xposed-Modules-Repo/com.astraflow.tool) ⭐ 65 | 🐛 0 | 📅 2026-11-21** - Enhances Fluid Cloud with live lyrics, resident capsules and status bar tweaks on ColorOS 16 and realme UI 7. `Proprietary` `[LSP]`
-* **[ColorOS Mod](https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod) ⭐ 48 | 🐛 0 | 📅 2026-11-28** - Customizes the desktop, Control Center and system interface on ColorOS. `FOSS` `[LSP]`
+* **[ColorOS Mod](https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod) ⭐ 48 | 🐛 0 | 📅 2026-11-29** - Customizes the desktop, Control Center and system interface on ColorOS. `FOSS` `[LSP]`
 * **[Oplus Launcher Radius Optimization](https://github.com/Qjj7679/Oplus-Luncher-RadiusOptimization) ⭐ 10 | 🐛 0 | 🌐 Kotlin | 📅 2026-04-23** - Adjusts the corner radius of recent-task cards in the ColorOS launcher. `FOSS` `[LSP]`
-* **[Miband-OPlusBridge](https://github.com/Xposed-Modules-Repo/io.github.miam1ku.mibandoplusbridge) ⭐ 5 | 🐛 0 | 📅 2026-11-25** - Bridges Xiaomi bands paired over SPP into the ColorOS device space and OPPO Health, writing steps, heart rate and sleep there and forwarding notifications, calls and playback to the band. Requires LSPosed and root; Mi Band 11 verified. `FOSS` `[LSP]`
+* **[Miband-OPlusBridge](https://github.com/Xposed-Modules-Repo/io.github.miam1ku.mibandoplusbridge) ⭐ 6 | 🐛 0 | 📅 2026-11-25** - Bridges Xiaomi bands paired over SPP into the ColorOS device space and OPPO Health, writing steps, heart rate and sleep there and forwarding notifications, calls and playback to the band. Requires LSPosed and root; Mi Band 11 verified. `FOSS` `[LSP]`
 
 ### Flyme (Meizu)
 
@@ -3309,26 +3309,26 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ### HyperOS (Xiaomi)
 
-* **[⭐ HyperCeiler](https://github.com/ReChronoRain/HyperCeiler/blob/main/README_en-US.md) ⭐ 5,839 | 🐛 310 | 🌐 Java | 📅 2026-11-26** - Customizes HyperOS system UI, launcher and other system apps on Android 15 and 16. `FOSS` `[LSP]`
-* **[Pengeek](https://github.com/monwf/customiuizer) ⭐ 1,526 | 🐛 41 | 🌐 Java | 📅 2026-11-07** - Customizes the status bar, notifications, launcher and gestures on HyperOS 4 and Android 17+. `FOSS` `[LSP]`
-* **[HyperChanger](https://github.com/ColdP/HyperChanger) ⭐ 419 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28** - Customizes the Control Center, system UI, lock screen and camera on HyperOS 4. `FOSS` `[LSP]`
-* **[Hyper Helper](https://github.com/HowieHChen/XiaomiHelper/blob/master/README_EN-US.md) ⭐ 388 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - Customizes HyperOS; developed on the China ROM for Xiaomi 15 Pro. `FOSS` `[LSP]`
-* **[Hyper Unlocked](https://github.com/ukriu/HyperUnlocked) ⭐ 279 | 🐛 20 | 🌐 Shell | 📅 2026-10-17** - Enables selected camera, display and interface features on MIUI and HyperOS devices. `FOSS` `[M]` `[A]`
+* **[⭐ HyperCeiler](https://github.com/ReChronoRain/HyperCeiler/blob/main/README_en-US.md) ⭐ 5,841 | 🐛 307 | 🌐 Java | 📅 2026-11-29** - Customizes HyperOS system UI, launcher and other system apps on Android 15 and 16. `FOSS` `[LSP]`
+* **[Pengeek](https://github.com/monwf/customiuizer) ⭐ 1,528 | 🐛 41 | 🌐 Java | 📅 2026-11-07** - Customizes the status bar, notifications, launcher and gestures on HyperOS 4 and Android 17+. `FOSS` `[LSP]`
+* **[HyperChanger](https://github.com/ColdP/HyperChanger) ⭐ 420 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29** - Customizes the Control Center, system UI, lock screen and camera on HyperOS 4. `FOSS` `[LSP]`
+* **[Hyper Helper](https://github.com/HowieHChen/XiaomiHelper/blob/master/README_EN-US.md) ⭐ 388 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-29** - Customizes HyperOS; developed on the China ROM for Xiaomi 15 Pro. `FOSS` `[LSP]`
+* **[Hyper Unlocked](https://github.com/ukriu/HyperUnlocked) ⭐ 280 | 🐛 20 | 🌐 Shell | 📅 2026-10-17** - Enables selected camera, display and interface features on MIUI and HyperOS devices. `FOSS` `[M]` `[A]`
+* **[HyperStar](https://github.com/YunZiA/HyperStar/blob/master/README_EN-US.md) ⭐ 134 | 🐛 6 | 🌐 Kotlin | 📅 2026-05-13** - Customizes the Xiaomi HyperOS Control Center. `FOSS` `[LSP]`
 * **[Better Miui Express](https://github.com/Robotxm/BetterMiuiExpress) ⭐ 133 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-26** - Prevents MIUI/HyperOS's express widget from jumping to third-party applications such as Taobao and Cainiao, and uses a customized interface to display express details. `FOSS` `[LSP]`
-* **[HyperStar](https://github.com/YunZiA/HyperStar/blob/master/README_EN-US.md) ⭐ 133 | 🐛 6 | 🌐 Kotlin | 📅 2026-05-13** - Customizes the Xiaomi HyperOS Control Center. `FOSS` `[LSP]`
 * **[HyperOSUnf\*cker](https://github.com/Enki013/hyperosunfcker) ⭐ 130 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-10** - Unlocks hidden system performance, display, memory, battery, and visual settings on Xiaomi/POCO/Redmi devices. `FOSS` `[LSP]`
-* **[XiaoAi Plug](https://github.com/lm060719/XiaoAi-plug) ⭐ 83 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-23** - Hooks `com.miui.voiceassist` to allow changing the AI model. `FOSS` `[LSP]`
+* **[XiaoAi Plug](https://github.com/lm060719/XiaoAi-plug) ⭐ 84 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-23** - Hooks `com.miui.voiceassist` to allow changing the AI model. `FOSS` `[LSP]`
 * **[XGoogle](https://github.com/Leekin2/XGoogle) ⭐ 38 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-13** - Brings Google Assistant/Gemini power-button trigger, Circle to Search, Hey Google voice activation, Google Lens, Android Auto and GMS restriction removal to Xiaomi HyperOS 4 China ROMs via LSPosed and an optional companion root module. `FOSS` `[K]` `[LSP]`
 * **[Fingerprint Catalog](https://github.com/custombeta/fingerprint-cataloge) ⭐ 30 | 🐛 0 | 🌐 Kotlin | 📅 2026-07-03** - Allows you to create, upload, import, and apply your own fingerprint icons and animations on HyperOS. `Proprietary` `[LSP]`
 * **[HyperDesktop Unlock](https://github.com/the-marox/HyperDesktopUnlock) ⭐ 27 | 🐛 0 | 🌐 Java | 📅 2026-11-23** - Unlocks Android 17's native external-display desktop mode on Xiaomi HyperOS 4 devices with DisplayPort Alt Mode, adding Quick Settings tiles, desktop keyboard shortcuts and an optional phone touchpad. `FOSS` `[LSP]`
-* **[HyperSelect](https://github.com/Yilink1/HyperSelect) ⭐ 24 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Cleans up the HyperOS text selection menu, system share sheet and open-with list by hiding AI entries and reordering or hiding items, with changes applied without a reboot. `FOSS` `[LSP]`
+* **[HyperSelect](https://github.com/Yilink1/HyperSelect) ⭐ 25 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Cleans up the HyperOS text selection menu, system share sheet and open-with list by hiding AI entries and reordering or hiding items, with changes applied without a reboot. `FOSS` `[LSP]`
+* **[CustoMIUIzer A14](https://github.com/thetvplus/customiuizer-a14) ⭐ 22 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-30** - Customizes the system UI, launcher and gestures on HyperOS 1 with Android 14. `FOSS` `[LSP]`
 * **[HyperOpen](https://github.com/qmryqmm/HyperOpen) ⭐ 22 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26** - Rebuilds the HyperOS fingerprint-press quick-open panel with circular, ring and arc-fan layouts, draggable and custom icons, blur materials and shortcut actions for app launch, WeChat and Alipay scan and shell commands. Needs an under-display fingerprint and LSPosed. `Proprietary` `[LSP]`
-* **[CustoMIUIzer A14](https://github.com/thetvplus/customiuizer-a14) ⭐ 21 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - Customizes the system UI, launcher and gestures on HyperOS 1 with Android 14. `FOSS` `[LSP]`
 * **[XApps](https://github.com/Leekin2/XApps) ⭐ 21 | 🐛 3 | 🌐 Java | 📅 2026-11-26** - Combines Google, Security and notification tweaks for HyperOS China ROMs in one module and LSPosed app. Android 15 and newer; supersedes XGoogle. `FOSS` `[M]` `[K]` `[A]` `[LSP]`
-* **[HyperClipFix](https://github.com/Xposed-Modules-Repo/com.clipboardfix) ⭐ 16 | 🐛 0 | 📅 2026-11-26** - Fixes HyperOS 3.0+ clipboard history access for third-party input methods and unlocks fullscreen optimizations. `Proprietary` `[LSP]`
-* **[MeowPower](https://github.com/Xposed-Modules-Repo/io.github.yuhj319.meowpower) ⭐ 16 | 🐛 1 | 🌐 Java | 📅 2026-11-23** - Unlocks HyperOS Security Center controls for charging protection, power saving, background cleanup and network limits. `Proprietary` `[LSP]`
+* **[HyperClipFix](https://github.com/Xposed-Modules-Repo/com.clipboardfix) ⭐ 16 | 🐛 0 | 📅 2026-11-29** - Fixes HyperOS 3.0+ clipboard history access for third-party input methods and unlocks fullscreen optimizations. `Proprietary` `[LSP]`
+* **[MeowPower](https://github.com/Xposed-Modules-Repo/io.github.yuhj319.meowpower) ⭐ 16 | 🐛 1 | 🌐 Java | 📅 2026-11-29** - Unlocks HyperOS Security Center controls for charging protection, power saving, background cleanup and network limits. `Proprietary` `[LSP]`
 * **[ZHITool](https://github.com/XZOWO/ZHITool) ⭐ 16 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-12** - Back screen toolkit for the Xiaomi 17 series: cast apps to the rear display, capture it, and show notifications or real-time lyrics. `FOSS` `[LSP]`
-* **[FusionStatusBar](https://github.com/yudigaga/FusionStatusBar) ⭐ 7 | 🐛 1 | 🌐 Java | 📅 2026-11-25** - Customizes status bar icons, layout, clock, weather and device telemetry, Control Center layout and materials, and launcher gestures on MIUI and HyperOS. Android 13+. `Proprietary` `[LSP]`
+* **[FusionStatusBar](https://github.com/yudigaga/FusionStatusBar) ⭐ 8 | 🐛 1 | 🌐 Java | 📅 2026-11-25** - Customizes status bar icons, layout, clock, weather and device telemetry, Control Center layout and materials, and launcher gestures on MIUI and HyperOS. Android 13+. `Proprietary` `[LSP]`
 * **[MI Screen HDR Enhanced](https://github.com/TIMENEXSakura/MI-Screen-HDR-Enhanced) ⭐ 7 | 🐛 0 | 🌐 Java | 📅 2026-10-26** - Keeps the HDR brightness data in Xiaomi screenshots after preview, cropping and framed exports, and flashes the root module its native patch needs. Android 14+ on ARM64. `FOSS` `[M]` `[K]` `[A]` `[LSP]`
 * **[HyperControl (CineXaft)](https://github.com/CineXaft/HyperControl) ⭐ 6 | 🐛 0 | 🌐 Java | 📅 2026-11-28** - Adds status bar, Security Center and framework switches for HyperOS 2, including an AnyKernel kernel flasher and WeChat tweaks. `FOSS` `[LSP]`
 * **[HyperOS 4 SmallWindow Input Filter](https://github.com/zilewang7/HyperOS4SmallWindowInputFilter) ⭐ 5 | 🐛 0 | 🌐 C++ | 📅 2026-10-28** - Restores the two-finger recents-drag small-window gesture on HyperOS 4 by loading an arm64 payload into the native HYOS `com.miui.home` process. Needs Zygisk Next 1.5.0+ and LSPosed 2.1.1+. `FOSS` `[LSP]`
@@ -3342,12 +3342,12 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ### NothingOS
 
-* **[NothingTweaks](https://github.com/RevealedSoulEven/NothingTweaks) ⭐ 45 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-20** - Customizes the Nothing OS status bar and adds gestures such as double-tap to sleep. `FOSS` `[LSP]`
+* **[NothingTweaks](https://github.com/RevealedSoulEven/NothingTweaks) ⭐ 45 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Customizes the Nothing OS status bar and adds gestures such as double-tap to sleep. `FOSS` `[LSP]`
 
 ### One UI (Samsung)
 
 * **[⭐ KnoxPatch](https://github.com/salvogiangri/KnoxPatch) ⭐ 1,554 | 🐛 7 | 🌐 Kotlin | 📅 2026-08-25** - Get Samsung apps/features working again in your rooted Galaxy device. For better experience, please also [read this ↗](https://github.com/salvogiangri/KnoxPatch?tab=readme-ov-file#knoxpatch-enhancer) ⭐ 1,554 | 🐛 7 | 🌐 Kotlin | 📅 2026-08-25 . `FOSS` `[LSP]`
-* **[One UI X](https://github.com/SoClear/OneUIX) ⭐ 298 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-26** - Removes restrictions and customizes the status bar, Quick Settings and native apps on Samsung's One UI. `FOSS` `[LSP]`
+* **[One UI X](https://github.com/SoClear/OneUIX) ⭐ 299 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-26** - Removes restrictions and customizes the status bar, Quick Settings and native apps on Samsung's One UI. `FOSS` `[LSP]`
 * **[Samsung Dex Standalone Mode](https://github.com/supermarsx/magisk-samsung-dex-standalone-mode) ⭐ 79 | 🐛 0 | 🌐 Shell | 📅 2026-06-30** - Systemlessly enable Samsung DeX standalone mode. `FOSS` `[M]`
 * **[OneUI Settings Hook](https://github.com/HeheJuice/OneUI-Settings-Hook) ⭐ 49 | 🐛 3 | 📅 2026-11-02** - Customizes One UI Settings with a redesigned software-info page, privacy masking and app clone options. Closed source, APK only; One UI 7 to 9. `Proprietary` `[LSP]`
 * **[One Design](https://github.com/Xposed-Modules-Repo/qyz.onedesign) ⭐ 47 | 🐛 0 | 📅 2026-08-29** - Customizes Samsung One UI themes, system apps and regional settings on Android 16+. `Proprietary` `[LSP]`
@@ -3359,17 +3359,17 @@ Magisk/KernelSU/LSPosed modules are listed together per topic.
 
 ### Oxygen OS (OnePlus)
 
-* **[Oxygen-Customizer](https://github.com/DHD2280/Oxygen-Customizer/) ⭐ 459 | 🐛 17 | 🌐 Java | 📅 2026-11-28** - Customizes the OxygenOS, ColorOS and realme UI interface on supported versions 13 to 16; requires root. `FOSS` `[LSP]`
+* **[Oxygen-Customizer](https://github.com/DHD2280/Oxygen-Customizer/) ⭐ 459 | 🐛 18 | 🌐 Java | 📅 2026-11-29** - Customizes the OxygenOS, ColorOS and realme UI interface on supported versions 13 to 16; requires root. `FOSS` `[LSP]`
 
 ### Pixel
 
-* **[Public Compute Services](https://github.com/KieronQuinn/PublicComputeServices) ⭐ 169 | 🐛 18 | 🌐 Kotlin | 📅 2026-08-22** - Configures alternative model repositories for Google AICore downloads so local AI features work, with device-configuration selection and Now Playing features. `FOSS` `[LSP]`
-* **[PixelInjector](https://github.com/hxreborn/pixelinjector) ⭐ 46 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - Adds configurable Pixel system UI tweaks, including notification and Quick Settings controls. `FOSS` `[LSP]`
-* **[PixelSuite](https://github.com/RovianDev/PixelSuite) ⭐ 22 | 🐛 3 | 🌐 Java | 📅 2026-11-28** - Adds app-drawer folders and grids, app renaming and icon replacement, power and volume gesture shortcuts, Pixel Studio screenshot tools and Files sorting on Pixel devices. Tested on Pixel 11 Pro with Android 17. `FOSS` `[LSP]`
+* **[Public Compute Services](https://github.com/KieronQuinn/PublicComputeServices) ⭐ 170 | 🐛 18 | 🌐 Kotlin | 📅 2026-08-22** - Configures alternative model repositories for Google AICore downloads so local AI features work, with device-configuration selection and Now Playing features. `FOSS` `[LSP]`
+* **[PixelInjector](https://github.com/hxreborn/pixelinjector) ⭐ 49 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - Adds configurable Pixel system UI tweaks, including notification and Quick Settings controls. `FOSS` `[LSP]`
+* **[PixelSuite](https://github.com/RovianDev/PixelSuite) ⭐ 22 | 🐛 2 | 🌐 Java | 📅 2026-11-28** - Adds app-drawer folders and grids, app renaming and icon replacement, power and volume gesture shortcuts, Pixel Studio screenshot tools and Files sorting on Pixel devices. Tested on Pixel 11 Pro with Android 17. `FOSS` `[LSP]`
 
 ### ZUI
 
-* **[ZTool](https://github.com/qwqawa64/ZUX-ZTool) ⭐ 90 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-03** - Customizes ZUXOS status bar, lock screen and Control Center, with game-mode tweaks. `FOSS` `[LSP]`
+* **[ZTool](https://github.com/qwqawa64/ZUX-ZTool) ⭐ 91 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-03** - Customizes ZUXOS status bar, lock screen and Control Center, with game-mode tweaks. `FOSS` `[LSP]`
 * **[Unf\*\*k ZUI Tablet](https://github.com/Xposed-Modules-Repo/xyz.cirno.unfuckzui/) ⭐ 23 | 🐛 0 | 📅 2026-02-08** - Adjust notification icon size, restore AOSP-style installers/permissions, enforce screen rotation persistence, and allow package querying etc. `Proprietary` `[LSP]`
 * **[BetterZUIKey](https://github.com/CommandPrompt-Wang/BetterZUIKey) ⭐ 16 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - Overrides keyboard shortcuts on Lenovo ZUXOS devices. `FOSS` `[LSP]`
 
@@ -3384,20 +3384,20 @@ optimization**, charging control and task & process management.
 
 ## Battery Optimization
 
-* **[TSBattery](https://github.com/fankes/TSBattery) ⭐ 1,230 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-20** - Lowers the battery use of QQ, TIM and WeChat. `FOSS` `[LSP]`
-* **[Plus Plus Battery](https://github.com/dijia1124/plusplusbattery) ⭐ 516 | 🐛 18 | 🌐 Kotlin | 📅 2026-02-22** - Real-time battery stats & health estimator for OnePlus/Oppo/Realme phones. `FOSS` | [🌱](https://f-droid.org/en/packages/com.dijia1124.plusplusbattery/)
-* **[EnforceDoze](https://github.com/farfromrefug/EnforceDoze) ⭐ 375 | 🐛 24 | 🌐 Java | 📅 2026-07-26** - Enables Doze mode immediately after screen-off and disables motion sensing. `FOSS` | [🌱](https://f-droid.org/packages/com.akylas.enforcedoze/)
-* **[NoWakeLock](https://github.com/NoWakeLock/NoWakeLock) ⭐ 327 | 🐛 4 | 🌐 Kotlin | 📅 2026-09-12** - Controls Android wakelocks on Android N and later. `FOSS` `[LSP]`
+* **[TSBattery](https://github.com/fankes/TSBattery) ⭐ 1,231 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-20** - Lowers the battery use of QQ, TIM and WeChat. `FOSS` `[LSP]`
+* **[Plus Plus Battery](https://github.com/dijia1124/plusplusbattery) ⭐ 518 | 🐛 18 | 🌐 Kotlin | 📅 2026-02-22** - Real-time battery stats & health estimator for OnePlus/Oppo/Realme phones. `FOSS` | [🌱](https://f-droid.org/en/packages/com.dijia1124.plusplusbattery/)
+* **[EnforceDoze](https://github.com/farfromrefug/EnforceDoze) ⭐ 376 | 🐛 24 | 🌐 Java | 📅 2026-07-26** - Enables Doze mode immediately after screen-off and disables motion sensing. `FOSS` | [🌱](https://f-droid.org/packages/com.akylas.enforcedoze/)
+* **[NoWakeLock](https://github.com/NoWakeLock/NoWakeLock) ⭐ 328 | 🐛 4 | 🌐 Kotlin | 📅 2026-09-12** - Controls Android wakelocks on Android N and later. `FOSS` `[LSP]`
 * **[⭐ FROSTY](https://github.com/Drsexo/Frosty) ⭐ 297 | 🐛 1 | 🌐 HTML | 📅 2026-11-10** - Freezes selected Google Mobile Services components and adjusts Doze settings to reduce battery use. `FOSS` `[M]` `[K]` `[A]`
-* **[BatStats](https://github.com/mlm-games/BatStats) ⭐ 245 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-26** - Shows battery statistics using Shizuku or root. `FOSS`
-* **[AntiWakeLock](https://github.com/binarynoise/XposedModulets/releases?q=AntiWakeLock) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-26** - Disables selected wake locks and screen-on flags to reduce battery use. `FOSS` `[LSP]`
+* **[BatStats](https://github.com/mlm-games/BatStats) ⭐ 246 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-26** - Shows battery statistics using Shizuku or root. `FOSS`
+* **[AntiWakeLock](https://github.com/binarynoise/XposedModulets/releases?q=AntiWakeLock) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29** - Disables selected wake locks and screen-on flags to reduce battery use. `FOSS` `[LSP]`
 * **[GhostGMS](https://github.com/kaushikieeee/GhostGMS) ⭐ 179 | 🐛 4 | 🌐 Shell | 📅 2026-06-07** - Restricts selected Google Play Services tracking, reporting and background activity. `FOSS` `[M]`
-* **[LSPDoze](https://github.com/Xposed-Modules-Repo/com.op.lspdoze) ⭐ 132 | 🐛 0 | 📅 2026-10-18** - Enables deep Doze after screen-off and supports OPPO, OnePlus and Realme deep sleep. `Proprietary` `[LSP]`
-* **[Battery Monitor](https://github.com/tswistak/Battery-Monitor) ⭐ 121 | 🐛 38 | 🌐 Kotlin | 📅 2026-11-28** - Shows battery status, notifications and usage history. `FOSS` | [🌱](https://f-droid.org/packages/codes.swistak.batterymonitor/)
+* **[LSPDoze](https://github.com/Xposed-Modules-Repo/com.op.lspdoze) ⭐ 131 | 🐛 0 | 📅 2026-10-18** - Enables deep Doze after screen-off and supports OPPO, OnePlus and Realme deep sleep. `Proprietary` `[LSP]`
+* **[Battery Monitor](https://github.com/tswistak/Battery-Monitor) ⭐ 125 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-29** - Shows battery status, notifications and usage history. `FOSS` | [🌱](https://f-droid.org/packages/codes.swistak.batterymonitor/)
 * **[Hyper Optimize](https://github.com/TatshSiow/HyperOptimize) ⭐ 84 | 🐛 0 | 🌐 Shell | 📅 2026-11-17** - Adjusts HyperOS system and kernel parameters to reduce power consumption. `FOSS` `[M]`
 * **[Universal GMS Doze Fork](https://github.com/MarsPatrick/universal-gms-doze) ⭐ 82 | 🐛 0 | 🌐 Shell | 📅 2026-08-17** - Enables battery optimization for Google Play services. **Warning:** its installer and the [Plus fork](https://github.com/LeanxModulostk/universal-gms-doze) ⭐ 17 | 🐛 0 | 🌐 Shell | 📅 2026-10-26 delete files with gms in their names across /data/data, including other apps; Plus also disables Find My Device's admin receiver at boot. See [issue #167](https://github.com/awesome-android-root/awesome-android-root/issues/167). `FOSS` `[M]` `[K]` `[A]`
-* **[HyperCool](https://github.com/yudharn/HyperCool) ⭐ 38 | 🐛 1 | 🌐 HTML | 📅 2026-11-28** - Tunes thermal and kernel parameters on Qualcomm and MediaTek phones to lower heat and battery drain, configured through a WebUI and applied on the next boot. Android 11+. `FOSS` `[M]` `[K]`
-* **[ChargingRecord Evolution](https://github.com/f1owkang/CRecordEvolution) ⭐ 33 | 🐛 1 | 🌐 Go | 📅 2026-11-28** - Writes battery health, capacity, cycle count and live charging data into the root manager's module description, with a WebUI for history and trends. `FOSS` `[M]` `[K]` `[A]`
+* **[HyperCool](https://github.com/yudharn/HyperCool) ⭐ 41 | 🐛 1 | 🌐 HTML | 📅 2026-11-29** - Tunes thermal and kernel parameters on Qualcomm and MediaTek phones to lower heat and battery drain, configured through a WebUI and applied on the next boot. Android 11+. `FOSS` `[M]` `[K]`
+* **[ChargingRecord Evolution](https://github.com/f1owkang/CRecordEvolution) ⭐ 37 | 🐛 1 | 🌐 Go | 📅 2026-11-28** - Writes battery health, capacity, cycle count and live charging data into the root manager's module description, with a WebUI for history and trends. `FOSS` `[M]` `[K]` `[A]`
 * **[Always Battery Saver](https://github.com/icepony/AlwaysBatterySaver) ⭐ 19 | 🐛 1 | 🌐 Java | 📅 2026-11-15** - Prevents Android from disabling Battery Saver while charging. `FOSS` `[LSP]`
 * **[Battery Info Enabler](https://github.com/klab7/BatteryInfoEnabler) ⭐ 17 | 🐛 0 | 🌐 Kotlin | 📅 2026-08-30** - Unlocks native battery information on Pixel 6 and newer devices. `FOSS` `[LSP]`
 * **[Auto Sleep](https://github.com/The-First-King/Auto-Sleep) ⭐ 10 | 🐛 0 | 🌐 Java | 📅 2026-11-18** - Scheduled sleep mode that enables airplane mode, turns off Wi-Fi/Bluetooth and forces Doze using root, then restores the previous states. `FOSS`
@@ -3412,40 +3412,40 @@ optimization**, charging control and task & process management.
 ## Charging & Power
 
 * **[FastCharge Next](https://github.com/Dev97633/Fastcharge-next) ⭐ 56 | 🐛 0 | 🌐 Shell | 📅 2026-10-30** - Adjusts kernel and system charging-current settings on supported devices. `FOSS` `[M]` `[A]`
-* **[ACC with WebUI](https://github.com/Infiniti151/acc-with-webui) ⭐ 13 | 🐛 0 | 🌐 Shell | 📅 2026-11-23** - Adds a WebUI to Advanced Charging Controller for limiting charging current, voltage, temperature and capacity to extend battery service life. `FOSS` `[M]` `[K]` `[A]`
+* **[ACC with WebUI](https://github.com/Infiniti151/acc-with-webui) ⭐ 13 | 🐛 1 | 🌐 Shell | 📅 2026-11-30** - Adds a WebUI to Advanced Charging Controller for limiting charging current, voltage, temperature and capacity to extend battery service life. `FOSS` `[M]` `[K]` `[A]`
 
 ## Kernel Management
 
-* **[Kernel Flasher](https://github.com/fatalcoder524/KernelFlasher) ⭐ 547 | 🐛 8 | 🌐 Kotlin | 📅 2026-07-01** - Flashes AK3 files and backs up and restores kernels. `FOSS`
-* **[KonaBess Next](https://github.com/KonaBess-Next/KonaBess-Next) ⭐ 280 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-22** - Overclocks or undervolts GPUs on rooted Snapdragon devices with configurable voltage steps. `FOSS`
+* **[Kernel Flasher](https://github.com/fatalcoder524/KernelFlasher) ⭐ 546 | 🐛 8 | 🌐 Kotlin | 📅 2026-07-01** - Flashes AK3 files and backs up and restores kernels. `FOSS`
+* **[KonaBess Next](https://github.com/KonaBess-Next/KonaBess-Next) ⭐ 283 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-22** - Overclocks or undervolts GPUs on rooted Snapdragon devices with configurable voltage steps. `FOSS`
 * **[Rv Kernel Manager](https://github.com/Rve27/RvKernel-Manager) ⭐ 262 | 🐛 11 | 🌐 Kotlin | 📅 2026-05-11** - Monitors device status and adjusts supported CPU, GPU and kernel settings. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.rve.rvkernelmanager)
 * **[Minimal Kernel Manager](https://github.com/zenithblue-oss/mkm) ⭐ 203 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-18** - Android kernel management and system monitoring application. `FOSS` | [🌱](https://f-droid.org/packages/com.ivarna.fluxlinux/)
-* **[PerfMTK](https://github.com/JUANIMAN/PerfMTK) ⭐ 119 | 🐛 29 | 🌐 Shell | 📅 2026-11-25** - Applies performance and power-efficiency optimizations on MediaTek devices with Mali GPUs. `FOSS` `[M]` `[A]`
+* **[PerfMTK](https://github.com/JUANIMAN/PerfMTK) ⭐ 120 | 🐛 30 | 🌐 Shell | 📅 2026-11-25** - Applies performance and power-efficiency optimizations on MediaTek devices with Mali GPUs. `FOSS` `[M]` `[A]`
 * **[Zuan Kernel Manager](https://github.com/ZUANVFX01/ZKM/) ⭐ 107 | 🐛 2 | 🌐 Kotlin | 📅 2026-02-22** - Monitors and tunes kernel and system settings on rooted Android devices. `FOSS`
 * **[Kernel Enhancer](https://github.com/RAAJK20Pro/KernelEnhancer) ⭐ 66 | 🐛 0 | 📅 2026-11-10** - Adjusts kernel parameters for performance and memory management. `Proprietary` `[M]`
-* **[KernelSU Tuner](https://github.com/ylh440104/KernelSU-Tuner/blob/main/README.en.md) ⭐ 29 | 🐛 0 | 🌐 HTML | 📅 2026-11-10** - Tunes kernel parameters on rooted Android and keeps track of what it changed. `FOSS` `[M]` `[K]`
+* **[KernelSU Tuner](https://github.com/ylh440104/KernelSU-Tuner/blob/main/README.en.md) ⭐ 29 | 🐛 1 | 🌐 HTML | 📅 2026-11-10** - Tunes kernel parameters on rooted Android and keeps track of what it changed. `FOSS` `[M]` `[K]`
 * **[Zuan Kernel Manager Next](https://github.com/zuanvfx02/zuan-kernel-manager-next) ⭐ 26 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-12** - Monitors and tunes CPU, GPU, memory and kernel settings on rooted Android devices. `FOSS`
-* **[GKI KernelSU SUSFS (Bernstein94)](https://github.com/Bernstein94/AnyKernel3_FinaSu_SUSFS) ⭐ 4 | 🐛 0 | 🌐 C | 📅 2026-11-28** - Builds Android GKI kernels with selectable KernelSU variants and SUSFS. `FOSS`
+* **[GKI KernelSU SUSFS (Bernstein94)](https://github.com/Bernstein94/AnyKernel3_FinaSu_SUSFS) ⭐ 4 | 🐛 0 | 🌐 C | 📅 2026-11-29** - Builds Android GKI kernels with selectable KernelSU variants and SUSFS. `FOSS`
 * **[EX Kernel Manager](https://play.google.com/store/apps/details?id=flar2.exkernelmanager)** - Root tool for backup and flashing kernels, tweaking color, sound, gestures and other kernel settings. `Proprietary`
 * **[Franco Kernel Manager](https://play.google.com/store/apps/details?id=com.franco.kernel)** - A complete toolbox for all devices with a rich interface that combines everything you need to manage, tweak and empower your device. `Proprietary`
 
 ## Memory & RAM
 
-* **[ZRAM Module](https://github.com/FurLC/ZRAM-Module) ⭐ 79 | 🐛 0 | 🌐 Shell | 📅 2026-05-11** - Provides ZRAM compression algorithm support for Android devices. `FOSS` `[M]` `[K]`
+* **[ZRAM Module](https://github.com/FurLC/ZRAM-Module) ⭐ 80 | 🐛 0 | 🌐 Shell | 📅 2026-05-11** - Provides ZRAM compression algorithm support for Android devices. `FOSS` `[M]` `[K]`
 * **[Magisk Swapspace](https://github.com/chkndrp/magisk-swapspace) ⭐ 51 | 🐛 0 | 🌐 Shell | 📅 2026-07-14** - Creates persistent swap space on Android. `FOSS` `[M]`
 * **[SkyScene Add-on](https://github.com/WeirdMidas/SkySceneAddon) ⭐ 42 | 🐛 10 | 🌐 Shell | 📅 2026-10-10** - Optimizations for most memory management subsystems, as well as integrated intelligent memory expansion, a way to expand memory that mimics OEMs like Ram Plus. `FOSS` `[M]` `[K]`
 * **[Swap Disabler](https://github.com/rompelhd/Swap-Disabler) ⭐ 25 | 🐛 0 | 🌐 Shell | 📅 2026-08-29** - Disables swap at system startup. `FOSS` `[M]`
-* **[SwapBoost Pro](https://github.com/yadavnikhil03/SwapBoost-Pro) ⭐ 22 | 🐛 0 | 🌐 Shell | 📅 2026-06-16** - Configures zRAM, swap files and virtual-memory settings. `FOSS` `[M]`
+* **[SwapBoost Pro](https://github.com/yadavnikhil03/SwapBoost-Pro) ⭐ 23 | 🐛 0 | 🌐 Shell | 📅 2026-06-16** - Configures zRAM, swap files and virtual-memory settings. `FOSS` `[M]`
 
 ## Performance Optimization
 
 * **[FDE.AI](https://github.com/feravolt/FDE.AI-docs) ⭐ 699 | 🐛 0 | 🌐 HTML | 📅 2026-08-19** - Applies performance optimizations to Android devices. `Proprietary` `[LSP]`
-* **[COPG](https://github.com/AlirezaParsi/COPG) ⭐ 443 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-21** - Spoofs device properties for selected apps and games, with performance controls and a WebUI. `FOSS` `[M]` `[A]`
+* **[COPG](https://github.com/AlirezaParsi/COPG) ⭐ 445 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-21** - Spoofs device properties for selected apps and games, with performance controls and a WebUI. `FOSS` `[M]` `[A]`
 * **[Hydrostellaire](https://github.com/AestasBritannia/Hydro-Br-leur) ⭐ 307 | 🐛 9 | 🌐 Shell | 📅 2026-04-18** - A magisk module for devices running on Dimensity flagship platforms and OnePlus, Realme devices. `FOSS` `[M]`
-* **[AZenith](https://github.com/Liliya2727/AZenith) ⭐ 154 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-28** - Applies selectable performance profiles and tracks game frame times with an in-game overlay. `FOSS` `[M]` `[K]`
+* **[AZenith](https://github.com/Liliya2727/AZenith) ⭐ 154 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-28** - Applies selectable performance profiles and tracks game frame times with an in-game overlay. `FOSS` `[M]` `[K]`
 * **[Stellar Tweaks](https://github.com/kanaodnd/Stellar-Tweaks) ⭐ 112 | 🐛 1 | 📅 2026-09-19** - Adjusts scheduling to balance device performance and efficiency. `Proprietary` `[M]` `[K]` `[A]`
-* **[Aether OptExt](https://github.com/NetizenNemo/Aether_OptExt) ⭐ 103 | 🐛 1 | 🌐 Rust | 📅 2026-11-26** - Pins app and game threads to chosen CPU cores through per-package and per-thread-name rules, with eBPF-accelerated process tracking and automatic allocation for apps without a rule. Built for the Aether scheduler. `FOSS` `[M]` `[K]`
-* **[MaxManager](https://github.com/nader295/MaxManager) ⭐ 96 | 🐛 2 | 📅 2026-11-23** - Monitors and adjusts CPU, GPU, RAM, zRAM and thermal settings. `Proprietary` `[M]` `[K]`
+* **[Aether OptExt](https://github.com/NetizenNemo/Aether_OptExt) ⭐ 104 | 🐛 1 | 🌐 Rust | 📅 2026-11-26** - Pins app and game threads to chosen CPU cores through per-package and per-thread-name rules, with eBPF-accelerated process tracking and automatic allocation for apps without a rule. Built for the Aether scheduler. `FOSS` `[M]` `[K]`
+* **[MaxManager](https://github.com/nader295/MaxManager) ⭐ 98 | 🐛 2 | 📅 2026-11-23** - Monitors and adjusts CPU, GPU, RAM, zRAM and thermal settings. `Proprietary` `[M]` `[K]`
 * **[SpeedCool](https://github.com/Llucs/SpeedCool-Magisk-Module) ⚠️ Archived** - Adjusts performance and thermal settings. `Proprietary` `[M]`
 * **[Dynamic System Tweaks Magisk Module](https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module) ⭐ 47 | 🐛 1 | 🌐 Shell | 📅 2026-10-28** - Applies system performance tweaks on supported ARM devices running Android 10+. `FOSS` `[M]`
 * **[TNF Tweaker](https://github.com/topnotchfreaks/tnf_tweaker) ⚠️ Archived** - Tweaks devices running the TopNotchFreaks and Zephyr kernels. `FOSS` `[K]`
@@ -3455,18 +3455,18 @@ optimization**, charging control and task & process management.
 
 ## Task & Process Management
 
-* **[TaskManager](https://github.com/RohitKushvaha01/TaskManager) ⭐ 723 | 🐛 6 | 🌐 C++ | 📅 2026-11-20** - Task Manager inspired from gnome system monitor for android.Must read [F-Droid inclusion](https://github.com/RohitKushvaha01/TaskManager/issues/24) ⭐ 723 | 🐛 6 | 🌐 C++ | 📅 2026-11-20 `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.rk.taskmanager)
-* **[Shappky](https://github.com/YasserNull/shappky) ⭐ 660 | 🐛 19 | 🌐 Kotlin | 📅 2026-10-19** - Stops background apps using root or Shizuku permissions. `FOSS` `[M]`
-* **[No More Background](https://github.com/adil192/no_more_background) ⭐ 397 | 🐛 13 | 🌐 Dart | 📅 2026-11-01** - Stops selected Android apps from running in the background. `FOSS` | [🌱](https://f-droid.org/en/packages/com.adilhanney.no_more_background/)
+* **[TaskManager](https://github.com/RohitKushvaha01/TaskManager) ⭐ 724 | 🐛 6 | 🌐 C++ | 📅 2026-11-20** - Task Manager inspired from gnome system monitor for android.Must read [F-Droid inclusion](https://github.com/RohitKushvaha01/TaskManager/issues/24) ⭐ 724 | 🐛 6 | 🌐 C++ | 📅 2026-11-20 `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.rk.taskmanager)
+* **[Shappky](https://github.com/YasserNull/shappky) ⭐ 662 | 🐛 19 | 🌐 Kotlin | 📅 2026-10-19** - Stops background apps using root or Shizuku permissions. `FOSS` `[M]`
+* **[No More Background](https://github.com/adil192/no_more_background) ⭐ 396 | 🐛 13 | 🌐 Dart | 📅 2026-11-01** - Stops selected Android apps from running in the background. `FOSS` | [🌱](https://f-droid.org/en/packages/com.adilhanney.no_more_background/)
 * **[Appzuku](https://github.com/northmendo/Appzuku) ⭐ 216 | 🐛 1 | 🌐 Java | 📅 2026-03-29** - Stops background apps using root or Shizuku permissions. `FOSS`
 * **[KillMyApps](https://github.com/dedeadend/KillMyApps) ⭐ 137 | 🐛 1 | 🌐 Java | 📅 2026-11-21** - Terminates background processes through root or Shizuku to free RAM and save battery, with scheduled auto-kill and a Quick Settings tile. `FOSS`
-* **[XMillet](https://github.com/univers629/XMillet) ⭐ 67 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Controls and monitors per-app freezing and power policies on Xiaomi HyperOS. `FOSS` `[LSP]`
+* **[XMillet](https://github.com/univers629/XMillet) ⭐ 73 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Controls and monitors per-app freezing and power policies on Xiaomi HyperOS. `FOSS` `[LSP]`
 * **[Greenify4Magisk/KSU Reborn](https://github.com/Drsexo/Greenify4Magisk-KSU-Reborn) ⭐ 66 | 🐛 0 | 🌐 Shell | 📅 2026-02-16** - Installs Greenify as a privileged system app to enable Boost Mode. `FOSS` `[M]` `[K]` `[A]`
 * **[Operator](https://github.com/by-architect/Operator) ⭐ 55 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-18** - Monitors and terminates Android processes. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.byarchitect.operator)
 * **[Service Keeper](https://github.com/sklndev/Service-Keeper) ⭐ 45 | 🐛 3 | 🌐 Dart | 📅 2026-09-24** - Monitors background services, accessibility services and notification listeners, restarting or re-enabling them when the system kills them, with per-service intervals, boot persistence and an audit log. Uses Shizuku for privileged access. `FOSS`
 * **[ProcessKeepAlive](https://github.com/Xposed-Modules-Repo/io.github.guys222.processkeepalive) ⭐ 41 | 🐛 0 | 📅 2026-11-28** - Prevents selected apps from being killed in the background by hooking the system framework on AOSP and LineageOS. `Proprietary` `[LSP]`
 * **[Time Stop](https://github.com/TACPR/com.liuml.apptimelimiter) ⭐ 16 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-12** - Per-app usage limits finer than system screen time: daily and group quotas, session plans, schedules, PIN protection, cooldowns and in-window blocking panels. Uses LSPosed when a hook is active, otherwise accessibility plus usage access, with optional root or Shizuku force-stop. Android 8.1+. `FOSS` `[LSP]`
-* **[LightFreeze](https://github.com/yudigaga/LightFreeze) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2026-11-21** - Freezes and unfreezes apps on demand with root or Shizuku, using tag-based rules, batch actions and optional event-driven refreezing through the libxposed system scope. Android 13+. `Proprietary` `[LSP]`
+* **[LightFreeze](https://github.com/yudigaga/LightFreeze) ⭐ 4 | 🐛 0 | 🌐 Java | 📅 2026-11-21** - Freezes and unfreezes apps on demand with root or Shizuku, using tag-based rules, batch actions and optional event-driven refreezing through the libxposed system scope. Android 13+. `Proprietary` `[LSP]`
 * **[ColorOSBgManager](https://github.com/Xposed-Modules-Repo/io.github.yukino1111.colorosbgmanager) ⭐ 1 | 🐛 0 | 📅 2026-11-26** - Controls per-app background freezing, autostart and power policies on ColorOS 16. `Proprietary` `[LSP]`
 
 # Privacy
@@ -3481,21 +3481,21 @@ tracking, spoofing your device identity or location, and isolating apps from you
 
 ## App Isolation
 
-* **[TargetedHide](https://github.com/VisionR1/TargetedHide) ⭐ 57 | 🐛 0 | 🌐 C++ | 📅 2026-10-11** - Hides selected files, folders and packages from specific apps. `FOSS` `[LSP]`
-* **[App Clone](https://github.com/doccstat/appclone) ⭐ 20 | 🐛 1 | 🌐 Java | 📅 2026-11-05** - Runs more copies of an app than Android's built-in app cloning allows, and lists, opens, freezes or removes each copy. Android 13+. `FOSS` `[LSP]`
+* **[TargetedHide](https://github.com/VisionR1/TargetedHide) ⭐ 58 | 🐛 0 | 🌐 C++ | 📅 2026-10-11** - Hides selected files, folders and packages from specific apps. `FOSS` `[LSP]`
+* **[App Clone](https://github.com/doccstat/appclone) ⭐ 20 | 🐛 0 | 🌐 Java | 📅 2026-11-05** - Runs more copies of an app than Android's built-in app cloning allows, and lists, opens, freezes or removes each copy. Android 13+. `FOSS` `[LSP]`
 * **[Insular](https://gitlab.com/secure-system/Insular)** - Isolates apps in a work profile using an Island fork. `FOSS` | [🌱](https://f-droid.org/packages/com.oasisfeng.island.fdroid)
 * **[Shelter](https://gitea.angry.im/PeterCxy/Shelter)** - Isolate and clone apps in a work profile. `FOSS` | [🌱](https://f-droid.org/app/net.typeblog.shelter)
 
 ## Device ID & Spoofing
 
-* **[Device Faker](https://github.com/Seyud/device_faker/) ⭐ 932 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27** - Spoofs device models separately for different apps using Zygisk. `FOSS` `[M]` `[K]`
+* **[Device Faker](https://github.com/Seyud/device_faker/) ⭐ 935 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27** - Spoofs device models separately for different apps using Zygisk. `FOSS` `[M]` `[K]`
 * **[DeviceID/SSAID Changer](https://github.com/sidex15/deviceidchanger) ⭐ 293 | 🐛 4 | 🌐 HTML | 📅 2026-09-29** - Changes SSAID and device ID through a WebUI. `FOSS` `[M]` `[K]`
-* **[SpoofMyDevice](https://github.com/BuSung-dev/SpoofMyDevice) ⭐ 196 | 🐛 16 | 🌐 Java | 📅 2026-07-19** - Builds, saves and applies spoofed Android device profiles to selected apps. `FOSS` `[LSP]`
-* **[MACsposed](https://github.com/DavidBerdik/MACsposed) ⭐ 162 | 🐛 10 | 📅 2026-08-17** - Adds support for MAC Address spoofing to Android 12 through 15. `Proprietary` `[LSP]`
-* **[DeviceSpoofLab](https://github.com/yubunus/DeviceSpoofLab-Magisk) ⭐ 154 | 🐛 1 | 🌐 Shell | 📅 2026-10-03** - Spoofs device identifiers and per-app Android ID through a configurable persona with a WebUI. Disable before updates; soft reboots may retain spoofed values. `FOSS` `[M]` `[K]` `[A]`
+* **[SpoofMyDevice](https://github.com/BuSung-dev/SpoofMyDevice) ⭐ 197 | 🐛 16 | 🌐 Java | 📅 2026-07-19** - Builds, saves and applies spoofed Android device profiles to selected apps. `FOSS` `[LSP]`
+* **[MACsposed](https://github.com/DavidBerdik/MACsposed) ⭐ 163 | 🐛 10 | 📅 2026-08-17** - Adds support for MAC Address spoofing to Android 12 through 15. `Proprietary` `[LSP]`
+* **[DeviceSpoofLab](https://github.com/yubunus/DeviceSpoofLab-Magisk) ⭐ 155 | 🐛 1 | 🌐 Shell | 📅 2026-10-03** - Spoofs device identifiers and per-app Android ID through a configurable persona with a WebUI. Disable before updates; soft reboots may retain spoofed values. `FOSS` `[M]` `[K]` `[A]`
 * **[DeviceSpoofLab-Hooks](https://github.com/yubunus/DeviceSpoofLab-Hooks) ⭐ 142 | 🐛 2 | 🌐 Java | 📅 2026-10-02** - Spoofs device identifiers, build properties, telephony, network, locale and WebView surfaces inside scoped app processes. `FOSS` `[LSP]`
-* **[HideMyAndroid](https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid/) ⭐ 125 | 🐛 0 | 📅 2026-11-22** - Provides profile isolation and device spoofing. `Proprietary` `[LSP]`
-* **[Privacy Kit](https://github.com/Xposed-Modules-Repo/com.sal.privacykit) ⭐ 96 | 🐛 0 | 📅 2026-10-15** - Per-app Android identifier spoofing for LSPosed. `Proprietary` `[LSP]`
+* **[HideMyAndroid](https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid/) ⭐ 126 | 🐛 0 | 📅 2026-11-22** - Provides profile isolation and device spoofing. `Proprietary` `[LSP]`
+* **[Privacy Kit](https://github.com/Xposed-Modules-Repo/com.sal.privacykit) ⭐ 97 | 🐛 0 | 📅 2026-10-15** - Per-app Android identifier spoofing for LSPosed. `Proprietary` `[LSP]`
 * **[MAC Editor for Android](https://github.com/jqssun/android-mac-editor) ⭐ 72 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-16** - Changes the Wi-Fi MAC address on Android. `FOSS` `[LSP]`
 * **[Geergit](https://github.com/pyshivam/geergit-discussion) ⭐ 69 | 🐛 14 | 📅 2026-05-03** - Changes device identifiers visible to apps. `Proprietary` `[LSP]`
 * **[Telephony Spoofer](https://github.com/BrianWalczak/TelephonySpoofer) ⭐ 53 | 🐛 0 | 🌐 Java | 📅 2026-03-07** - Spoofs cellular information, including eSIM compatibility. `FOSS` `[LSP]`
@@ -3509,10 +3509,10 @@ tracking, spoofing your device identity or location, and isolating apps from you
 
 ## Location & GPS
 
-* **[XposedFakeLocation](https://github.com/noobexon1/XposedFakeLocation) ⭐ 794 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-16** - Allows you to spoof your device's location globally or for specific apps without using "mock location" from the developer options. `FOSS` `[LSP]`
+* **[XposedFakeLocation](https://github.com/noobexon1/XposedFakeLocation) ⭐ 795 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-16** - Allows you to spoof your device's location globally or for specific apps without using "mock location" from the developer options. `FOSS` `[LSP]`
 * **[Hide Mock Location](https://github.com/auag0/HideMockLocation) ⚠️ Archived** - Hides mock-location settings from apps. `FOSS` `[LSP]`
-* **[AnyDoor](https://github.com/zhaoyuxiangyyds-lab/AnyDoor) ⭐ 266 | 🐛 3 | 🌐 Java | 📅 2026-09-20** - GPS spoofing by hooking the system location service, hides Wi-Fi, cell and GNSS leaks, with map picker. `FOSS` `[LSP]`
-* **[AnyWhere](https://github.com/cxOrz/AnyWhere) ⭐ 178 | 🐛 0 | 🌐 Java | 📅 2026-11-14** - Simulates location for testing location-based apps. `FOSS` `[LSP]`
+* **[AnyDoor](https://github.com/zhaoyuxiangyyds-lab/AnyDoor) ⭐ 266 | 🐛 4 | 🌐 Java | 📅 2026-09-20** - GPS spoofing by hooking the system location service, hides Wi-Fi, cell and GNSS leaks, with map picker. `FOSS` `[LSP]`
+* **[AnyWhere](https://github.com/cxOrz/AnyWhere) ⭐ 179 | 🐛 0 | 🌐 Java | 📅 2026-11-14** - Simulates location for testing location-based apps. `FOSS` `[LSP]`
 * **[Location Joystick](https://github.com/fzer0x/LocationJoystick) ⭐ 172 | 🐛 0 | 📅 2026-09-09** - Spoofs location in real time using an on-screen joystick. `Proprietary` `[LSP]`
 * **[HLocation](https://github.com/sparr-sherrya/hlocation-release) ⭐ 99 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-27** - Location spoofing framework that synchronizes fake GPS and related environment signals across system and app processes for more consistent location virtualization. `FOSS` `[LSP]`
 * **[Location Indicator Whitelist](https://github.com/gilbsgilbs/LocationIndicatorWhitelist) ⭐ 54 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-27** - Hides the location indicator for selected apps on Android 12+. `FOSS` `[LSP]`
@@ -3523,25 +3523,25 @@ tracking, spoofing your device identity or location, and isolating apps from you
 
 ## Privacy Tools
 
-* **[⭐ Amarok](https://github.com/deltazefiro/Amarok-Hider) ⭐ 3,362 | 🐛 64 | 🌐 Java | 📅 2026-08-11** - Hides selected files and apps. `FOSS` | [🌱](https://f-droid.org/zh_Hans/packages/deltazero.amarok.foss/)
+* **[⭐ Amarok](https://github.com/deltazefiro/Amarok-Hider) ⭐ 3,361 | 🐛 64 | 🌐 Java | 📅 2026-08-11** - Hides selected files and apps. `FOSS` | [🌱](https://f-droid.org/zh_Hans/packages/deltazero.amarok.foss/)
 * **[Tarnhelm](https://github.com/lz233/Tarnhelm) ⭐ 798 | 🐛 8 | 🌐 Kotlin | 📅 2026-08-13** - Cleans tracking parameters from shared links. `FOSS` `[LSP]`
 * **[IAmNotADeveloper](https://github.com/xfqwdsj/IAmNotADeveloper) ⭐ 646 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-28** - Hides the status of Android developer settings from apps. `FOSS` `[LSP]`
-* **[FuseFixer](https://github.com/5ec1cff/FuseFixer) ⭐ 516 | 🐛 2 | 🌐 C | 📅 2026-04-14** - Hooks the MediaProvider Fuse Daemon to stop apps probing package existence through `Android/data` directory quirks (Unicode casefold tricks). `FOSS` `[LSP]`
-* **[FuseHide](https://github.com/XiaoTong6666/FuseHide) ⭐ 511 | 🐛 5 | 🌐 C++ | 📅 2026-11-26** - Hides chosen storage paths from MediaProvider on Android 12+ at runtime, and debugs/fixes `Android/data` Unicode casefold scenarios. `FOSS` `[LSP]`
+* **[FuseFixer](https://github.com/5ec1cff/FuseFixer) ⭐ 519 | 🐛 2 | 🌐 C | 📅 2026-04-14** - Hooks the MediaProvider Fuse Daemon to stop apps probing package existence through `Android/data` directory quirks (Unicode casefold tricks). `FOSS` `[LSP]`
+* **[FuseHide](https://github.com/XiaoTong6666/FuseHide) ⭐ 515 | 🐛 5 | 🌐 C++ | 📅 2026-11-26** - Hides chosen storage paths from MediaProvider on Android 12+ at runtime, and debugs/fixes `Android/data` Unicode casefold scenarios. `FOSS` `[LSP]`
 * **[PrivacyFlip](https://github.com/dorumrr/privacyflip) ⭐ 339 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-19** - Automatically disables/enables Wi-Fi, Bluetooth, mobile data, location services, NFC, and even camera/microphone sensors based on lock/unlock state. `FOSS` | [🌱](https://f-droid.org/packages/io.github.dorumrr.privacyflip/)
 * **[ScreenshotFaker](https://github.com/Huai-Tian/ScreenshotFaker) ⭐ 287 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-13** - Protects on-screen content from being captured in screenshots, recordings and screen sharing, with anti-detection features. `FOSS` `[LSP]`
 * **[microG Installer Revived Again](https://github.com/spacealtctrl/microg_installer_revived_again) ⭐ 178 | 🐛 7 | 🌐 Vue | 📅 2026-11-01** - Installs microG components and MapsV1 as privileged system apps. `FOSS` `[M]` `[K]`
-* **[Ghost Mode](https://github.com/Foxlape/GhostMode) ⭐ 168 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28** - Makes incoming calls unavailable while keeping mobile data active. `FOSS` `[LSP]`
-* **[DuckUSB](https://github.com/Bouteillepleine/DuckUSB) ⭐ 93 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Makes apps read USB debugging, wireless debugging and Developer Options as OFF while they stay enabled. `Proprietary` `[M]` `[K]` `[LSP]`
+* **[Ghost Mode](https://github.com/Foxlape/GhostMode) ⭐ 168 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-29** - Makes incoming calls unavailable while keeping mobile data active. `FOSS` `[LSP]`
+* **[DuckUSB](https://github.com/Bouteillepleine/DuckUSB) ⭐ 92 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Makes apps read USB debugging, wireless debugging and Developer Options as OFF while they stay enabled. `Proprietary` `[M]` `[K]` `[LSP]`
 * **[Transparent Screenshot](https://github.com/Dszsu/Transparent_screenshot) ⭐ 62 | 🐛 0 | 🌐 Java | 📅 2026-11-03** - Hides app windows from screenshots, recordings and screen casting. `FOSS` `[LSP]`
 * **[Doppel](https://github.com/akano12/Doppel) ⭐ 43 | 🐛 3 | 🌐 Java | 📅 2026-11-28** - Hands apps fake device IDs, location, contacts and other data instead of blocking the request, so they keep working, and lists each call with the real and fake value. Continues XPrivacyLua. Android 8.1+. `FOSS` `[LSP]`
 * **[GreenDotHide](https://github.com/Dorian399/GreenDotHide) ⭐ 35 | 🐛 0 | 🌐 Java | 📅 2026-10-14** - Hides the green dot indicating sensitive permission use. Works only on MIUI/HyperOS. `FOSS` `[LSP]`
 * **[Oplus16 Hide Zoom Window](https://github.com/jhl337/Oplus16_HideZoomWindow) ⭐ 24 | 🐛 0 | 🌐 Java | 📅 2026-01-24** - Hides small windows from screenshots and screen recordings (designed for ColorOS 16). `FOSS` `[LSP]`
-* **[VirtualNet](https://github.com/saadnahid7/VirtualNet) ⭐ 23 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-01** - Controls whether each app sees Wi-Fi, mobile data or both. `FOSS` `[LSP]`
+* **[VirtualNet](https://github.com/saadnahid7/VirtualNet) ⭐ 24 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-01** - Controls whether each app sees Wi-Fi, mobile data or both. `FOSS` `[LSP]`
 * **[ClipBait](https://github.com/pgntgz/ClipBait) ⭐ 18 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26** - Intercepts clipboard reads in `system_server` and answers them with decoy text or blocks them, while the active input method's own paste still works. Android 10 to 17. `FOSS` `[LSP]`
-* **[MIUI Blank Pass Ultra](https://github.com/a285865818-crypto/miui-blank-pass-ultra) ⭐ 9 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Returns empty data for selected app permissions while reporting them as granted; some access paths remain unblocked. `Proprietary` `[LSP]`
+* **[MIUI Blank Pass Ultra](https://github.com/a285865818-crypto/miui-blank-pass-ultra) ⭐ 11 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Returns empty data for selected app permissions while reporting them as granted; some access paths remain unblocked. `Proprietary` `[LSP]`
 * **[Turn Off Sensors](https://github.com/KatelynTheStargazer/TurnOffSensors-Magisk) ⭐ 6 | 🐛 0 | 🌐 Shell | 📅 2026-05-12** - Disables device sensors on startup via the sensor\_privacy service on Android. `FOSS` `[M]`
-* **[Stop Services](https://github.com/LeanxModulostk/Stop_Service) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-11-20** - Stops a configurable list of logging and telemetry services at boot; its default list also includes thermal services. `Proprietary` `[M]` `[K]`
+* **[Stop Services](https://github.com/LeanxModulostk/Stop_Service) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2026-11-20** - Stops a configurable list of logging and telemetry services at boot; its default list also includes thermal services. `Proprietary` `[M]` `[K]`
 * **[Do Not Try Accessibility Reborn](https://github.com/zjz-Beiming/DoNotTryAccessibility-Reborn) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-04** - Prevents blacklisted apps from seeing enabled accessibility services, with optional hiding of the installed service list and hot-reloading config. `FOSS` `[LSP]`
 * **[MicroGPlus](https://bitgapps.io/extra)** - Installs microG services and other useful apps. `Proprietary` `[M]` `[K]`
 
@@ -3556,14 +3556,14 @@ firewalls for hardening your device, controlling which apps can reach the networ
 
 ## Firewalls & Filtering
 
-* **[PCAPdroid](https://github.com/emanuele-f/PCAPdroid#pcapdroid) ⭐ 5,311 | 🐛 47 | 🌐 Java | 📅 2026-11-23** - Lets you track, analyze and block the connections made by the other apps in your device. `FOSS` | [🌱](https://f-droid.org/packages/com.emanuelef.remote_capture) | [▶️](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture)
-* **[NetGuard](https://github.com/M66B/NetGuard) ⭐ 4,041 | 🐛 1 | 🌐 Java | 📅 2026-08-01** - Controls internet access per app and address over Wi-Fi and mobile data without root. `FOSS`
-* **[AFWall+](https://github.com/ukanth/afwall) ⭐ 3,555 | 🐛 202 | 🌐 Java | 📅 2026-11-26** - Iptables-based firewall with per-app network control. `FOSS` | [🌱](https://f-droid.org/packages/dev.ukanth.ufirewall/) | [▶️](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall)
-* **[ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) ⭐ 2,599 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28** - Android firewall without VPN powered by Shizuku / local ADB daemon / Root. `FOSS` | [🌱](https://f-droid.org/packages/com.arslan.shizuwall/) | [▶️](https://play.google.com/store/apps/details?id=com.arslan.shizuwall)
-* **[Athena](https://github.com/Kin69/Athena) ⭐ 753 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-27** - Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.kin.athena)
+* **[PCAPdroid](https://github.com/emanuele-f/PCAPdroid#pcapdroid) ⭐ 5,319 | 🐛 48 | 🌐 Java | 📅 2026-11-23** - Lets you track, analyze and block the connections made by the other apps in your device. `FOSS` | [🌱](https://f-droid.org/packages/com.emanuelef.remote_capture) | [▶️](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture)
+* **[NetGuard](https://github.com/M66B/NetGuard) ⭐ 4,043 | 🐛 1 | 🌐 Java | 📅 2026-08-01** - Controls internet access per app and address over Wi-Fi and mobile data without root. `FOSS`
+* **[AFWall+](https://github.com/ukanth/afwall) ⭐ 3,558 | 🐛 203 | 🌐 Java | 📅 2026-11-26** - Iptables-based firewall with per-app network control. `FOSS` | [🌱](https://f-droid.org/packages/dev.ukanth.ufirewall/) | [▶️](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall)
+* **[ShizuWall](https://github.com/AhmetCanArslan/ShizuWall) ⭐ 2,605 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28** - Android firewall without VPN powered by Shizuku / local ADB daemon / Root. `FOSS` | [🌱](https://f-droid.org/packages/com.arslan.shizuwall/) | [▶️](https://play.google.com/store/apps/details?id=com.arslan.shizuwall)
+* **[Athena](https://github.com/Kin69/Athena) ⭐ 754 | 🐛 40 | 🌐 Kotlin | 📅 2026-11-29** - Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.kin.athena)
 * **[De1984 Firewall](https://github.com/dorumrr/de1984) ⭐ 532 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-18** - A privacy-focused Firewall and Package Manager for Android devices. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/io.github.dorumrr.de1984)
-* **[Net Switch](https://github.com/Rem01Gaming/net-switch) ⭐ 362 | 🐛 4 | 🌐 JavaScript | 📅 2025-11-08** - Blocks selected apps from accessing the internet. `FOSS` `[M]` `[A]`
-* **[Fyrypt](https://github.com/mirfatif/Fyrypt) ⭐ 87 | 🐛 2 | 📅 2026-10-18** - Android firewall with UID + PID rules, dnscrypt-proxy management, and per-app live network monitoring. `Proprietary`
+* **[Net Switch](https://github.com/Rem01Gaming/net-switch) ⭐ 364 | 🐛 4 | 🌐 JavaScript | 📅 2025-11-08** - Blocks selected apps from accessing the internet. `FOSS` `[M]` `[A]`
+* **[Fyrypt](https://github.com/mirfatif/Fyrypt) ⭐ 86 | 🐛 2 | 📅 2026-10-18** - Android firewall with UID + PID rules, dnscrypt-proxy management, and per-app live network monitoring. `Proprietary`
 
 ## Security Tools
 
@@ -3571,33 +3571,33 @@ firewalls for hardening your device, controlling which apps can reach the networ
 >
 > **FLAG\_SECURE** is a window-level security flag in Android that **prevents the window's content from appearing in screenshots** or being captured during screen recordings.
 
-* **[Always Trust User Certificates](https://github.com/NVISOsecurity/AlwaysTrustUserCerts) ⭐ 2,621 | 🐛 11 | 🌐 Shell | 📅 2026-11-13** - Copies installed user CA certificates into the system trust store so all apps trust them. Changes device-wide trust; Android 7 to 16. `Proprietary` `[M]` `[K]`
-* **[StrykerOSS](https://github.com/zalexdev/strykerapp) ⭐ 2,188 | 🐛 38 | 🌐 Java | 📅 2026-10-17** - Bundles a curated set of network, wireless and web security tools into a single rooted-Android application for penetration testing. `FOSS`
-* **[⭐ Move Certificate](https://github.com/ys1231/MoveCertificate) ⭐ 2,040 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01** - Moves user certificates into the system trust store on Android 7 to 16. `FOSS` `[M]` `[K]` `[A]`
-* **[SafetyCore Placeholder](https://github.com/daboynb/Safetycore-placeholder) ⭐ 1,445 | 🐛 0 | 📅 2026-09-28** - Placeholder APK that keeps Google SafetyCore from being installed or updated again, thanks to a signature mismatch. `FOSS`
-* **[⭐ Enable Screenshot](https://github.com/LSPosed/DisableFlagSecure) ⭐ 1,424 | 🐛 11 | 🌐 Java | 📅 2026-11-20** - Enables screenshots in restricted apps and disables screenshot detection on Android 14+ and screen-recording detection on Android 15+. `FOSS` `[LSP]`
+* **[Always Trust User Certificates](https://github.com/NVISOsecurity/AlwaysTrustUserCerts) ⭐ 2,623 | 🐛 11 | 🌐 Shell | 📅 2026-11-13** - Copies installed user CA certificates into the system trust store so all apps trust them. Changes device-wide trust; Android 7 to 16. `Proprietary` `[M]` `[K]`
+* **[StrykerOSS](https://github.com/zalexdev/strykerapp) ⭐ 2,197 | 🐛 38 | 🌐 Java | 📅 2026-10-17** - Bundles a curated set of network, wireless and web security tools into a single rooted-Android application for penetration testing. `FOSS`
+* **[⭐ Move Certificate](https://github.com/ys1231/MoveCertificate) ⭐ 2,041 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01** - Moves user certificates into the system trust store on Android 7 to 16. `FOSS` `[M]` `[K]` `[A]`
+* **[SafetyCore Placeholder](https://github.com/daboynb/Safetycore-placeholder) ⭐ 1,446 | 🐛 0 | 📅 2026-09-28** - Placeholder APK that keeps Google SafetyCore from being installed or updated again, thanks to a signature mismatch. `FOSS`
+* **[⭐ Enable Screenshot](https://github.com/LSPosed/DisableFlagSecure) ⭐ 1,425 | 🐛 11 | 🌐 Java | 📅 2026-11-20** - Enables screenshots in restricted apps and disables screenshot detection on Android 14+ and screen-recording detection on Android 15+. `FOSS` `[LSP]`
 * **[⭐ Flag Secure Patcher](https://github.com/j-hc/FlagSecurePatcher) ⚠️ Archived** - Patches services jars on-device to disable screenshot restrictions and listeners. `FOSS` `[M]`
 * **[CaptureSposed](https://github.com/99keshav99/CaptureSposed) ⭐ 316 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28** - Disables the screenshot detection API on Android 14. `FOSS` `[LSP]`
 * **[Cert-Fixer](https://github.com/pwnlogs/cert-fixer) ⭐ 295 | 🐛 0 | 🌐 Shell | 📅 2026-07-07** - Installs custom CA certificates to Android's system certificate store. `FOSS` `[M]`
-* **[ih8SecureLock](https://github.com/j-hc/ih8SecureLock) ⭐ 219 | 🐛 4 | 🌐 C++ | 📅 2026-11-13** - Prevents apps from blocking or detecting screenshots using Zygisk. `FOSS` `[M]` `[K]`
+* **[ih8SecureLock](https://github.com/j-hc/ih8SecureLock) ⭐ 220 | 🐛 4 | 🌐 C++ | 📅 2026-11-13** - Prevents apps from blocking or detecting screenshots using Zygisk. `FOSS` `[M]` `[K]`
 * **[AlternativeUnlockXposed](https://github.com/leohearts/AlternativeUnlockXposed) ⭐ 210 | 🐛 8 | 🌐 Kotlin | 📅 2026-10-13** - Unlock your Android phone with an alternative PIN. `FOSS` `[LSP]`
-* **[VD-Infos](https://github.com/VD171/VD-Infos) ⭐ 199 | 🐛 0 | 🌐 C++ | 📅 2026-11-25** - Diagnostics app that shows what apps can read from your device: fingerprint, attestation, and root, tamper and hook detection signals. `FOSS` `[M]` `[K]` `[A]`
+* **[VD-Infos](https://github.com/VD171/VD-Infos) ⭐ 200 | 🐛 0 | 🌐 C++ | 📅 2026-11-25** - Diagnostics app that shows what apps can read from your device: fingerprint, attestation, and root, tamper and hook detection signals. `FOSS` `[M]` `[K]` `[A]`
 * **[WPAForge](https://github.com/wlmosv-png/wpaforge) ⭐ 198 | 🐛 0 | 🌐 Java | 📅 2026-11-25** - Wi-Fi audit tool for rooted Android that builds candidates from the target SSID and hints and verifies each one with a real association, plus WPS PIN and split-halving attacks, LAN recon and offline `.cap`/`.hc22000` checks. `FOSS`
 * **[Zygisk Cacerts](https://github.com/vvb2060/zygisk_cacerts) ⭐ 197 | 🐛 1 | 🌐 C++ | 📅 2026-01-14** - Replaces the local root certificate store with the AOSP CA certificate list. `Proprietary` `[M]` `[K]`
 * **[TapDucky](https://github.com/iodn/tap-ducky) ⭐ 194 | 🐛 10 | 🌐 Dart | 📅 2026-11-28** - Runs DuckyScript on rooted Android devices with USB gadget support. `FOSS`  | [🌱](https://f-droid.org/en/packages/org.kaijinlab.tap_ducky/)
-* **[Just Trust Me Pro](https://github.com/hang666/JustTrustMePro) ⭐ 190 | 🐛 7 | 🌐 Kotlin | 📅 2026-08-27** - Disables SSL certificate checking for the purposes of auditing an app with cert pinning. `FOSS` `[M]`
+* **[Just Trust Me Pro](https://github.com/hang666/JustTrustMePro) ⭐ 191 | 🐛 7 | 🌐 Kotlin | 📅 2026-08-27** - Disables SSL certificate checking for the purposes of auditing an app with cert pinning. `FOSS` `[M]`
 * **[⭐ SSL Killer](https://github.com/Xposed-Modules-Repo/com.simo.ssl.killer) ⭐ 179 | 🐛 0 | 📅 2026-08-04** - Bypasses SSL certificate pinning in supported apps. `Proprietary` `[LSP]`
-* **[Biometric Bypass Module](https://github.com/hxreborn/biometric-bypass) ⭐ 164 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-01** - Fast-forwards face unlock by skipping the biometric confirmation step in System UI on Android 10+. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/eu.rafareborn.biometricbypass)
-* **[OneShot Extended](https://github.com/chickendrop89/OneShot-Extended) ⭐ 149 | 🐛 0 | 🌐 Python | 📅 2026-11-15** - Performs various WPS attacks without the requirement of monitor mode. `FOSS` `[M]` `[K]`
-* **[Anti SafetyCore](https://github.com/Astoritin/AntiSafetyCore) ⭐ 137 | 🐛 1 | 🌐 Shell | 📅 2026-04-21** - Blocks Google from quietly installing Android System SafetyCore and Android System Key Verifier by holding the package names with differently signed placeholder apps. `FOSS` `[M]` `[K]` `[A]`
-* **[Custom Certificate Authorities](https://github.com/Magisk-Modules-Alt-Repo/custom-certificate-authorities) ⭐ 96 | 🐛 4 | 🌐 Shell | 📅 2026-06-15** - Moves user-installed certificate authorities into the system trust store, making them trusted by all apps. `FOSS` `[M]`
+* **[Biometric Bypass Module](https://github.com/hxreborn/biometric-bypass) ⭐ 165 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-01** - Fast-forwards face unlock by skipping the biometric confirmation step in System UI on Android 10+. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/eu.rafareborn.biometricbypass)
+* **[OneShot Extended](https://github.com/chickendrop89/OneShot-Extended) ⭐ 150 | 🐛 0 | 🌐 Python | 📅 2026-11-15** - Performs various WPS attacks without the requirement of monitor mode. `FOSS` `[M]` `[K]`
+* **[Anti SafetyCore](https://github.com/Astoritin/AntiSafetyCore) ⭐ 138 | 🐛 1 | 🌐 Shell | 📅 2026-04-21** - Blocks Google from quietly installing Android System SafetyCore and Android System Key Verifier by holding the package names with differently signed placeholder apps. `FOSS` `[M]` `[K]` `[A]`
+* **[Custom Certificate Authorities](https://github.com/Magisk-Modules-Alt-Repo/custom-certificate-authorities) ⭐ 97 | 🐛 4 | 🌐 Shell | 📅 2026-06-15** - Moves user-installed certificate authorities into the system trust store, making them trusted by all apps. `FOSS` `[M]`
 * **[Android-FlagSecure-Disabler](https://github.com/BlassGO/Android-FlagSecure-Disabler) ⭐ 84 | 🐛 1 | 🌐 Shell | 📅 2026-05-13** - Disables secure-window and screenshot-observer restrictions, with a DRM compatibility workaround. `FOSS` `[M]` `[K]`
-* **[CertBridge](https://github.com/Eikeitsu/CertBridge) ⭐ 75 | 🐛 0 | 🌐 Shell | 📅 2026-11-26** - Merges Reqable, ProxyPin and custom PEM certificates into the Android system trust store without rewriting the system partition, with a WebUI, hot mount and automatic APEX Conscrypt injection on Android 14+. Android 7-16. `FOSS` `[M]` `[K]` `[A]`
+* **[CertBridge](https://github.com/Eikeitsu/CertBridge) ⭐ 76 | 🐛 0 | 🌐 Shell | 📅 2026-11-26** - Merges Reqable, ProxyPin and custom PEM certificates into the Android system trust store without rewriting the system partition, with a WebUI, hot mount and automatic APEX Conscrypt injection on Android 14+. Android 7-16. `FOSS` `[M]` `[K]` `[A]`
 * **[Biometric App Lock](https://github.com/hxreborn/biometric-app-lock) ⭐ 72 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-23** - Locks apps you choose behind fingerprint or face unlock. `FOSS` `[LSP]`
 * **[FLAG\_SECURE-next](https://github.com/Dev97633/FLAG_SECURE-next) ⭐ 59 | 🐛 0 | 🌐 Kotlin | 📅 2026-01-15** - Disables FLAG\_SECURE globally, allowing secure windows to be screenshotted and recorded. `Proprietary` `[LSP]`
-* **[NoShot Zygisk](https://github.com/LyraVoid/NoShot) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26** - Removes FLAG\_SECURE capture restrictions for selected apps using Zygisk. `FOSS` `[M]` `[K]` `[A]`
+* **[NoShot Zygisk](https://github.com/LyraVoid/NoShot) ⭐ 32 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26** - Removes FLAG\_SECURE capture restrictions for selected apps using Zygisk. `FOSS` `[M]` `[K]` `[A]`
 * **[FreeUnlock](https://github.com/TheWhiteDog9487/FreeUnlock) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-14** - Disables Android's 72-hour requirement to unlock with a password. Weakens screen-lock security; state resets on reboot. `FOSS` `[LSP]`
-* **[TrustAnyCert](https://github.com/gorkemgun/TrustAnyCert) ⭐ 18 | 🐛 0 | 🌐 HTML | 📅 2026-04-22** - Installs CA certificates into the system trust store from a WebUI, including an APEX bypass on Android 14 and newer. Changes trust for all apps. `FOSS` `[M]` `[K]` `[A]`
+* **[TrustAnyCert](https://github.com/gorkemgun/TrustAnyCert) ⭐ 19 | 🐛 0 | 🌐 HTML | 📅 2026-04-22** - Installs CA certificates into the system trust store from a WebUI, including an APEX bypass on Android 14 and newer. Changes trust for all apps. `FOSS` `[M]` `[K]` `[A]`
 * **[Smali Patcher Reborn](https://github.com/saadnahid7/SmaliPatcherReborn) ⭐ 7 | 🐛 1 | 🌐 C# | 📅 2026-11-17** - Patches services.jar on the device to hide the mock-location flag, allow screenshots in secure windows and more on Android 10-17. `FOSS` `[M]` `[K]` `[A]`
 * **[Custom Certificates](https://github.com/YujiaCheng1996/custom-certificates) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-27** - Adds custom certificates to the system trust store. `FOSS` `[M]` `[K]`
 * **[PinGuard](https://github.com/khiqwq/PinGuard/blob/main/README_EN.md) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-04-17** - Requires a fingerprint or password to unpin screen-pinned apps. `FOSS` `[LSP]`
@@ -3614,30 +3614,30 @@ hosts/DNS-based tools that block ads, trackers and malware system-wide, in every
 
 ## Ad & Tracker Blocking
 
-* **[⭐ AdAway](https://github.com/AdAway/AdAway) ⭐ 9,689 | 🐛 676 | 🌐 C | 📅 2026-11-11** - Blocks ads using a hosts file with root or a local VPN without root. `FOSS` | [🌱](https://f-droid.org/packages/org.adaway)
-* **[BlockAds](https://github.com/pass-with-high-score/blockads-android) ⭐ 2,876 | 🐛 65 | 🌐 Kotlin | 📅 2026-11-28** - System‑wide ad, tracker, & malware filtering, custom blocklists, per‑app controls etc. `FOSS` | [🌱](https://f-droid.org/packages/app.pwhs.blockads)
-* **[⭐ Bindhosts](https://github.com/bindhosts/bindhosts) ⭐ 1,570 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-22** - Provides a self-updating systemless hosts file for ad blocking. `FOSS` `[M]` `[K]` `[A]`
+* **[⭐ AdAway](https://github.com/AdAway/AdAway) ⭐ 9,692 | 🐛 676 | 🌐 C | 📅 2026-11-11** - Blocks ads using a hosts file with root or a local VPN without root. `FOSS` | [🌱](https://f-droid.org/packages/org.adaway)
+* **[BlockAds](https://github.com/pass-with-high-score/blockads-android) ⭐ 2,888 | 🐛 67 | 🌐 Kotlin | 📅 2026-11-29** - System‑wide ad, tracker, & malware filtering, custom blocklists, per‑app controls etc. `FOSS` | [🌱](https://f-droid.org/packages/app.pwhs.blockads)
+* **[⭐ Bindhosts](https://github.com/bindhosts/bindhosts) ⭐ 1,572 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-29** - Provides a self-updating systemless hosts file for ad blocking. `FOSS` `[M]` `[K]` `[A]`
 * **[Systemless Hosts for KernelSU](https://github.com/symbuzzer/systemless-hosts-KernelSU-module) ⭐ 653 | 🐛 9 | 🌐 Shell | 📅 2025-09-26** - Provides the systemless hosts file that AdAway and similar blockers need on KernelSU and APatch. `FOSS` `[K]` `[A]`
 * **[AdClose](https://github.com/Xposed-Modules-Repo/com.close.hook.ads/) ⭐ 572 | 🐛 5 | 📅 2026-04-08** - Blocks ads by intercepting ad SDK loading and advertising requests in apps. `Proprietary` `[LSP]`
-* **[Magisk Ad Blocking Module](https://github.com/pantsufan/Magisk-Ad-Blocking-Module) ⭐ 572 | 🐛 18 | 📅 2026-11-28** - Blocks ads using a systemless hosts file. `FOSS` `[M]`
+* **[Magisk Ad Blocking Module](https://github.com/pantsufan/Magisk-Ad-Blocking-Module) ⭐ 572 | 🐛 18 | 📅 2026-11-29** - Blocks ads using a systemless hosts file. `FOSS` `[M]`
 * **[F\*ck AD](https://github.com/hujiayucc/Fuck-AD) ⭐ 505 | 🐛 2 | 🌐 Kotlin | 📅 2026-09-15** - Blocks ads in supported Android apps. `FOSS` `[LSP]`
-* **[Re-Malwack](https://github.com/ZG089/Re-Malwack) ⭐ 504 | 🐛 4 | 🌐 C | 📅 2026-11-14** - Blocks ads, malware and trackers using a configurable hosts file. `FOSS` `[M]` `[A]`
-* **[StevenBlock](https://github.com/mikropsoft/StevenBlock) ⭐ 324 | 🐛 2 | 🌐 Shell | 📅 2026-11-11** - Blocks ads, trackers and malware using a systemless hosts file and configurable blocklists. `FOSS` `[M]` `[A]`
+* **[Re-Malwack](https://github.com/ZG089/Re-Malwack) ⭐ 504 | 🐛 3 | 🌐 C | 📅 2026-11-14** - Blocks ads, malware and trackers using a configurable hosts file. `FOSS` `[M]` `[A]`
+* **[StevenBlock](https://github.com/mikropsoft/StevenBlock) ⭐ 325 | 🐛 2 | 🌐 Shell | 📅 2026-11-11** - Blocks ads, trackers and malware using a systemless hosts file and configurable blocklists. `FOSS` `[M]` `[A]`
 * **[BlockAds Module](https://github.com/pantsufan/BlockAds) ⭐ 218 | 🐛 2 | 📅 2026-11-22** - Blocks ads in Android apps using hosts files. `FOSS` `[M]` `[K]`
 * **[Cubic-AdBlock](https://github.com/Vaz15k/Cubic-AdBlock) ⭐ 80 | 🐛 1 | 🌐 Python | 📅 2026-11-23** - Blocks ads using a hosts file. `FOSS` `[M]`
-* **[Discover Ads Filter](https://github.com/hxreborn/discover-ads-filter) ⭐ 56 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Hides sponsored cards and ads from the Google Discover feed in the Pixel Launcher -1 screen and inside the Google app itself. `FOSS` `[LSP]`
+* **[Discover Ads Filter](https://github.com/hxreborn/discover-ads-filter) ⭐ 57 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Hides sponsored cards and ads from the Google Discover feed in the Pixel Launcher -1 screen and inside the Google app itself. `FOSS` `[LSP]`
 * **[Magical Protection](https://github.com/programminghoch10/MagicalProtection) ⭐ 47 | 🐛 1 | 🌐 Shell | 📅 2026-09-09** - Blocks ads using a systemless hosts file. `FOSS` `[M]`
 * **[Marketing Notification Blocker](https://github.com/lm060719/io.mo.mnblocker) ⭐ 46 | 🐛 1 | 🌐 Java | 📅 2026-11-14** - Blocks marketing and spam push notifications. `FOSS` `[LSP]`
 * **[AdAway Helper](https://github.com/DEMONNICA/AdAway-Helper) ⭐ 18 | 🐛 0 | 🌐 Shell | 📅 2026-10-23** - Mounts a hosts file so AdAway can work on KernelSU and its variants. `FOSS` `[M]` `[K]` `[A]`
-* **[Ads Kill](https://github.com/Shuoh118/Ads-kill) ⭐ 11 | 🐛 0 | 🌐 Java | 📅 2026-11-26** - Removes splash screens and in-app ads in scoped Android apps by hooking common ad SDKs and ad views. `FOSS` `[LSP]`
+* **[Ads Kill](https://github.com/Shuoh118/Ads-kill) ⭐ 11 | 🐛 1 | 🌐 Java | 📅 2026-11-26** - Removes splash screens and in-app ads in scoped Android apps by hooking common ad SDKs and ad views. `FOSS` `[LSP]`
 * **[AdGuard](https://adguard.com/en/adguard-android/overview.html)** - Blocks ads and trackers on Android. `Proprietary`
 * **[Blokada](https://blokada.org/)** - Blocks ads using a local VPN. `Proprietary`
 
 ## DNS & Network Filtering
 
-* **[AdGuardHome for Root](https://github.com/twoone-3/AdGuardHomeForRoot/blob/main/README_en.md#adguardhome-for-root) ⭐ 1,622 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-20** - Runs AdGuard Home as a local DNS server to filter ads, trackers and malware. `FOSS` `[M]` `[A]`
-* **[personalDNSfilter](https://github.com/IngoZenz/personaldnsfilter) ⭐ 960 | 🐛 68 | 🌐 Java | 📅 2026-11-28** - Filters ads, malware and tracking domains with a local DNS proxy supporting DoH and DoT. `FOSS` | [🌱](https://f-droid.org/packages/dnsfilter.android/)
-* **[Pi-hole-for-Android](https://github.com/DesktopECHO/Pi-hole-for-Android) ⭐ 671 | 🐛 0 | 🌐 Shell | 📅 2025-12-26** - Pi-hole/Unbound Raspbian APK installer for Android 5.0+ devices. `FOSS`
+* **[AdGuardHome for Root](https://github.com/twoone-3/AdGuardHomeForRoot/blob/main/README_en.md#adguardhome-for-root) ⭐ 1,625 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-20** - Runs AdGuard Home as a local DNS server to filter ads, trackers and malware. `FOSS` `[M]` `[A]`
+* **[personalDNSfilter](https://github.com/IngoZenz/personaldnsfilter) ⭐ 962 | 🐛 68 | 🌐 Java | 📅 2026-11-28** - Filters ads, malware and tracking domains with a local DNS proxy supporting DoH and DoT. `FOSS` | [🌱](https://f-droid.org/packages/dnsfilter.android/)
+* **[Pi-hole-for-Android](https://github.com/DesktopECHO/Pi-hole-for-Android) ⭐ 672 | 🐛 0 | 🌐 Shell | 📅 2025-12-26** - Pi-hole/Unbound Raspbian APK installer for Android 5.0+ devices. `FOSS`
 * **[DNS Toggle](https://github.com/ELowry/DNSToggle) ⭐ 177 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-22** - Toggles Private DNS through the Quick Settings panel. `FOSS`
 * **[ForceDNS Cloudflare](https://github.com/LuferOS/forcedns_Magisk-kernelsu) ⭐ 14 | 🐛 2 | 🌐 Shell | 📅 2026-09-14** - Forces all standard DNS traffic (port 53) to use 1.1.1.1 via iptables. Overrides network DNS. `FOSS` `[M]` `[K]`
 * **[Hosts Manager Lite](https://play.google.com/store/apps/details?id=awais.hostsmanager.lite)** - Edits the system hosts file. `Proprietary`
@@ -3652,9 +3652,9 @@ This category covers app patchers (including YouTube), social and browser mods, 
 
 ## App Patchers
 
-* **[ReVanced Magisk Module by j-hc](https://github.com/j-hc/revanced-magisk-module) ⭐ 7,743 | 🐛 3 | 🌐 Shell | 📅 2026-11-26** - Builds patched app modules and non-root APKs using ReVanced or compatible patches. `FOSS` `[M]` `[K]`
-* **[ReVanced Extended](https://github.com/NoName-exe/revanced-extended) ⭐ 4,264 | 🐛 4 | 🌐 Shell | 📅 2026-11-27** - Builds patched YouTube and YouTube Music apps for root and non-root installations. `FOSS` `[M]` `[K]`
-* **[NexAlloy](https://github.com/NexAlloy/NexAlloy) ⭐ 3,211 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-28** - Applies Morphe and ReVanced-based patches to supported apps, including YouTube. Requires root. `FOSS` `[LSP]`
+* **[ReVanced Magisk Module by j-hc](https://github.com/j-hc/revanced-magisk-module) ⭐ 7,745 | 🐛 3 | 🌐 Shell | 📅 2026-11-29** - Builds patched app modules and non-root APKs using ReVanced or compatible patches. `FOSS` `[M]` `[K]`
+* **[ReVanced Extended](https://github.com/NoName-exe/revanced-extended) ⭐ 4,265 | 🐛 4 | 🌐 Shell | 📅 2026-11-27** - Builds patched YouTube and YouTube Music apps for root and non-root installations. `FOSS` `[M]` `[K]`
+* **[NexAlloy](https://github.com/NexAlloy/NexAlloy) ⭐ 3,212 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29** - Applies Morphe and ReVanced-based patches to supported apps, including YouTube. Requires root. `FOSS` `[LSP]`
 * **[NexFusion](https://github.com/a092devs/NexFusion) ⭐ 46 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Applies runtime patches to supported apps without modifying or re-signing APKs. `FOSS` `[LSP]`
 * **[⭐ Morphe](https://morphe.software/)** - Patches supported apps to add features and customizations. `FOSS`
 * **[Lucky Patcher](https://www.luckypatchers.com/)** - App patcher and modifier (use with caution). `Proprietary`
@@ -3665,38 +3665,38 @@ This category covers app patchers (including YouTube), social and browser mods, 
 
 ## App Mods
 
-* **[FingerprintPay](https://github.com/eritpchy/FingerprintPay) ⭐ 4,599 | 🐛 5 | 🌐 Java | 📅 2026-10-31** - Enables fingerprint payment via WeChat, Alipay, Taobao, Tencent QQ, and UnionPay on phones that support fingerprint recognition. `FOSS` `[M]` `[A]` `[LSP]`
-* **[PureNGA](https://github.com/chr233/PureNGA) ⭐ 1,162 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-26** - Removes ads and sponsored content from the NGA forum app, with LSPatch support. `FOSS` `[LSP]`
-* **[Nuke](https://github.com/dartcv/Nuke) ⭐ 755 | 🐛 71 | 📅 2026-10-21** - Adds feature extensions, interface customization and ad filtering to QQ, WeChat and Douyin. Closed source. `Proprietary` `[LSP]`
+* **[FingerprintPay](https://github.com/eritpchy/FingerprintPay) ⭐ 4,601 | 🐛 5 | 🌐 Java | 📅 2026-10-31** - Enables fingerprint payment via WeChat, Alipay, Taobao, Tencent QQ, and UnionPay on phones that support fingerprint recognition. `FOSS` `[M]` `[A]` `[LSP]`
+* **[PureNGA](https://github.com/chr233/PureNGA) ⭐ 1,164 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-26** - Removes ads and sponsored content from the NGA forum app, with LSPatch support. `FOSS` `[LSP]`
+* **[Nuke](https://github.com/dartcv/Nuke) ⭐ 754 | 🐛 71 | 📅 2026-10-21** - Adds feature extensions, interface customization and ad filtering to QQ, WeChat and Douyin. Closed source. `Proprietary` `[LSP]`
 * **[Rboard Theme Manager](https://github.com/DerTyp7214/RboardThemeManagerV3) ⚠️ Archived** - Manages Gboard themes and sound settings. `FOSS` `[LSP]`
-* **[⭐ GPhotosUnlimited](https://github.com/Rev4N1/GPhotosUnlimited) ⭐ 485 | 🐛 0 | 🌐 C++ | 📅 2026-11-24** - Spoofs a Pixel identity in Google Photos to change backup eligibility; verify storage usage with Google. `FOSS` `[M]` `[K]` `[A]`
-* **[Deekseep](https://github.com/lllucccian/Deekseep) ⭐ 484 | 🐛 7 | 🌐 Java | 📅 2026-11-05** - Adds account, chat, image, interface, and local API tools to the official DeepSeek Android app. `FOSS` `[LSP]`
-* **[AM++](https://github.com/Zennmn/AM-plus-plus/blob/main/README.en.md) ⭐ 428 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-28** - Apple Music enhancements: tablet dual-pane player, lyric blur and custom lyric fonts, TTML lyric injection, song title correction and Liquid Glass navigation. `FOSS` `[LSP]`
+* **[⭐ GPhotosUnlimited](https://github.com/Rev4N1/GPhotosUnlimited) ⭐ 486 | 🐛 0 | 🌐 C++ | 📅 2026-11-24** - Spoofs a Pixel identity in Google Photos to change backup eligibility; verify storage usage with Google. `FOSS` `[M]` `[K]` `[A]`
+* **[Deekseep](https://github.com/lllucccian/Deekseep) ⭐ 483 | 🐛 7 | 🌐 Java | 📅 2026-11-05** - Adds account, chat, image, interface, and local API tools to the official DeepSeek Android app. `FOSS` `[LSP]`
+* **[AM++](https://github.com/Zennmn/AM-plus-plus/blob/main/README.en.md) ⭐ 432 | 🐛 24 | 🌐 Kotlin | 📅 2026-11-29** - Apple Music enhancements: tablet dual-pane player, lyric blur and custom lyric fonts, TTML lyric injection, song title correction and Liquid Glass navigation. `FOSS` `[LSP]`
 * **[ReVanced Xposed Spotify](https://github.com/TheWinner02/ReVancedXposed_Spotify) ⭐ 304 | 🐛 1 | 🌐 Kotlin | 📅 2026-06-16** - Adds Spotify UI themes and a module menu through LSPosed. Root required; server checks since January 2026 break ad blocking and downloads. `FOSS` `[LSP]`
 * **[Xposed Translate Text](https://github.com/tianci-sh/XPTranslateText) ⭐ 191 | 🐛 15 | 🌐 Java | 📅 2025-12-16** - Translates app text using on-device ML Kit, Gemini or Google APIs. `FOSS` `[LSP]`
 * **[GMS Flags Reborn](https://github.com/polodarb/GMS-Flags-Reborn) ⭐ 181 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-15** - Views and overrides Google Phenotype feature flags in supported Google apps; requires root. `FOSS` `[LSP]`
 * **[GboardHook](https://github.com/chenyue404/GboardHook) ⭐ 142 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-07** - Modifies the number of clipboard items displayed and their expiration time. `FOSS` `[LSP]`
-* **[Play Store Adblock](https://github.com/hxreborn/playstore-adblock) ⭐ 141 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Removes sponsored listings and ads from the Google Play Store. `FOSS` `[LSP]`
+* **[Play Store Adblock](https://github.com/hxreborn/playstore-adblock) ⭐ 142 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Removes sponsored listings and ads from the Google Play Store. `FOSS` `[LSP]`
 * **[Pixel Mask](https://github.com/kinginu/PixelMask) ⭐ 112 | 🐛 56 | 🌐 Kotlin | 📅 2026-11-04** - Spoofs a Pixel profile inside Google Photos to enable Pixel-specific features. `FOSS` `[LSP]`
-* **[BetterHeybox](https://github.com/Mrmiaomrzh/BetterHeybox) ⭐ 110 | 🐛 14 | 🌐 Kotlin | 📅 2026-11-20** - Adds ad filtering, interface tweaks and downloads to Heybox (Xiaoheihe). `FOSS` `[LSP]`
-* **[Pixelify Infinity](https://github.com/samson910022/pixelify-google-photos-modern) ⭐ 104 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-18** - Spoofs Pixel properties and feature flags in Google Photos; availability depends on Google. `FOSS` `[LSP]`
+* **[BetterHeybox](https://github.com/Mrmiaomrzh/BetterHeybox) ⭐ 110 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-29** - Adds ad filtering, interface tweaks and downloads to Heybox (Xiaoheihe). `FOSS` `[LSP]`
+* **[Pixelify Infinity](https://github.com/samson910022/pixelify-google-photos-modern) ⭐ 105 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-18** - Spoofs Pixel properties and feature flags in Google Photos; availability depends on Google. `FOSS` `[LSP]`
 * **[AmznKiller](https://github.com/hxreborn/amznkiller) ⭐ 100 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-23** - Hides sponsored content and ads in the Amazon Shopping app. `FOSS` `[LSP]`
 * **[KGPT](https://github.com/eluea/KGPT) ⭐ 90 | 🐛 7 | 🌐 Java | 📅 2026-08-25** - Integrates generative AI such as ChatGPT into the keyboard. `FOSS` `[LSP]`
 * **[XposedPhotosFix](https://github.com/RevealedSoulEven/XposedPhotosFIX) ⭐ 76 | 🐛 0 | 🌐 Java | 📅 2026-08-05** - Prevents Google Photos app from merging all folders into Camera and creates separate albums for each folder, useful for backups. `FOSS` `[LSP]`
 * **[Yandex Maps Patcher](https://github.com/Xposed-Modules-Repo/ru.bluecat.yandexmapspatcher) ⭐ 70 | 🐛 0 | 📅 2026-07-26** - Hides ads and intrusive services in the Yandex Maps app. `Proprietary` `[LSP]`
 * **[GText](https://github.com/comewhy/com.comewhy.gtext) ⭐ 62 | 🐛 1 | 📅 2026-11-25** - Replaces text that other apps display, using exact-match or regular-expression rules, including launcher app names and system UI text; an overlay lets you tap a word on screen to make a rule. Android 14 to 17. `Proprietary` `[LSP]`
-* **[F\*\*k Solid Explorer](https://github.com/fzer0x/fucksolidexplorer) ⭐ 54 | 🐛 0 | 🌐 Kotlin | 📅 2026-01-23** - Unlocks premium features and removes ads in Solid Explorer. `FOSS` `[LSP]`
+* **[F\*\*k Solid Explorer](https://github.com/fzer0x/fucksolidexplorer) ⭐ 55 | 🐛 0 | 🌐 Kotlin | 📅 2026-01-23** - Unlocks premium features and removes ads in Solid Explorer. `FOSS` `[LSP]`
 * **[Spicy EX](https://github.com/amarinne/spicy-ex) ⭐ 51 | 🐛 1 | 🌐 Java | 📅 2026-11-28** - Adds Spicy lyrics, translation and interface tweaks to Spotify. `FOSS` `[LSP]`
 * **[SpotifyNext](https://github.com/Xposed-Modules-Repo/cc.meteormc.spotifynext) ⭐ 49 | 🐛 0 | 📅 2026-11-03** - Adds lyric, playback and ad-blocking tweaks to Spotify through an Xposed module. The source mirror ships no code or license. `Proprietary` `[LSP]`
-* **[Enhance Google Phone](https://github.com/Rove24/EnhanceGooglePhone) ⭐ 45 | 🐛 2 | 🌐 Java | 📅 2026-10-04** - Unlocks call recording and other features in Google Phone. `FOSS` `[LSP]`
+* **[Enhance Google Phone](https://github.com/Rove24/EnhanceGooglePhone) ⭐ 46 | 🐛 2 | 🌐 Java | 📅 2026-10-04** - Unlocks call recording and other features in Google Phone. `FOSS` `[LSP]`
 * **[MiFitnessAdAway](https://github.com/hao1196561270/MiFitnessAdAway) ⭐ 45 | 🐛 2 | 🌐 Java | 📅 2026-09-16** - Removes ads from Xiaomi Mi Fitness 3.0+. `FOSS` `[LSP]`
 * **[Gboard Material Expressive Black](https://github.com/hxreborn/gboard-material-expressive-black) ⭐ 40 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-01** - Adds a black Gboard background on Android 16. `FOSS` `[LSP]`
 * **[Ding](https://github.com/comewhy/io.github.comewhy.ding) ⭐ 33 | 🐛 0 | 📅 2026-11-24** - Adds message privacy, automation and interface controls to DingTalk. `Proprietary` `[LSP]`
 * **[NSG Tweaks](https://github.com/h3nnes/nsg-tweaks) ⭐ 27 | 🐛 0 | 🌐 Java | 📅 2026-11-17** - Extends NSG (QuickTest) with additional columns, rows, signaling tools, and log-replay improvements. Current releases support qtrun v4.8.14, not the Google Play version. `FOSS` `[LSP]`
 * **[KeyFlux](https://github.com/NawafCode/KeyFlux) ⭐ 25 | 🐛 4 | 🌐 Kotlin | 📅 2026-07-02** - Customizes Gboard with hidden features and clipboard enhancements. `FOSS` `[LSP]`
 * **[YouTube Hide Ads](https://github.com/MrxSiN/YouTubeHideAds) ⭐ 25 | 🐛 2 | 🌐 Brainfuck | 📅 2026-11-18** - Removes video, feed, search and Shorts ads from the official YouTube app, skips sponsor segments reported to SponsorBlock, and adds fullscreen brightness and volume swipes. `FOSS` `[LSP]`
+* **[Index Record](https://github.com/zimya/index_record) ⭐ 24 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Archives posts viewed in Zhihu, Weibo, Tieba, Douban, X, Threads, Reddit, Bluesky and other apps by hooking their network traffic, keeping local snapshots with reading history and diffs. `FOSS` `[LSP]`
 * **[AA Mods](https://github.com/ImNoammm/aa-mods) ⭐ 22 | 🐛 1 | 🌐 Kotlin | 📅 2026-10-17** - Adds launcher start, a recents button, phone apps on the car screen and microG without telemetry to Android Auto using Vector. `FOSS` `[LSP]`
-* **[Index Record](https://github.com/zimya/index_record) ⭐ 22 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - Archives posts viewed in Zhihu, Weibo, Tieba, Douban, X, Threads, Reddit, Bluesky and other apps by hooking their network traffic, keeping local snapshots with reading history and diffs. `FOSS` `[LSP]`
 * **[GH FastPass](https://github.com/hxreborn/gh-fast-pass) ⭐ 21 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-01** - Closes the verification screen after a request is approved in the GitHub Android app. `FOSS` `[LSP]`
 * **[VDExtra](https://github.com/git-morin/io.github.git_morin.vdextra) ⭐ 16 | 🐛 0 | 🌐 Nim | 📅 2026-11-25** - Adds UI translations and an extended bitrate range to the Virtual Desktop VR streaming app. Early stage and tested only on Quest 3 with Virtual Desktop 1.34.x; the app itself still needs a license. `FOSS` `[LSP]`
 * **[Timeline Unlocker](https://github.com/SherlockChiang/ReLocationReportEnabler) ⭐ 15 | 🐛 11 | 🌐 Java | 📅 2026-11-21** - Lets GMS Location History / Timeline be enabled on devices whose SIM is registered in a region where Google has restricted the feature. `FOSS` `[LSP]`
@@ -3712,17 +3712,17 @@ This category covers app patchers (including YouTube), social and browser mods, 
 
 ## Browser Mods
 
-* **[BetterVia](https://github.com/JiGuroLGC/BetterVia) ⭐ 1,488 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-14** - Changes Via browser whitelist, screenshot protection, components and themes. `FOSS` `[LSP]`
-* **[⭐ ChromeXt](https://github.com/JingMatrix/ChromeXt) ⭐ 1,194 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-26** - UserScript and DevTools support for Chromium-based and WebView-based browsers. `FOSS` `[LSP]`
+* **[BetterVia](https://github.com/JiGuroLGC/BetterVia) ⭐ 1,493 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29** - Changes Via browser whitelist, screenshot protection, components and themes. `FOSS` `[LSP]`
+* **[⭐ ChromeXt](https://github.com/JingMatrix/ChromeXt) ⭐ 1,193 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-26** - UserScript and DevTools support for Chromium-based and WebView-based browsers. `FOSS` `[LSP]`
 * **[EdgeX](https://github.com/SoClear/EdgeX) ⭐ 180 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-24** - Adds UI tweaks and functional changes to Microsoft Edge on Android. `FOSS` `[LSP]`
 * **[FoldDevtools](https://github.com/achyuki/FoldDevtools) ⭐ 49 | 🐛 1 | 🌐 Kotlin | 📅 2025-11-04** - Enables Chrome DevTools debugging for Android WebViews. `FOSS` `[LSP]`
-* **[Fxxk-MiBrowser](https://github.com/DuhMatt/Fxxk-MiBrowser) ⭐ 45 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Redirects forced Xiaomi Browser links to the system default browser. `FOSS` `[LSP]`
+* **[Fxxk-MiBrowser](https://github.com/DuhMatt/Fxxk-MiBrowser) ⭐ 45 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Redirects forced Xiaomi Browser links to the system default browser. `FOSS` `[LSP]`
 * **[SBPlus](https://github.com/Xposed-Modules-Repo/com.sbplus.browser) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2026-11-22** - Adds a download bridge to third-party managers, userscript management, user-agent spoofing, region switching, bookmark import and export, and m3u8 media sniffing to Samsung Internet. `Proprietary` `[LSP]`
 
 ## Signature & Verification
 
-* **[⭐ Core Patch N](https://github.com/LSPosed/CorePatch) ⭐ 3,617 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-15** - Disables Android APK signature verification. `FOSS` `[LSP]`
-* **[⭐ Pairipfix](https://github.com/ahmedmani/pairipfix) ⭐ 724 | 🐛 23 | 🌐 Java | 📅 2026-04-20** - Bypasses the "Get this app from Play" screen that appears when installing Android apps as an APK instead of from the Google Play Store. `FOSS` `[LSP]`
+* **[⭐ Core Patch N](https://github.com/LSPosed/CorePatch) ⭐ 3,622 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-15** - Disables Android APK signature verification. `FOSS` `[LSP]`
+* **[⭐ Pairipfix](https://github.com/ahmedmani/pairipfix) ⭐ 726 | 🐛 23 | 🌐 Java | 📅 2026-04-20** - Bypasses the "Get this app from Play" screen that appears when installing Android apps as an APK instead of from the Google Play Store. `FOSS` `[LSP]`
 * **[F\*\*k Google License](https://github.com/JiGuroLGC/FuckGoogleLicense) ⭐ 247 | 🐛 0 | 🌐 Java | 📅 2026-08-16** - Bypasses Google license verification. `FOSS` `[LSP]`
 * **[Core Patch N for One UI 9](https://github.com/igorcv88/CorePatch-OneUI9) ⭐ 9 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-05** - Bypasses APK signature and downgrade checks on Android 17 and One UI 9. Tested on Galaxy S25 Ultra with firmware S938BXXUCZZI4. `FOSS` `[LSP]`
 
@@ -3730,31 +3730,31 @@ This category covers app patchers (including YouTube), social and browser mods, 
 
 ### Bilibili
 
-* **[BBZQ](https://github.com/HSSkyBoy/BBZQ) ⭐ 691 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-26** - Removes Bilibili ads and adds link-cleaning, copy and download controls on Android 9+. `FOSS` `[LSP]`
-* **[Bilibili Innocent Lab](https://github.com/jichuo1/Bilibili_Innocent_Lab) ⭐ 190 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28** - Filters Bilibili ads and content and adds playback, copy and interface controls. `FOSS` `[LSP]`
+* **[BBZQ](https://github.com/HSSkyBoy/BBZQ) ⭐ 693 | 🐛 21 | 🌐 Kotlin | 📅 2026-11-26** - Removes Bilibili ads and adds link-cleaning, copy and download controls on Android 9+. `FOSS` `[LSP]`
+* **[Bilibili Innocent Lab](https://github.com/jichuo1/Bilibili_Innocent_Lab) ⭐ 193 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Filters Bilibili ads and content and adds playback, copy and interface controls. `FOSS` `[LSP]`
 * **[Bili2233](https://github.com/ch6vip/lsposed-bili-sponsorblock) ⭐ 19 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-23** - Skips or mutes SponsorBlock segments during playback in the Bilibili international client using community segment data. `FOSS` `[LSP]`
 
 ### Discord
 
-* **[RevengeXposed](https://github.com/revenge-mod/revenge-xposed) ⭐ 219 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-24** - Bootstraps the Revenge bundle inside the Discord Android process and bridges its plugin system to the platform. Provides a root installation method for Revenge. `FOSS` `[LSP]`
+* **[RevengeXposed](https://github.com/revenge-mod/revenge-xposed) ⭐ 220 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-24** - Bootstraps the Revenge bundle inside the Discord Android process and bridges its plugin system to the platform. Provides a root installation method for Revenge. `FOSS` `[LSP]`
 * **[Revenge](https://github.com/revenge-mod/revenge-bundle-next) ⚠️ Archived** - Modifies the Discord Android client. Upstream is discontinued and archived. `FOSS`
 * **[Kettu](https://github.com/C0C0B01/KettuXposed) ⭐ 54 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-25** - A Discord mobile app client modification continuing Bunny's mission. `FOSS` `[LSP]`
 
 ### Facebook
 
 * **[Chat Head Enabler](https://github.com/NeonOrbit/ChatHeadEnabler) ⭐ 101 | 🐛 1 | 🌐 Java | 📅 2025-12-06** - Lets you choose between chat head and bubble in Facebook Messenger. `FOSS` `[LSP]`
-* **[Facebook App Ads Remover](https://github.com/Xposed-Modules-Repo/tn.loukious.facebookappadsremover) ⭐ 80 | 🐛 1 | 📅 2026-11-19** - Removes ads from Facebook app. `FOSS` `[LSP]`
+* **[Facebook App Ads Remover](https://github.com/Xposed-Modules-Repo/tn.loukious.facebookappadsremover) ⭐ 81 | 🐛 1 | 📅 2026-11-19** - Removes ads from Facebook app. `FOSS` `[LSP]`
 
 ### Line
 
-* **[Knot](https://github.com/2b-zipper/Knot) ⭐ 179 | 🐛 1 | 🌐 Java | 📅 2026-11-28** - Adds message privacy, notification and interface controls to LINE. `FOSS` `[LSP]`
+* **[Knot](https://github.com/2b-zipper/Knot) ⭐ 179 | 🐛 0 | 🌐 Java | 📅 2026-11-29** - Adds message privacy, notification and interface controls to LINE. `FOSS` `[LSP]`
 
 ### QQ
 
-* **[QAuxiliary](https://github.com/cinit/QAuxiliary) ⭐ 5,833 | 🐛 265 | 🌐 Java | 📅 2026-11-27** - Customizes QQ and TIM, based on QNotified. `FOSS` `[LSP]`
-* **[XAutoDaily](https://github.com/LuckyPray/XAutoDaily) ⭐ 1,640 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-27** - Automates check-ins and selected tasks in QQ and TIM. `FOSS` `[LSP]`
+* **[QAuxiliary](https://github.com/cinit/QAuxiliary) ⭐ 5,834 | 🐛 265 | 🌐 Java | 📅 2026-11-27** - Customizes QQ and TIM, based on QNotified. `FOSS` `[LSP]`
+* **[XAutoDaily](https://github.com/LuckyPray/XAutoDaily) ⭐ 1,643 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-29** - Automates check-ins and selected tasks in QQ and TIM. `FOSS` `[LSP]`
 * **[QFun](https://github.com/oneQAQone/QFun) ⭐ 355 | 🐛 2 | 🌐 Java | 📅 2026-11-28** - Adds features such as anti-recall and interface customization to QQ and TIM. `FOSS` `[LSP]`
-* **[TCQT Module](https://github.com/callng/TCQT) ⭐ 327 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-28** - Intercepts and retains retracted messages in the Android QQ and TIM clients. `FOSS` `[LSP]`
+* **[TCQT Module](https://github.com/callng/TCQT) ⭐ 328 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-28** - Intercepts and retains retracted messages in the Android QQ and TIM clients. `FOSS` `[LSP]`
 * **[NewQStory](https://github.com/Xposed-Modules-Repo/lin.xposed/) ⭐ 157 | 🐛 0 | 📅 2026-06-20** - Adds features and tweaks to QQ. `Proprietary` `[LSP]`
 * **[QWish](https://github.com/Xposed-Modules-Repo/top.qwish.xposed) ⭐ 12 | 🐛 0 | 📅 2026-11-23** - Adds anti-recall, message timestamps and group helpers to QQ, blocks some in-app ads, and loads online scripts and emoji packs. Android 8.1+ on arm64-v8a. `Proprietary` `[LSP]`
 
@@ -3764,19 +3764,19 @@ This category covers app patchers (including YouTube), social and browser mods, 
 >
 > All Reddit patches require: [Morphe App ↗](https://morphe.software/)
 
-* **[Morphe Reddit Patches](https://github.com/MorpheApp/morphe-patches#-patches-list) ⭐ 5,239 | 🐛 556 | 🌐 Java | 📅 2026-11-28** - Adds ad hiding, media downloads and interface controls to Reddit using Morphe. `FOSS`
-* **[Patcheddit](https://github.com/wchill/patcheddit) ⭐ 874 | 🐛 25 | 🌐 Java | 📅 2026-11-24** - Adds Reddit patches for viewing deleted posts and comments and accessing banned subreddits. `FOSS`
-* **[Adobo Patches](https://github.com/jkennethcarino/adobo/) ⭐ 316 | 🐛 29 | 🌐 Kotlin | 📅 2026-11-22** - Adds Reddit ad blocking and interface tweaks through Morphe or ReVanced. `FOSS`
+* **[Morphe Reddit Patches](https://github.com/MorpheApp/morphe-patches#-patches-list) ⭐ 5,258 | 🐛 554 | 🌐 Java | 📅 2026-11-30** - Adds ad hiding, media downloads and interface controls to Reddit using Morphe. `FOSS`
+* **[Patcheddit](https://github.com/wchill/patcheddit) ⭐ 874 | 🐛 25 | 🌐 Java | 📅 2026-11-29** - Adds Reddit patches for viewing deleted posts and comments and accessing banned subreddits. `FOSS`
+* **[Adobo Patches](https://github.com/jkennethcarino/adobo/) ⭐ 316 | 🐛 31 | 🌐 Kotlin | 📅 2026-11-29** - Adds Reddit ad blocking and interface tweaks through Morphe or ReVanced. `FOSS`
 
 ### Telegram
 
 * **[TMoe](https://github.com/cinit/TMoe) ⭐ 1,428 | 🐛 21 | 🌐 Java | 📅 2026-07-19** - Hides sponsored messages and removes copy restrictions in supported third-party Telegram clients. `FOSS` `[LSP]`
 * **[Killergram](https://github.com/shatyuka/Killergram) ⭐ 592 | 🐛 0 | 🌐 Java | 📅 2026-10-25** - Removes sponsored messages from Telegram. `FOSS` `[LSP]`
-* **[TeleVip](https://github.com/Xposed-Modules-Repo/com.my.televip/) ⭐ 345 | 🐛 0 | 📅 2026-07-11** - Modifies Telegram with options to hide seen status and unlock channel restrictions. `Proprietary` `[LSP]`
+* **[TeleVip](https://github.com/Xposed-Modules-Repo/com.my.televip/) ⭐ 347 | 🐛 0 | 📅 2026-07-11** - Modifies Telegram with options to hide seen status and unlock channel restrictions. `Proprietary` `[LSP]`
 * **[Telegami](https://github.com/aoya111/Telegami) ⭐ 268 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-23** - Hides Telegram activity indicators and preserves deleted or edited messages. `FOSS` `[LSP]`
 * **[Telegram Speed Hook](https://github.com/araafroyall/Telegram-Speed-Hook) ⭐ 168 | 🐛 0 | 🌐 Java | 📅 2026-08-12** - Changes Telegram file and media download speeds. `FOSS` `[LSP]`
-* **[GramSieve](https://github.com/Xposed-Modules-Repo/com.tianqianguai.gramsieve) ⭐ 80 | 🐛 0 | 🌐 Java | 📅 2026-11-26** - Filters messages and adds anti-recall and edit history features to Telegram. `FOSS` `[LSP]`
-* **[Re: TeleVIP](https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip) ⭐ 51 | 🐛 0 | 📅 2026-11-28** - Adds privacy controls, ad blocking and media-saving tools to Telegram and its forks. `Proprietary` `[LSP]`
+* **[GramSieve](https://github.com/Xposed-Modules-Repo/com.tianqianguai.gramsieve) ⭐ 81 | 🐛 0 | 🌐 Java | 📅 2026-11-26** - Filters messages and adds anti-recall and edit history features to Telegram. `FOSS` `[LSP]`
+* **[Re: TeleVIP](https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip) ⭐ 53 | 🐛 0 | 📅 2026-11-29** - Adds privacy controls, ad blocking and media-saving tools to Telegram and its forks. `Proprietary` `[LSP]`
 * **[Telegram Tweaks](https://github.com/Xposed-Modules-Repo/ru.mike.telegramtweaks) ⭐ 30 | 🐛 1 | 📅 2026-06-29** - Removes Telegram action-bar stories and blocks the unmute button. `Proprietary` `[LSP]`
 
 ### Threads
@@ -3786,19 +3786,19 @@ This category covers app patchers (including YouTube), social and browser mods, 
 ### TikTok
 
 * **[NukeApp-OSS](https://github.com/dartcv/NukeApp-OSS) ⭐ 291 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-25** - Adds ad filtering, read-receipt controls and playback tweaks to Douyin. `FOSS` `[LSP]`
-* **[Douyin Enhancer](https://github.com/twyora/DouyinEnhancer) ⭐ 217 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-28** - Adds media saving, feed filtering and playback controls to Douyin. `FOSS` `[LSP]`
-* **[Toki](https://github.com/MeiYongAI/Toki) ⭐ 137 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-08** - Adds feed filters, playback controls, media tools and region settings to supported TikTok versions. `FOSS` `[LSP]`
-* **[TiktokPatchXposed](https://github.com/hik0w/TiktokPatchXposed) ⭐ 94 | 🐛 11 | 🌐 Java | 📅 2026-11-14** - Adds ad blocking, downloads and interface customization to TikTok. `FOSS` `[LSP]`
-* **[DouAi](https://github.com/yudigaga/DouAi) ⭐ 67 | 🐛 0 | 🌐 Java | 📅 2026-11-28** - Adds feed filtering, UI cleanup, playback gesture and speed controls, media download options and AI-assisted comment and message tools to Douyin (Chinese TikTok). `Proprietary` `[LSP]`
+* **[Douyin Enhancer](https://github.com/twyora/DouyinEnhancer) ⭐ 220 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-29** - Adds media saving, feed filtering and playback controls to Douyin. `FOSS` `[LSP]`
+* **[Toki](https://github.com/MeiYongAI/Toki) ⭐ 136 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-08** - Adds feed filters, playback controls, media tools and region settings to supported TikTok versions. `FOSS` `[LSP]`
+* **[TiktokPatchXposed](https://github.com/hik0w/TiktokPatchXposed) ⭐ 94 | 🐛 12 | 🌐 Java | 📅 2026-11-14** - Adds ad blocking, downloads and interface customization to TikTok. `FOSS` `[LSP]`
+* **[DouAi](https://github.com/yudigaga/DouAi) ⭐ 69 | 🐛 0 | 🌐 Java | 📅 2026-11-29** - Adds feed filtering, UI cleanup, playback gesture and speed controls, media download options and AI-assisted comment and message tools to Douyin (Chinese TikTok). `Proprietary` `[LSP]`
 * **[TikTok AntiBurn](https://github.com/0mnr0/TikTokAntiBurn) ⭐ 53 | 🐛 2 | 🌐 Java | 📅 2026-11-15** - Overlays TikTok interface elements to reduce screen burn-in. `FOSS` `[LSP]`
 * **[TikProfileBanner](https://github.com/vanquzie/TikProfileBanner) ⭐ 19 | 🐛 0 | 🌐 Java | 📅 2026-10-02** - Lifts the account allow-list check that hides TikTok's profile banner ("Add background") button. Targets TikTok 47.1.3. `FOSS` `[LSP]`
 * **[TikFreed](https://github.com/Xposed-Modules-Repo/io.github.ba6_oss.tikfreed) ⭐ 12 | 🐛 0 | 📅 2026-11-03** - Overrides SIM, carrier, locale, timezone and GPS region parameters, hides ads and promotional cards, and adds playback speed and comment translation controls to the international TikTok client. `Proprietary` `[LSP]`
 
 ### WeChat
 
-* **[WeChat Auxiliary](https://github.com/HdShare/WAuxiliary_Public) ⭐ 4,073 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-01** - Various tweaks for WeChat. `Proprietary` `[LSP]`
-* **[WeChatTablet](https://github.com/Xposed-Modules-Repo/top.hookvip.wxtablet) ⭐ 389 | 🐛 5 | 🌐 Kotlin | 📅 2026-09-28** - Enables the tablet interface and features in the WeChat mobile app. `Proprietary` `[LSP]`
-* **[Wren](https://github.com/Xposed-Modules-Repo/top.haif.xposed) ⭐ 77 | 🐛 0 | 📅 2026-11-25** - Adds various chat and media tweaks to WeChat. `Proprietary` `[LSP]`
+* **[WeChat Auxiliary](https://github.com/HdShare/WAuxiliary_Public) ⭐ 4,074 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-01** - Various tweaks for WeChat. `Proprietary` `[LSP]`
+* **[WeChatTablet](https://github.com/Xposed-Modules-Repo/top.hookvip.wxtablet) ⭐ 390 | 🐛 5 | 🌐 Kotlin | 📅 2026-09-28** - Enables the tablet interface and features in the WeChat mobile app. `Proprietary` `[LSP]`
+* **[Wren](https://github.com/Xposed-Modules-Repo/top.haif.xposed) ⭐ 78 | 🐛 0 | 📅 2026-11-25** - Adds various chat and media tweaks to WeChat. `Proprietary` `[LSP]`
 * **[Inkhide](https://github.com/Xposed-Modules-Repo/com.lu.wxmask272) ⭐ 50 | 🐛 0 | 📅 2026-11-10** - Hides selected contacts throughout WeChat. `Proprietary` `[LSP]`
 * **[NewMiko](https://modules.lsposed.org/module/im.mingxi.miko/)** - Various tweaks related to  WeChat app. `Proprietary` `[LSP]`
 
@@ -3808,24 +3808,24 @@ This category covers app patchers (including YouTube), social and browser mods, 
 
 ### WhatsApp
 
-* **[⭐ WAEnhancer](https://github.com/Dev4Mod/WaEnhancer) ⭐ 1,923 | 🐛 299 | 🌐 Kotlin | 📅 2026-11-28** - Adds privacy controls, deleted-message recovery and media downloads to WhatsApp. `FOSS` `[LSP]`
-* **[WaEnhancer X](https://github.com/WaEnhancerX/WaEnhancerX) ⭐ 577 | 🐛 79 | 🌐 Kotlin | 📅 2026-11-28** - Adds privacy, anti-delete, media and interface controls to WhatsApp and WhatsApp Business. `FOSS` `[LSP]`
+* **[⭐ WAEnhancer](https://github.com/Dev4Mod/WaEnhancer) ⭐ 1,930 | 🐛 299 | 🌐 Kotlin | 📅 2026-11-28** - Adds privacy controls, deleted-message recovery and media downloads to WhatsApp. `FOSS` `[LSP]`
+* **[WaEnhancer X](https://github.com/WaEnhancerX/WaEnhancerX) ⭐ 583 | 🐛 79 | 🌐 Kotlin | 📅 2026-11-28** - Adds privacy, anti-delete, media and interface controls to WhatsApp and WhatsApp Business. `FOSS` `[LSP]`
 * **[WAPlus](https://github.com/RevealedSoulEven/WAPlusXposed) ⭐ 61 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-28** - Unlocks selected themes, icons and other customization features in WhatsApp and WhatsApp Business. `FOSS` `[LSP]`
-* **[WaThemer](https://github.com/ayane-04/wathemer) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-03** - Themes WhatsApp with custom colors, chat bubble shapes, wallpapers, fonts, icons, system bars and a Liquid Glass mode. Requires Android 12+. `FOSS` `[LSP]`
+* **[WaThemer](https://github.com/ayane-04/wathemer) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Themes WhatsApp with custom colors, chat bubble shapes, wallpapers, fonts, icons, system bars and a Liquid Glass mode. Requires Android 12+. `FOSS` `[LSP]`
 * **[WaDeepDark](https://github.com/Dhangofa/WaDeepDark) ⭐ 9 | 🐛 0 | 🌐 Java | 📅 2026-07-15** - Forces black backgrounds in the official WhatsApp client on rooted devices. Needs LSPosed; Android 9 and newer. `FOSS` `[LSP]`
-* **[F\*\*kMeta](https://github.com/fzer0x/FuckMeta) ⭐ 5 | 🐛 0 | 📅 2026-09-08** - Blocks Meta AI in WhatsApp, including its floating button, suggestions and prompt shortcuts. Closed source; Android 11 and newer with LSPosed. `Proprietary` `[LSP]`
+* **[F\*\*kMeta](https://github.com/fzer0x/FuckMeta) ⭐ 6 | 🐛 0 | 📅 2026-09-08** - Blocks Meta AI in WhatsApp, including its floating button, suggestions and prompt shortcuts. Closed source; Android 11 and newer with LSPosed. `Proprietary` `[LSP]`
 
 ### X/Twitter
 
-* **[⭐ Piko Patches](https://github.com/crimera/piko) ⭐ 6,141 | 🐛 255 | 🌐 Java | 📅 2026-11-28** - Hides promoted posts, accounts, trends and suggestions in X using Morphe patches. `FOSS`
-* **[Re:X](https://github.com/Xposed-Modules-Repo/one.dot.rex) ⭐ 387 | 🐛 0 | 📅 2026-11-27** - Customizes the X interface, colors and navigation and adds media downloads. `Proprietary` `[LSP]`
+* **[⭐ Piko Patches](https://github.com/crimera/piko) ⭐ 6,150 | 🐛 259 | 🌐 Java | 📅 2026-11-30** - Hides promoted posts, accounts, trends and suggestions in X using Morphe patches. `FOSS`
+* **[Re:X](https://github.com/Xposed-Modules-Repo/one.dot.rex) ⭐ 390 | 🐛 0 | 📅 2026-11-27** - Customizes the X interface, colors and navigation and adds media downloads. `Proprietary` `[LSP]`
 * **[XTQ](https://github.com/Xposed-Modules-Repo/com.tianqianguai.xtq) ⭐ 120 | 🐛 0 | 📅 2026-11-25** - Adds browsing history, translation and media downloads to X 12.35.0. `Proprietary` `[LSP]`
 * **[XBlocker](https://github.com/bileizhen/xblocker) ⭐ 56 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-24** - Hides spam replies, promoted content and selected categories in the X Android app. `FOSS` `[LSP]`
 * **[Twitter Hide Ads](https://github.com/MrxSiN/TwitterHideAds) ⭐ 26 | 🐛 0 | 🌐 Brainfuck | 📅 2026-11-13** - Stops promoted posts in the X Android app before they are drawn, re-resolving obfuscated targets per app version. `FOSS` `[LSP]`
 
 ### Zalo
 
-* **[ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed) ⭐ 35 | 🐛 0 | 🌐 Java | 📅 2026-11-25** - Adds anti-recall, anti-delete, ad hiding, tracking protection and UI tweaks to Zalo. Experimental. `FOSS` `[LSP]`
+* **[ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed) ⭐ 35 | 🐛 0 | 🌐 Java | 📅 2026-11-29** - Adds anti-recall, anti-delete, ad hiding, tracking protection and UI tweaks to Zalo. Experimental. `FOSS` `[LSP]`
 * **[Zalo Patch](https://github.com/amarinne/zalo-patch) ⭐ 23 | 🐛 4 | 🌐 Java | 📅 2026-11-25** - Cleans up Zalo interfaces, filters promotional notifications and blocks analytics and advertising services. Supports specific Zalo versions. `FOSS` `[LSP]`
 
 > \[!TIP]
@@ -3851,9 +3851,9 @@ privacy, battery life and performance.
 > \[!TIP]
 > **Related Guide**: [Complete Debloating Tutorial](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/general-guides/android-apps-debloating.md)
 
-* **[⭐ Canta](https://github.com/samolego/Canta) ⭐ 7,896 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26** - Uninstall any app without root using [Shizuku](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/development.md). `FOSS` | [🌱](https://f-droid.org/en/packages/io.github.samolego.canta/) | [▶️](https://play.google.com/store/apps/details?id=io.github.samolego.canta)
-* **[De-Bloater](https://github.com/sunilpaulmathew/De-Bloater) ⭐ 812 | 🐛 50 | 🌐 Java | 📅 2026-05-25** - Removes unwanted system apps using Magisk. `FOSS` | [🌱](https://f-droid.org/packages/com.sunilpaulmathew.debloater) | [▶️](https://play.google.com/store/apps/details?id=com.sunilpaulmathew.debloater)
-* **[System App Nuker](https://github.com/ChiseWaguri/systemapp_nuker) ⭐ 273 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28** - Debloats system apps through a WebUI. `FOSS` `[M]` `[A]`
+* **[⭐ Canta](https://github.com/samolego/Canta) ⭐ 7,932 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26** - Uninstall any app without root using [Shizuku](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/development.md). `FOSS` | [🌱](https://f-droid.org/en/packages/io.github.samolego.canta/) | [▶️](https://play.google.com/store/apps/details?id=io.github.samolego.canta)
+* **[De-Bloater](https://github.com/sunilpaulmathew/De-Bloater) ⭐ 813 | 🐛 50 | 🌐 Java | 📅 2026-05-25** - Removes unwanted system apps using Magisk. `FOSS` | [🌱](https://f-droid.org/packages/com.sunilpaulmathew.debloater) | [▶️](https://play.google.com/store/apps/details?id=com.sunilpaulmathew.debloater)
+* **[System App Nuker](https://github.com/ChiseWaguri/systemapp_nuker) ⭐ 274 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28** - Debloats system apps through a WebUI. `FOSS` `[M]` `[A]`
 * **[Scalpel](https://github.com/Enginex0/Scalpel) ⭐ 53 | 🐛 3 | 🌐 TypeScript | 📅 2026-03-23** - Removes system apps and promotes user apps to system apps through a WebUI. `FOSS` `[M]` `[K]` `[A]`
 * **[EXA System App Remover](https://play.google.com/store/apps/details?id=exa.free.saux)** - Uninstalls unwanted system apps. `Proprietary`
 * **[System app remover](https://play.google.com/store/apps/details?id=com.jumobile.manager.systemapp)** - Uninstalls apps, moves apps between storage locations and manages APK files. `Proprietary`
@@ -3868,10 +3868,10 @@ Magisk/KernelSU modules, and file & partition tools for power users.
 
 ## Cleaning
 
-* **[⭐ SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,298 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-28** - Removes orphaned app data, caches and duplicate files, with scheduled maintenance and root or ADB support. `FOSS` | [🌱](https://f-droid.org/en/packages/eu.darken.sdmse/) | [▶️](https://play.google.com/store/apps/details?id=eu.darken.sdmse)
+* **[⭐ SD Maid 2/SE](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,315 | 🐛 29 | 🌐 Kotlin | 📅 2026-11-29** - Removes orphaned app data, caches and duplicate files, with scheduled maintenance and root or ADB support. `FOSS` | [🌱](https://f-droid.org/en/packages/eu.darken.sdmse/) | [▶️](https://play.google.com/store/apps/details?id=eu.darken.sdmse)
 * **[Cleaner Royall](https://github.com/araafroyall/Cleaner-Royall) ⭐ 255 | 🐛 0 | 🌐 HTML | 📅 2026-11-16** - Cleans files on Android devices. `Proprietary` `[LSP]`
-* **[CZero](https://github.com/Xocio/CZero) ⭐ 187 | 🐛 0 | 📅 2026-11-22** - Cleans the cache of frequently used apps, and adds background suppression, empty-folder cleanup, and F2FS garbage collection. `FOSS` `[M]` `[K]` `[A]`
-* **[ClearBox](https://github.com/FLYCOM-E/ClearBox) ⭐ 67 | 🐛 0 | 🌐 C | 📅 2026-11-27** - Cleans caches and files using configurable rules, including scheduled cleanup. `FOSS` `[M]` `[K]` `[A]`
+* **[CZero](https://github.com/Xocio/CZero) ⭐ 190 | 🐛 0 | 📅 2026-11-22** - Cleans the cache of frequently used apps, and adds background suppression, empty-folder cleanup, and F2FS garbage collection. `FOSS` `[M]` `[K]` `[A]`
+* **[ClearBox](https://github.com/FLYCOM-E/ClearBox) ⭐ 66 | 🐛 0 | 🌐 C | 📅 2026-11-27** - Cleans caches and files using configurable rules, including scheduled cleanup. `FOSS` `[M]` `[K]` `[A]`
 * **[Cache Cleaner Widget](https://gitlab.com/Zinaro/CacheCleanerWidget)** - Clears app caches in one tap using root. `FOSS` | [🌱](https://f-droid.org/packages/com.zinaro.cachecleanerwidget/)
 
 ## File & Partition Tools
@@ -3884,14 +3884,14 @@ Magisk/KernelSU modules, and file & partition tools for power users.
 
 ## File Managers
 
-* **[Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,583 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15** - Manages files with optional root access. `FOSS` | [🌱](https://f-droid.org/packages/me.zhanghai.android.files)| [▶️](https://play.google.com/store/apps/details?id=me.zhanghai.android.files)
+* **[Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,586 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15** - Manages files with optional root access. `FOSS` | [🌱](https://f-droid.org/packages/me.zhanghai.android.files)| [▶️](https://play.google.com/store/apps/details?id=me.zhanghai.android.files)
 * **[AnExplorer](https://github.com/1hakr/AnExplorer) ⭐ 2,066 | 🐛 37 | 🌐 Java | 📅 2026-06-02** - Browses and manages files on Android phones, tablets and TVs. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=dev.dworks.apps.anexplorer)
-* **[Fossify File Manager](https://github.com/FossifyOrg/File-Manager) ⭐ 1,903 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-23** - Manages, searches, compresses and transfers files on Android. `FOSS` | [🌱](https://f-droid.org/packages/org.fossify.filemanager/) | [▶️](https://play.google.com/store/apps/details?id=org.fossify.filemanager)
-* **[MP Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) ⭐ 721 | 🐛 18 | 🌐 Java | 📅 2026-11-28** - Dual pane Android file manager with focus on APKs. `FOSS`
+* **[Fossify File Manager](https://github.com/FossifyOrg/File-Manager) ⭐ 1,907 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-23** - Manages, searches, compresses and transfers files on Android. `FOSS` | [🌱](https://f-droid.org/packages/org.fossify.filemanager/) | [▶️](https://play.google.com/store/apps/details?id=org.fossify.filemanager)
+* **[MP Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) ⭐ 729 | 🐛 15 | 🌐 Java | 📅 2026-11-29** - Dual pane Android file manager with focus on APKs. `FOSS`
 * **[NoStorageRestrict](https://github.com/Xposed-Modules-Repo/com.github.dan.nostoragerestrict) ⭐ 538 | 🐛 3 | 🌐 Java | 📅 2026-07-29** - Removes the restriction when selecting folders (Sdcard, Download, data and obb) through the file manager on Android 11 and higher. `FOSS`
-* **[Ultimate File Manager Pro](https://github.com/Kilowatch/ultimate-file-manager-pro) ⭐ 360 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-25** - Dual-Pane File Manager for Android Mobile, Android TV, and Windows PC. `FOSS`
-* **[Remember My Sort](https://github.com/hxreborn/remember-my-sort) ⭐ 117 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-01** - Forces the native Android file picker to remember your sorting preferences. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/packages/eu.hxreborn.remembermysort)
-* **[Sortify](https://github.com/xCaptaiN09/Sortify) ⭐ 40 | 🐛 0 | 🌐 Go | 📅 2026-11-15** - Automatically organizes files in your Download folder. `FOSS` `[M]` `[K]`
+* **[Ultimate File Manager Pro](https://github.com/Kilowatch/ultimate-file-manager-pro) ⭐ 362 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-25** - Dual-Pane File Manager for Android Mobile, Android TV, and Windows PC. `FOSS`
+* **[Remember My Sort](https://github.com/hxreborn/remember-my-sort) ⭐ 118 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-01** - Forces the native Android file picker to remember your sorting preferences. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/packages/eu.hxreborn.remembermysort)
+* **[Sortify](https://github.com/xCaptaiN09/Sortify) ⭐ 41 | 🐛 0 | 🌐 Go | 📅 2026-11-15** - Automatically organizes files in your Download folder. `FOSS` `[M]` `[K]`
 * **[⭐ MiXplorer](https://mixplorer.com/)** - Feature-rich file manager. `Proprietary`
 * **[File Manager](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager\&hl=en)** - Browses and manages files on Android devices. `Proprietary`
 * **[File Manager - File Browser](https://play.google.com/store/apps/details?id=com.alc.filemanager)** - Browses, searches, copies, moves and renames files. `Proprietary`
@@ -3910,10 +3910,10 @@ unlocking - always.
 
 ## Backup Apps & Tools {#backup-restore}
 
-* **[DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,641 | 🐛 194 | 🌐 Kotlin | 📅 2026-11-25** - Backs up and restores app data with root, multi-user and cloud support on Android 7.0+. `FOSS` | [🌱](https://f-droid.org/zh_Hans/packages/com.xayah.databackup.foss/)
-* **[Neo Backup](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,946 | 🐛 232 | 🌐 Kotlin | 📅 2026-11-27** - Backs up and restores apps. `FOSS` | [🌱](https://f-droid.org/packages/com.machiav3lli.backup/)
-* **[Restoid](https://github.com/hddq/restoid) ⭐ 211 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-28** - Backs up files with restic encryption and deduplication, with root support for app data. `FOSS`
-* **[VD-Backup](https://github.com/VD171/VD-Backup) ⭐ 102 | 🐛 14 | 🌐 Shell | 📅 2026-11-28** - Backs up and restores APKs, app data, OBB and media from a root-manager WebUI. `FOSS` `[M]` `[K]` `[A]`
+* **[DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,648 | 🐛 194 | 🌐 Kotlin | 📅 2026-11-29** - Backs up and restores app data with root, multi-user and cloud support on Android 7.0+. `FOSS` | [🌱](https://f-droid.org/zh_Hans/packages/com.xayah.databackup.foss/)
+* **[Neo Backup](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,953 | 🐛 232 | 🌐 Kotlin | 📅 2026-11-27** - Backs up and restores apps. `FOSS` | [🌱](https://f-droid.org/packages/com.machiav3lli.backup/)
+* **[Restoid](https://github.com/hddq/restoid) ⭐ 212 | 🐛 13 | 🌐 Kotlin | 📅 2026-11-29** - Backs up files with restic encryption and deduplication, with root support for app data. `FOSS`
+* **[VD-Backup](https://github.com/VD171/VD-Backup) ⭐ 104 | 🐛 14 | 🌐 Shell | 📅 2026-11-28** - Backs up and restores APKs, app data, OBB and media from a root-manager WebUI. `FOSS` `[M]` `[K]` `[A]`
 * **[AppSnapshoter](https://github.com/TIIEHenry/AppSnapshoter/blob/main/README_EN.md) ⭐ 31 | 🐛 0 | 🌐 C | 📅 2026-11-15** - Backs up and restores apps, data, OBB and media files as compressed snapshots. `FOSS`
 * **[⭐ Swift Backup](https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup)** - Backs up and restores apps and data with cloud storage support. `Proprietary`
 * **[DiskDigger](https://play.google.com/store/apps/details?id=com.defianttech.diskdigger)** - Recovers data on Android devices. `Proprietary`
@@ -3951,7 +3951,7 @@ Magisk/KernelSU/LSPosed modules.
 
 ## Gestures & Controls
 
-* **[XGesture](https://github.com/qpst4/XGesture) ⭐ 396 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - Gesture and one-hand navigation suite with edge panels, reachability cursor, floating-ball OCR, notification/OTP handling, app freezer and freeform windows, using Shizuku, root or an optional LSPosed module. `FOSS` `[LSP]`
+* **[XGesture](https://github.com/qpst4/XGesture) ⭐ 398 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-29** - Gesture and one-hand navigation suite with edge panels, reachability cursor, floating-ball OCR, notification/OTP handling, app freezer and freeform windows, using Shizuku, root or an optional LSPosed module. `FOSS` `[LSP]`
 * **[Volume Key Track Control Module](https://github.com/Hepolise/VolumeKeyTrackControlModule) ⭐ 89 | 🐛 12 | 🌐 Kotlin | 📅 2026-11-25** - Skips or plays and pauses tracks using volume keys. `FOSS` `[LSP]`
 * **[Hide App from Recent](https://github.com/Young-Lord/hideRecent) ⭐ 88 | 🐛 1 | 🌐 Kotlin | 📅 2026-07-07** - Hides selected apps from the recent tasks list. `FOSS` `[LSP]`
 * **[Recents](https://github.com/tymwitko/Recents) ⭐ 80 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28** - Launcher-agnostic "Recents" menu for Android. `FOSS`
@@ -3963,15 +3963,15 @@ Magisk/KernelSU/LSPosed modules.
 
 ## Launchers & Home Screen
 
-* **[Activity Manager](https://github.com/sdex/ActivityManager) ⭐ 1,426 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-28** - Lists installed app activities and creates shortcuts to launch them. `FOSS` | [🌱](https://f-droid.org/packages/com.activitymanager/)
-* **[Google Shortcuts Launcher](https://github.com/WSTxda/Google-Shortcuts-Launcher) ⭐ 739 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-13** - Adds shortcuts to Google app features in the launcher app drawer. `FOSS`
-* **[Pixel Launcher Enhanced](https://github.com/Mahmud0808/PixelLauncherEnhanced) ⭐ 625 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-24** - Customizes home-screen grids, dock, folders and other settings in Pixel Launcher and Launcher3. `FOSS` `[LSP]`
+* **[Activity Manager](https://github.com/sdex/ActivityManager) ⭐ 1,427 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-29** - Lists installed app activities and creates shortcuts to launch them. `FOSS` | [🌱](https://f-droid.org/packages/com.activitymanager/)
+* **[Google Shortcuts Launcher](https://github.com/WSTxda/Google-Shortcuts-Launcher) ⭐ 740 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-13** - Adds shortcuts to Google app features in the launcher app drawer. `FOSS`
+* **[Pixel Launcher Enhanced](https://github.com/Mahmud0808/PixelLauncherEnhanced) ⭐ 629 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-29** - Customizes home-screen grids, dock, folders and other settings in Pixel Launcher and Launcher3. `FOSS` `[LSP]`
 * **[⭐ Lawnchair](https://github.com/Goooler/LawnchairRelease/) ⭐ 572 | 🐛 1 | 🌐 Java | 📅 2026-11-26** - Provides a customizable Pixel-style launcher. `FOSS`
 * **[One UI Home 31](https://github.com/reiryuki/One-UI-Home-31-Magisk-Module) ⭐ 63 | 🐛 0 | 🌐 Shell | 📅 2026-11-09** - Ports Samsung's One UI Home launcher (target SDK 31) to non-One UI ROMs as a system module. Requires the One UI Core module; Android 8.0 to 12.1, not for Samsung devices. `Proprietary` `[M]` `[K]` `[A]`
 * **[OnePlusPlusLauncher](https://github.com/oenderg/OnePlusPlusLauncher) ⭐ 54 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-23** - Adds search autofocus, keyboard launch and fuzzy matching to OnePlus System Launcher 16.6.9. `FOSS` `[LSP]`
 * **[PigLauncher](https://github.com/dinopig1219/PigLauncher) ⭐ 18 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-25** - Unlocks dark folders, advanced textures and widget animations in POCO Launcher, and adds folder icon fill, home screen icon hiding and a predictive back speed fix. Targets `com.mi.android.globallauncher`, tested on the OS3 builds named upstream; source has no project-wide license. `Proprietary` `[LSP]`
+* **[HyperDesk](https://github.com/LuigiColantuono/HyperDesk) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-06** - Applies icon packs and per-app icons to HyperOS and POCO launchers, and tweaks launcher and System UI visuals. HyperOS 2+; some hooks depend on the ROM build. `FOSS` `[LSP]`
 * **[Launcher3 QuickLaunch](https://github.com/hddq/launcher3-quicklaunch) ⭐ 2 | 🐛 5 | 🌐 Java | 📅 2026-11-27** - Lets you press Enter in Launcher3's app drawer search to instantly launch the first search result. `FOSS` `[LSP]`
-* **[HyperDesk](https://github.com/LuigiColantuono/HyperDesk) ⭐ 1 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-06** - Applies icon packs and per-app icons to HyperOS and POCO launchers, and tweaks launcher and System UI visuals. HyperOS 2+; some hooks depend on the ROM build. `FOSS` `[LSP]`
 * **[HyperStack](https://github.com/cramqin/HyperStack) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2026-11-08** - Enables widget stacking on HyperOS 4 V8 launchers by flipping a hidden launcher preference. `FOSS`
 * **[Root Activity Launcher](https://play.google.com/store/apps/details?id=tk.zwander.rootactivitylauncher)** - Launches app activities from home-screen shortcuts using root. `Proprietary`
 
@@ -3979,19 +3979,19 @@ Magisk/KernelSU/LSPosed modules.
 
 * **[HyperLyric](https://github.com/limczhh/HyperLyric) ⭐ 366 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - Shows system lyrics in the status bar or HyperOS super island and restyles media cards. Android 13 to 16; lyrics need a separate source module. Upstream of HyperLyrics Enhanced. `FOSS` `[LSP]`
 * **[ColorOS Live Lyrics Bridge](https://github.com/Andrea-lyz/ColorOS-Live-Lyrics-Bridge) ⭐ 224 | 🐛 6 | 🌐 Java | 📅 2026-11-25** - Bridges timed lyrics from supported players into the ColorOS/OPlus lock-screen lyric pipeline. `FOSS` `[LSP]`
-* **[HyperLyrics Enhanced](https://github.com/juren233/HyperLyrics-Enhanced) ⭐ 139 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28** - Shows HyperIsland and always-on display lyrics on HyperOS, with Apple Music enhancements and bundled Lyricon providers. `FOSS` `[LSP]`
-* **[XMorph Clock](https://github.com/Mahmud0808/XMorphClock) ⭐ 71 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Replaces the stock lock screen clock with animated morphing faces, weather, widgets and user-placed elements with separate layouts for the large clock, small clock and always-on display. Android 12 to 17 on Pixel firmware and Pixel-based ROMs; manufacturer skins are not supported. `FOSS` `[LSP]`
-* **[Dressroom Advanced](https://github.com/BlueOutside/Dressroom-Advanced) ⭐ 60 | 🐛 1 | 🌐 Java | 📅 2026-11-27** - Adds clock, widget and Now Bar controls to Samsung's Dressroom lock screen editor on One UI 9, with partial 8.5 support, plus variable font imports, live previews and separate cover and inner screen layouts. Android 16+. `Proprietary` `[LSP]`
-* **[HyperGlow](https://github.com/amarinne/hyperglow) ⭐ 15 | 🐛 5 | 🌐 Kotlin | 📅 2026-10-16** - Animated lock screen and always-on display lyrics for HyperOS 3. `FOSS` `[LSP]`
+* **[HyperLyrics Enhanced](https://github.com/juren233/HyperLyrics-Enhanced) ⭐ 139 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-29** - Shows HyperIsland and always-on display lyrics on HyperOS, with Apple Music enhancements and bundled Lyricon providers. `FOSS` `[LSP]`
+* **[XMorph Clock](https://github.com/Mahmud0808/XMorphClock) ⭐ 72 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Replaces the stock lock screen clock with animated morphing faces, weather, widgets and user-placed elements with separate layouts for the large clock, small clock and always-on display. Android 12 to 17 on Pixel firmware and Pixel-based ROMs; manufacturer skins are not supported. `FOSS` `[LSP]`
+* **[Dressroom Advanced](https://github.com/BlueOutside/Dressroom-Advanced) ⭐ 60 | 🐛 2 | 🌐 Java | 📅 2026-11-29** - Adds clock, widget and Now Bar controls to Samsung's Dressroom lock screen editor on One UI 9, with partial 8.5 support, plus variable font imports, live previews and separate cover and inner screen layouts. Android 16+. `Proprietary` `[LSP]`
+* **[HyperGlow](https://github.com/amarinne/hyperglow) ⭐ 15 | 🐛 6 | 🌐 Kotlin | 📅 2026-10-16** - Animated lock screen and always-on display lyrics for HyperOS 3. `FOSS` `[LSP]`
 * **[AOD Notify](https://github.com/Makish003/AodNotify) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2026-11-02** - Shows brief banners or up to four notification cards on the ColorOS 17 always-on display. Tested upstream on OnePlus 15T with the China ROM. `FOSS` `[LSP]`
 
 ## Notifications
 
-* **[HyperIsland](https://github.com/1812z/HyperIsland/blob/main/README_EN.md) ⭐ 685 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-26** - Dynamic Island-style notifications for HyperOS 3, powered by LSPosed. `FOSS` `[LSP]`
-* **[Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 285 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-28** - Displays download progress as an animated ring around the camera cutout. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/eu.hxreborn.phdp)
+* **[HyperIsland](https://github.com/1812z/HyperIsland/blob/main/README_EN.md) ⭐ 685 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-29** - Dynamic Island-style notifications for HyperOS 3, powered by LSPosed. `FOSS` `[LSP]`
+* **[Punch-hole Download Progress](https://github.com/hxreborn/punch-hole-download-progress) ⭐ 286 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-28** - Displays download progress as an animated ring around the camera cutout. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/eu.hxreborn.phdp)
+* **[Dynamic Island](https://github.com/sampple-korea/dynamicisland) ⭐ 81 | 🐛 7 | 🌐 Java | 📅 2026-11-27** - Replaces the Now Bar capsule on Samsung One UI with an island that opens into cards for calls, timers, media and notifications. Android 15+. `FOSS` `[LSP]`
 * **[Notification Icon Fix](https://github.com/Xposed-Modules-Repo/io.github.howard20181.notificationiconfix/) ⭐ 81 | 🐛 10 | 📅 2026-03-22** - Converts white notification icons into recognizable icons on AOSP, MIUI and HyperOS. `FOSS` `[LSP]`
-* **[Dynamic Island](https://github.com/sampple-korea/dynamicisland) ⭐ 79 | 🐛 5 | 🌐 Java | 📅 2026-11-27** - Replaces the Now Bar capsule on Samsung One UI with an island that opens into cards for calls, timers, media and notifications. Android 15+. `FOSS` `[LSP]`
-* **[Auto Expand Notifications](https://github.com/kvmy666/-AutoExpandNotifications) ⭐ 40 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28** - Expands notifications in the shade, lock screen and heads-up banners with per-app exclusions. `FOSS` `[LSP]`
+* **[Auto Expand Notifications](https://github.com/kvmy666/-AutoExpandNotifications) ⭐ 40 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Expands notifications in the shade, lock screen and heads-up banners with per-app exclusions. `FOSS` `[LSP]`
 * **[Aura](https://github.com/tgvdufuture/aura) ⭐ 27 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-26** - Lights the POCO X8 Pro rear LED ring with per-app and per-contact colors and animations while the screen is off. POCO X8 Pro on HyperOS 3. `FOSS`
 * **[OneUisland](https://github.com/Spottq/OneUisland) ⭐ 21 | 🐛 5 | 🌐 Java | 📅 2026-10-28** - Replaces the One UI 9 Now Bar capsule with a dynamic island around the camera cutout, with live activities, a ColorOS-style media player and flashlight and voice recorder cards. Android 17. Source has no project-wide license. `Proprietary` `[LSP]`
 * **[Notification Code](https://gitlab.com/n00byara/NotificationCode)** - Extracts authentication codes and other information from notifications. `FOSS` `[LSP]`
@@ -3999,10 +3999,10 @@ Magisk/KernelSU/LSPosed modules.
 ## Screen & Display
 
 * **[Adaptive Theme: Auto Dark Mode by Ambient Light](https://github.com/xLexip/Adaptive-Theme) ⭐ 335 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28** - Switches light and dark mode based on the ambient light sensor. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=dev.lexip.hecate)
-* **[Anti Brightness Change](https://github.com/binarynoise/XposedModulets/blob/main/AntiBrightnessChange/README.md) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-26** - Prevents every app from changing the screen brightness. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.programminghoch10.AntiBrightnessChange)
-* **[DarQ Fork](https://github.com/Arora-Sir/DarQ-Reborn) ⭐ 148 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28** - Provides a per-app selectable force dark option for Android 10 and above. `FOSS`
+* **[Anti Brightness Change](https://github.com/binarynoise/XposedModulets/blob/main/AntiBrightnessChange/README.md) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29** - Prevents every app from changing the screen brightness. `FOSS` `[LSP]` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/com.programminghoch10.AntiBrightnessChange)
+* **[DarQ Fork](https://github.com/Arora-Sir/DarQ-Reborn) ⭐ 148 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28** - Provides a per-app selectable force dark option for Android 10 and above. `FOSS`
 * **[DPIS](https://github.com/Kwensiu/DPIS) ⭐ 126 | 🐛 11 | 🌐 Kotlin | 📅 2026-10-28** - Adjusts interface scale, smallest width and font size per app. `FOSS` `[LSP]`
-* **[Pseudo DC Dimming](https://github.com/dantmnf/PseudoDCDimming) ⭐ 108 | 🐛 13 | 🌐 Java | 📅 2026-05-27** - Applies software brightness gain as an alternative low-brightness dimming mode on some OLED displays. `FOSS` `[LSP]`
+* **[Pseudo DC Dimming](https://github.com/dantmnf/PseudoDCDimming) ⭐ 109 | 🐛 13 | 🌐 Java | 📅 2026-05-27** - Applies software brightness gain as an alternative low-brightness dimming mode on some OLED displays. `FOSS` `[LSP]`
 * **[PureShot](https://github.com/kazutoiris/PureShot) ⭐ 31 | 🐛 1 | 🌐 Java | 📅 2026-10-14** - Hides status and navigation bars, popups, picture-in-picture windows and toasts. `FOSS` `[LSP]`
 * **[Pointer Replacer](https://github.com/thesandipv/pointer_replacer) ⭐ 27 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-01** - Replaces the touch indicator when Show Touches is enabled in Developer Options. `FOSS` `[LSP]`
 * **[Lune Bridge](https://github.com/uraniam9/lune-bridge) ⭐ 15 | 🐛 0 | 🌐 Shell | 📅 2026-10-01** - Moves the conservative display limits in `framework-res` so Android's own compositor reaches candlelight warmth down to 1800+K, dimming below the panel minimum and flicker-safe low brightness, plus an optional notification quiet-hours half. Android 9+. `FOSS` `[M]` `[K]` `[A]`
@@ -4011,14 +4011,14 @@ Magisk/KernelSU/LSPosed modules.
 
 ## Status Bar & Navigation
 
-* **[Smart Dock](https://github.com/axel358/smartdock) ⭐ 1,494 | 🐛 44 | 🌐 Kotlin | 📅 2026-05-21** - Provides an Android desktop launcher with multi-window support and keyboard shortcuts. `FOSS`
-* **[Lyricon](https://github.com/tomakino/lyricon) ⭐ 861 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-28** - Displays customizable, time-synced lyrics in the status bar using separate lyric providers. `FOSS` `[LSP]`
+* **[Smart Dock](https://github.com/axel358/smartdock) ⭐ 1,495 | 🐛 44 | 🌐 Kotlin | 📅 2026-05-21** - Provides an Android desktop launcher with multi-window support and keyboard shortcuts. `FOSS`
+* **[Lyricon](https://github.com/tomakino/lyricon) ⭐ 864 | 🐛 39 | 🌐 Kotlin | 📅 2026-11-28** - Displays customizable, time-synced lyrics in the status bar using separate lyric providers. `FOSS` `[LSP]`
 * **[NavTweaks](https://github.com/Magisk-Modules-Alt-Repo/HideNavBar) ⭐ 815 | 🐛 29 | 🌐 JavaScript | 📅 2026-06-23** - Fullscreen/Immersive Gesture Tweaks for Android 10-14. `FOSS` `[M]` `[A]`
-* **[Quick-Tile Settings](https://github.com/RBN-Apps/Quick-Tile-Settings) ⭐ 471 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-11** - Provides customizable Quick Settings tiles for managing Private DNS and USB Debugging. `FOSS` | [🌱](https://f-droid.org/packages/com.rbn.qtsettings)
-* **[LyricProvider](https://github.com/tomakino/LyricProvider/tree/master) ⭐ 427 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-28** - Provides lyrics to Lyricon. `FOSS` `[LSP]`
+* **[Quick-Tile Settings](https://github.com/RBN-Apps/Quick-Tile-Settings) ⭐ 470 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-29** - Provides customizable Quick Settings tiles for managing Private DNS and USB Debugging. `FOSS` | [🌱](https://f-droid.org/packages/com.rbn.qtsettings)
+* **[LyricProvider](https://github.com/tomakino/LyricProvider/tree/master) ⭐ 429 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-28** - Provides lyrics to Lyricon. `FOSS` `[LSP]`
 * **[MiNavBarImmerse](https://github.com/Ianzb/MiNavBarImmerse) ⭐ 204 | 🐛 0 | 🌐 Python | 📅 2026-11-08** - Optimizes the Xiaomi NavBar immersion by replacing the NavBar configuration file of third-party applications built into Xiaomi HyperOS 2.2. `FOSS` `[LSP]`
-* **[HyperDuo](https://github.com/yixing233/HyperDuo) ⭐ 93 | 🐛 22 | 🌐 Java | 📅 2026-10-23** - Merges Wi-Fi, signal and battery icons into an iPhone-style trio glyph in the HyperOS status bar. Android 10 and newer; version 1.3 changed the package name. `FOSS` `[LSP]`
-* **[Duo Status Bar](https://github.com/kvmy666/duoStatusBar) ⭐ 49 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28** - Turns the battery, Wi-Fi and signal icons into one smooth, Apple-style element. `FOSS` `[LSP]`
+* **[HyperDuo](https://github.com/yixing233/HyperDuo) ⭐ 95 | 🐛 22 | 🌐 Java | 📅 2026-10-23** - Merges Wi-Fi, signal and battery icons into an iPhone-style trio glyph in the HyperOS status bar. Android 10 and newer; version 1.3 changed the package name. `FOSS` `[LSP]`
+* **[Duo Status Bar](https://github.com/kvmy666/duoStatusBar) ⭐ 49 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Turns the battery, Wi-Fi and signal icons into one smooth, Apple-style element. `FOSS` `[LSP]`
 * **[QS Boundless Tiles](https://github.com/hxreborn/qs-boundless-tiles) ⭐ 37 | 🐛 2 | 🌐 YAML | 📅 2026-11-01** - Keeps third-party Quick Settings tiles responsive on Android 13+. `FOSS` `[LSP]`
 * **[BatteryRemapper](https://github.com/Dhangofa/BatteryRemapper) ⭐ 22 | 🐛 0 | 🌐 Java | 📅 2026-10-01** - Customizes the status-bar battery percentage. `FOSS` `[LSP]`
 * **[Lost Xposed](https://github.com/uraniam9/lost-xposed) ⭐ 10 | 🐛 3 | 🌐 Kotlin | 📅 2026-09-30** - Composable status bar clock, per-app display settings and notification rules that filter messages before they are posted. `FOSS` `[LSP]`
@@ -4027,18 +4027,18 @@ Magisk/KernelSU/LSPosed modules.
 
 ## Themes & Visual Mods
 
-* **[Iconify](https://github.com/Mahmud0808/Iconify) ⭐ 3,285 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-17** - Customizes system UI elements on Android 12+ Pixel and AOSP-based ROMs using root. `FOSS` `[M]` `[A]`
-* **[ColorBlendr](https://github.com/Mahmud0808/ColorBlendr) ⭐ 2,658 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Customizes system Material You colors. `FOSS` | [🌱](https://f-droid.org/en/packages/com.drdisagree.colorblendr/)
-* **[HyperLight](https://github.com/KiminonawaResa/HyperLight#english) ⭐ 980 | 🐛 30 | 📅 2026-11-27** - Adds highlight blur effects to the HyperOS 3 launcher, notification shade and Control Center. `FOSS` `[LSP]`
+* **[Iconify](https://github.com/Mahmud0808/Iconify) ⭐ 3,287 | 🐛 82 | 🌐 Kotlin | 📅 2026-11-29** - Customizes system UI elements on Android 12+ Pixel and AOSP-based ROMs using root. `FOSS` `[M]` `[A]`
+* **[ColorBlendr](https://github.com/Mahmud0808/ColorBlendr) ⭐ 2,660 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Customizes system Material You colors. `FOSS` | [🌱](https://f-droid.org/en/packages/com.drdisagree.colorblendr/)
+* **[HyperLight](https://github.com/KiminonawaResa/HyperLight#english) ⭐ 985 | 🐛 17 | 📅 2026-11-27** - Adds highlight blur effects to the HyperOS 3 launcher, notification shade and Control Center. `FOSS` `[LSP]`
 * **[Global Icon Pack](https://github.com/RichardLuo0/global-icon-pack-android) ⭐ 426 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-27** - Applies icon packs across supported apps. `FOSS` `[LSP]`
-* **[Duo Fold Live](https://github.com/joeconsorti/duo-fold-live) ⭐ 183 | 🐛 19 | 🌐 Java | 📅 2026-11-11** - Animates the Galaxy Z Fold 8 opening and closing from the live hinge angle, with windowed glass, cover previews and a fade around Samsung's display handoff. Only tested on the SM-F971U with Android 17, and needs Shizuku plus Samsung's fold wallpapers. `FOSS`
-* **[Duo Open](https://github.com/marcoazeem/duo-open) ⭐ 87 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-25** - Frosted-glass fold effect for book-style foldables driven by the real hinge angle, drawn through an accessibility overlay above every window or as a live wallpaper. Android 13+, no root. `FOSS`
+* **[Duo Fold Live](https://github.com/joeconsorti/duo-fold-live) ⭐ 184 | 🐛 19 | 🌐 Java | 📅 2026-11-11** - Animates the Galaxy Z Fold 8 opening and closing from the live hinge angle, with windowed glass, cover previews and a fade around Samsung's display handoff. Only tested on the SM-F971U with Android 17, and needs Shizuku plus Samsung's fold wallpapers. `FOSS`
+* **[Duo Open](https://github.com/marcoazeem/duo-open) ⭐ 88 | 🐛 12 | 🌐 Kotlin | 📅 2026-10-25** - Frosted-glass fold effect for book-style foldables driven by the real hinge angle, drawn through an accessibility overlay above every window or as a live wallpaper. Android 13+, no root. `FOSS`
 * **[HyperBackground](https://github.com/Solomonstery/HyperBackground) ⭐ 77 | 🐛 5 | 🌐 Kotlin | 📅 2026-09-29** - Customizes backgrounds, cards and device-info display in HyperOS 3 and 4 Settings and system apps. Android 13 and newer. `FOSS` `[LSP]`
-* **[Glass Layer](https://github.com/Mahmud0808/GlassLayer) ⭐ 64 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-26** - Adds live liquid glass with refraction, blur, rim light and reflection to Quick Settings, notifications, the lock screen and system dialogs, with per-surface switches and styles that apply without a SystemUI restart. Android 16+, tested on PixelOS with Android 17. `FOSS` `[LSP]`
+* **[Glass Layer](https://github.com/Mahmud0808/GlassLayer) ⭐ 67 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Adds live liquid glass with refraction, blur, rim light and reflection to Quick Settings, notifications, the lock screen and system dialogs, with per-surface switches and styles that apply without a SystemUI restart. Android 16+, tested on PixelOS with Android 17. `FOSS` `[LSP]`
 * **[Monetify](https://github.com/KaeruShi/Monetify) ⭐ 46 | 🐛 3 | 🌐 Kotlin | 📅 2026-06-22** - Applies dynamic colors and icon packs to supported apps on Android 12+. `FOSS` `[LSP]`
 * **[LiquidVivo](https://github.com/Sleep-jay/LiquidVivo) ⭐ 45 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Adjusts blur, transparency and liquid glass effects across vivo OriginOS System UI. `FOSS` `[LSP]`
 * **[HyperOS MTZ Studio](https://github.com/GloriousApps/HyperOS-MTZ-Studio) ⭐ 41 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-24** - MTZ theme workspace for HyperOS: import, translate, convert, compose and apply themes, with an optional root module for native MTZ import. `Proprietary`
-* **[SplashScreenAdvanced](https://github.com/jichuo1/SplashScreenAdvanced/blob/main/README_EN.md) ⭐ 27 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-21** - Customizes Android's native splash screen: icons, backgrounds, duration and per-app overrides. `FOSS` `[LSP]`
+* **[SplashScreenAdvanced](https://github.com/jichuo1/SplashScreenAdvanced/blob/main/README_EN.md) ⭐ 28 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Customizes Android's native splash screen: icons, backgrounds, duration and per-app overrides. `FOSS` `[LSP]`
 * **[Lite Blur Control Center For HyperOS2](https://github.com/fakerieh/Lite-Blur-Control-Center-For-HyperOS2) ⭐ 24 | 🐛 1 | 🌐 Shell | 📅 2026-05-16** - Adds a lighter blur effect to the HyperOS 2 Control Center. `FOSS` `[M]`
 * **[Project Themer](https://play.google.com/store/apps/details?id=com.drsants.eggproject)** - Provides tools and features for rooted devices. `Proprietary` `[M]`
 
@@ -4050,21 +4050,21 @@ regardless of whether they are apps, Magisk modules, KernelSU modules or LSPosed
 
 ## Audio Control
 
-* **[LibrePods](https://github.com/librepods-org/librepods) ⭐ 31,014 | 🐛 379 | 🌐 Kotlin | 📅 2026-11-09** - Adds AirPods battery status, noise control and ear detection to non-Apple devices. `FOSS` `[LSP]` `[M]` `[K]`
-* **[Audio jitter silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) ⭐ 145 | 🐛 0 | 🌐 Shell | 📅 2026-06-21** - Disables adaptive charging, connectivity and audio-app battery optimizations to reduce audio jitter. `FOSS` `[M]`
-* **[DisableAudioFocus](https://github.com/auag0/DisableAudioFocus) ⭐ 142 | 🐛 6 | 🌐 Kotlin | 📅 2025-11-17** - Disables audio focus so multiple apps can play audio simultaneously. `FOSS` `[LSP]`
+* **[LibrePods](https://github.com/librepods-org/librepods) ⭐ 31,035 | 🐛 379 | 🌐 Kotlin | 📅 2026-11-09** - Adds AirPods battery status, noise control and ear detection to non-Apple devices. `FOSS` `[LSP]` `[M]` `[K]`
+* **[Audio jitter silencer](https://github.com/Magisk-Modules-Alt-Repo/audio-jitter-silencer) ⭐ 145 | 🐛 0 | 🌐 Shell | 📅 2026-11-29** - Disables adaptive charging, connectivity and audio-app battery optimizations to reduce audio jitter. `FOSS` `[M]`
+* **[DisableAudioFocus](https://github.com/auag0/DisableAudioFocus) ⭐ 143 | 🐛 6 | 🌐 Kotlin | 📅 2025-11-17** - Disables audio focus so multiple apps can play audio simultaneously. `FOSS` `[LSP]`
 * **[HyperEars](https://github.com/silverpoetry/HyperEars) ⭐ 140 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-13** - Adds battery level and noise-control modes for third-party Bluetooth headphones to the HyperOS MiLink device center, so they show up next to Xiaomi earbuds. `FOSS` `[LSP]`
 * **[SonyPods](https://github.com/Mercury000/SonyPods) ⭐ 45 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-27** - System-level Sony headphone control for HyperOS devices. `FOSS` `[LSP]`
 * **[HuaweiPods](https://github.com/Nshpiter/HuaweiPods) ⭐ 42 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-14** - Huawei audio device integration for Xiaomi HyperOS. `FOSS` `[LSP]`
 * **[No Volume Warnings](https://github.com/zahahah/No-Volume-Warnings) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-06-27** - Disables the safe-media-volume warning on Pixel phones through a system product overlay. KernelSU may need a mounting metamodule. `FOSS` `[M]` `[K]`
-* **[VirtuMic](https://gitlab.com/IndiDevs/VirtuMic)** - Virtual microphone manager that injects audio (files or other apps) into the system's recording flow. `FOSS` `[M]` `[K]` | (<https://github.com/IndiTheo/VirtuMic> ⭐ 1 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28) `FOSS`
+* **[VirtuMic](https://gitlab.com/IndiDevs/VirtuMic)** - Virtual microphone manager that injects audio (files or other apps) into the system's recording flow. `FOSS` `[M]` `[K]` | (<https://github.com/IndiTheo/VirtuMic> ⭐ 1 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29) `FOSS`
 * **[StreamVolumePermissionBypass](https://github.com/xxtvrxx233/OplusStreamVolumeBypass) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23** - Allows selected apps to change stream volume on ColorOS and OxygenOS 14 to 17. `FOSS` `[LSP]`
 
 ## Audio Effects
 
 * **[Audio Misc Settings](https://github.com/Magisk-Modules-Alt-Repo/audio-misc-settings) ⭐ 351 | 🐛 0 | 🌐 Shell | 📅 2026-10-26** - Sets 100 media volume steps, changes resampling quality and disables the audio effects framework. `FOSS` `[M]`
-* **[Hi-Res Audio Enabler](https://github.com/reiryuki/Hi-Res-Audio-Enabler-Magisk-Module) ⭐ 214 | 🐛 0 | 🌐 Shell | 📅 2026-10-19** - Enables 24-bit or 32-bit audio output on supported devices. `FOSS` `[M]` `[A]`
-* **[Hifi-maximizer-mod](https://github.com/yzyhk904/hifi-maximizer-mod) ⭐ 198 | 🐛 3 | 🌐 Shell | 📅 2026-08-31** - Adjusts settings intended to reduce jitter on digital audio outputs. `FOSS` `[M]`
+* **[Hi-Res Audio Enabler](https://github.com/reiryuki/Hi-Res-Audio-Enabler-Magisk-Module) ⭐ 213 | 🐛 0 | 🌐 Shell | 📅 2026-10-19** - Enables 24-bit or 32-bit audio output on supported devices. `FOSS` `[M]` `[A]`
+* **[Hifi-maximizer-mod](https://github.com/yzyhk904/hifi-maximizer-mod) ⭐ 199 | 🐛 3 | 🌐 Shell | 📅 2026-08-31** - Adjusts settings intended to reduce jitter on digital audio outputs. `FOSS` `[M]`
 * **[High Performance DAC](https://github.com/ahkehra/high_perf_dac) ⭐ 96 | 🐛 2 | 🌐 Shell | 📅 2026-01-08** - Tunes kernel-level audio settings on Qualcomm devices. `FOSS` `[K]`
 * **[Audio SampleRate Changer](https://github.com/Magisk-Modules-Alt-Repo/audio-samplerate-changer) ⭐ 92 | 🐛 0 | 🌐 Shell | 📅 2026-08-31** - Changes audio sample rates in the system-wide mixer. `FOSS` `[M]`
 * **[LHDC A2DP Enabler](https://github.com/Makuro-Arisaka/android17-lhdc-a2dp-universal) ⭐ 11 | 🐛 1 | 🌐 Shell | 📅 2026-11-21** - Makes Android 17's built-in LHDC codec produce sound on Qualcomm phones that negotiate LHDCv5 but stay silent, by declaring the A2DP ports on an AOSP bluetooth audio HAL module instead of the vendor offload path. `FOSS` `[M]` `[K]` `[A]`
@@ -4074,9 +4074,9 @@ regardless of whether they are apps, Magisk modules, KernelSU modules or LSPosed
 ## Audio Enhancement
 
 * **[ViPER4Android FX Redesign](https://github.com/WSTxda/ViperFX-RE-Releases) ⚠️ Archived** - Provides audio effects including equalizer and bass settings. `Proprietary` `[M]` `[A]`
-* **[Equalizer314](https://github.com/bearinmindcat/Equalizer314) ⭐ 573 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-03** - System-wide EQ with multiband compression, limiter, and audio-visual feedback. `FOSS` `[M]`
+* **[Equalizer314](https://github.com/bearinmindcat/Equalizer314) ⭐ 576 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-03** - System-wide EQ with multiband compression, limiter, and audio-visual feedback. `FOSS` `[M]`
 * **[⭐ ViPERFX\_RE](https://github.com/likelikeslike/ViPERFX_RE) ⭐ 444 | 🐛 1 | 🌐 C | 📅 2026-11-28** - Applies ViPER audio effects through reimplemented DSP modules for supported Android audio interfaces. `FOSS` `[M]` `[K]` `[A]`
-* **[NLSound](https://github.com/Briclyaz/NLSound) ⭐ 346 | 🐛 2 | 🌐 Shell | 📅 2026-09-27** - Adjusts audio and microphone settings on Snapdragon devices. `FOSS` `[M]` `[A]`
+* **[NLSound](https://github.com/Briclyaz/NLSound) ⭐ 347 | 🐛 2 | 🌐 Shell | 📅 2026-09-27** - Adjusts audio and microphone settings on Snapdragon devices. `FOSS` `[M]` `[A]`
 * **[Audio Modification Library Ryuki Mod](https://github.com/reiryuki/Audio-Modification-Library-Ryuki-Mod-Magisk-Module) ⭐ 298 | 🐛 0 | 🌐 Shell | 📅 2026-10-20** - Enables supported audio mods to share the same needed files, such as audio\_effects. `FOSS` `[M]` `[A]`
 * **[LightningDSP](https://github.com/zahahah/LightningDSP) ⭐ 32 | 🐛 1 | 🌐 Python | 📅 2026-11-28** - Applies system-wide audio effects with EQ, convolution and per-app volume control through a root module and app. KernelSU needs a mounting metamodule. `FOSS` `[M]` `[K]`
 
@@ -4091,44 +4091,44 @@ more), network diagnostics, Wi-Fi & mobile data utilities and Bluetooth & NFC ap
 
 ## Bluetooth & NFC
 
-* **[NFCGate](https://github.com/nfcgate/nfcgate) ⭐ 2,474 | 🐛 12 | 🌐 Java | 📅 2026-07-20** - Captures, analyzes and modifies NFC traffic. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/de.tu_darmstadt.seemoo.nfcgate/)
-* **[onHit](https://github.com/0penPublic/onHit) ⭐ 87 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-27** - Triggers NFC events without a physical tag. `FOSS` `[LSP]`
+* **[NFCGate](https://github.com/nfcgate/nfcgate) ⭐ 2,475 | 🐛 12 | 🌐 Java | 📅 2026-07-20** - Captures, analyzes and modifies NFC traffic. `FOSS` `[LSP]` | [🌱](https://f-droid.org/packages/de.tu_darmstadt.seemoo.nfcgate/)
+* **[onHit](https://github.com/0penPublic/onHit) ⭐ 87 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-29** - Triggers NFC events without a physical tag. `FOSS` `[LSP]`
 * **[KonamikU](https://github.com/C-F0x/KonamikU) ⭐ 75 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Reads, saves and emulates FeliCa cards on devices with NFC-F and HCE-F support. `FOSS` `[LSP]`
-* **[MiConnectFilter](https://github.com/Wang2035/MiConnectFilter) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-23** - Filters Xiaomi earbuds fast-pair popups using an allowlist on HyperOS. `Proprietary` `[LSP]`
+* **[MiConnectFilter](https://github.com/Wang2035/MiConnectFilter) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Filters Xiaomi earbuds fast-pair popups using an allowlist on HyperOS. `Proprietary` `[LSP]`
 * **[NFC Card Emulator Pro (Root)](https://play.google.com/store/apps/details?id=com.yuanwofei.cardemulator.pro)** - NFC card emulator for access cards, elevator cards, meal cards, school cards, library cards, and other IC cards. `Proprietary`
 
 ## Network Tools
 
 * **[MagicNet](https://github.com/LIghtJUNction/MagicNet#english-summary) ⭐ 238 | 🐛 2 | 🌐 Python | 📅 2026-11-26** - Enforces device-side network rules below the app layer rather than relying on apps to respect proxy settings. `FOSS` `[M]` `[K]` `[A]`
 * **[TCP Optimiser Module](https://github.com/fatalcoder524/TCP_Optimiser_Module) ⭐ 159 | 🐛 4 | 🌐 JavaScript | 📅 2026-07-01** - Changes TCP congestion algorithms based on the active connection. `FOSS` `[M]` `[K]` `[A]`
-* **[MultiRoute](https://github.com/Linoleic/MultiRoute) ⭐ 28 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Routes selected apps through individual Wi-Fi, cellular or Ethernet connections using root. `FOSS` `[LSP]`
-* **[VD-dropbear](https://github.com/VD171/VD-dropbear) ⭐ 27 | 🐛 0 | 🌐 Shell | 📅 2026-11-27** - Standalone, configurable rooted SSH (Dropbear) server with a WebUI and bundled sftp-server, scp and rsync. `FOSS` `[M]` `[K]` `[A]`
+* **[MultiRoute](https://github.com/Linoleic/MultiRoute) ⭐ 28 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Routes selected apps through individual Wi-Fi, cellular or Ethernet connections using root. `FOSS` `[LSP]`
+* **[VD-dropbear](https://github.com/VD171/VD-dropbear) ⭐ 27 | 🐛 0 | 🌐 Shell | 📅 2026-11-29** - Standalone, configurable rooted SSH (Dropbear) server with a WebUI and bundled sftp-server, scp and rsync. `FOSS` `[M]` `[K]` `[A]`
 * **[Netcut](https://github.com/rajnishsubedi0/Netcut) ⭐ 25 | 🐛 1 | 🌐 Java | 📅 2026-10-18** - Cuts internet access for other devices on the local network through ARP spoofing, with ban, unban, protect and save lists. Requires root; use only on networks you own or are authorized to test. `FOSS`
 * **[Network Utilities](https://play.google.com/store/apps/details?id=com.myprog.netutils)** - Provides network diagnostic tools. `Proprietary`
 
 ## VPN & Proxy
 
-* **[FlClash](https://github.com/chen08209/FlClash) ⭐ 66,087 | 🐛 223 | 🌐 Dart | 📅 2026-11-26** - Provides a multi-platform proxy client based on Clash Meta. `FOSS`
-* **[VPN Hotspot](https://github.com/Mygod/VPNHotspot) ⭐ 6,742 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-28** - Shares a VPN connection over a hotspot or repeater. `FOSS`
-* **[Surfing](https://github.com/GitMetaio/Surfing) ⭐ 2,542 | 🐛 85 | 🌐 Shell | 📅 2026-11-28** - Runs Clash/Mihomo, sing-box, V2Ray, Xray or Hysteria proxy services. `FOSS` `[M]` `[K]` `[A]`
-* **[Box for Root](https://github.com/taamarin/box_for_magisk) ⭐ 2,533 | 🐛 83 | 🌐 Shell | 📅 2026-10-12** - Configures a transparent proxy on rooted Android devices using tools including Clash, sing-box, V2Ray, Hysteria and Xray. `FOSS` `[M]` `[K]` `[A]`
+* **[FlClash](https://github.com/chen08209/FlClash) ⭐ 66,371 | 🐛 228 | 🌐 Dart | 📅 2026-11-26** - Provides a multi-platform proxy client based on Clash Meta. `FOSS`
+* **[VPN Hotspot](https://github.com/Mygod/VPNHotspot) ⭐ 6,746 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-29** - Shares a VPN connection over a hotspot or repeater. `FOSS`
+* **[Surfing](https://github.com/GitMetaio/Surfing) ⭐ 2,543 | 🐛 84 | 🌐 Shell | 📅 2026-11-29** - Runs Clash/Mihomo, sing-box, V2Ray, Xray or Hysteria proxy services. `FOSS` `[M]` `[K]` `[A]`
+* **[Box for Root](https://github.com/taamarin/box_for_magisk) ⭐ 2,536 | 🐛 82 | 🌐 Shell | 📅 2026-10-12** - Configures a transparent proxy on rooted Android devices using tools including Clash, sing-box, V2Ray, Hysteria and Xray. `FOSS` `[M]` `[K]` `[A]`
 * **[Box4Magisk / KernelSU / APatch](https://github.com/CHIZI-0618/box4magisk) ⭐ 1,917 | 🐛 3 | 🌐 Shell | 📅 2026-09-30** - Deploys proxy cores including Clash, Mihomo, sing-box, V2Ray, Xray and Hysteria. `FOSS` `[M]` `[K]` `[A]`
-* **[NetProxy-Magisk](https://github.com/Fanju6/NetProxy-Magisk) ⭐ 1,491 | 🐛 30 | 🌐 Go | 📅 2026-11-28** - Starts and stops a transparent proxy based on Xray. `FOSS` `[M]` `[A]`
-* **[VPN Hide](https://github.com/okhsunrog/vpnhide) ⭐ 715 | 🐛 9 | 🌐 Rust | 📅 2026-11-17** - Hides VPN connections from selected apps using LSPosed and a compatible kernel or Zygisk backend. `FOSS` `[M]` `[K]` `[A]`
-* **[Magisk Tailscaled](https://github.com/anasfanani/magisk-tailscaled) ⭐ 556 | 🐛 14 | 🌐 Shell | 📅 2025-11-04** - Runs Tailscale's daemon in userspace on rooted Android so it coexists with another active VPN. arm and arm64 only; MagicDNS does not work. `FOSS` `[M]` `[K]`
-* **[AsteriskNG](https://github.com/Asterisk4Magisk/AsteriskNG) ⭐ 326 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28** - Runs Xray with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
-* **[ZDT-D Root Module](https://github.com/GAME-OVER-op/ZDT-D) ⭐ 303 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - Provides traffic routing, DPI bypass, proxy chaining, DNS control and per-app network management. `FOSS` `[M]` `[K]` `[A]`
-* **[AsteriskMETA](https://github.com/Asterisk4Magisk/AsteriskMETA) ⭐ 298 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Runs Mihomo with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
-* **[AsteriskBOX](https://github.com/Asterisk4Magisk/AsteriskBOX) ⭐ 238 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-28** - Runs sing-box with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
+* **[NetProxy-Magisk](https://github.com/Fanju6/NetProxy-Magisk) ⭐ 1,498 | 🐛 32 | 🌐 Go | 📅 2026-11-29** - Starts and stops a transparent proxy based on Xray. `FOSS` `[M]` `[A]`
+* **[VPN Hide](https://github.com/okhsunrog/vpnhide) ⭐ 717 | 🐛 9 | 🌐 Rust | 📅 2026-11-17** - Hides VPN connections from selected apps using LSPosed and a compatible kernel or Zygisk backend. `FOSS` `[M]` `[K]` `[A]`
+* **[Magisk Tailscaled](https://github.com/anasfanani/magisk-tailscaled) ⭐ 557 | 🐛 14 | 🌐 Shell | 📅 2025-11-04** - Runs Tailscale's daemon in userspace on rooted Android so it coexists with another active VPN. arm and arm64 only; MagicDNS does not work. `FOSS` `[M]` `[K]`
+* **[AsteriskNG](https://github.com/Asterisk4Magisk/AsteriskNG) ⭐ 330 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29** - Runs Xray with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
+* **[ZDT-D Root Module](https://github.com/GAME-OVER-op/ZDT-D) ⭐ 302 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-28** - Provides traffic routing, DPI bypass, proxy chaining, DNS control and per-app network management. `FOSS` `[M]` `[K]` `[A]`
+* **[AsteriskMETA](https://github.com/Asterisk4Magisk/AsteriskMETA) ⭐ 300 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Runs Mihomo with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
+* **[AsteriskBOX](https://github.com/Asterisk4Magisk/AsteriskBOX) ⭐ 239 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-29** - Runs sing-box with VPN and root-based traffic-routing options. `FOSS` `[M]` `[K]`
 * **[zapret for Magisk](https://github.com/sevcator/zapret-magisk) ⭐ 161 | 🐛 4 | 🌐 Shell | 📅 2026-11-21** - DPI bypass on Android with additional features. `FOSS` `[M]`
 * **[SAM](https://github.com/5MayRain/SAM) ⭐ 156 | 🐛 10 | 🌐 HTML | 📅 2026-09-21** - Combines SmartDNS, AdGuardHome and mihomo. `FOSS` `[M]` `[K]`
-* **[Happwner](https://github.com/Omegaplexx/Happwner) ⭐ 142 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-20** - Decrypts and exports Happ proxy subscriptions for use in other VPN clients. `FOSS` `[LSP]`
+* **[Happwner](https://github.com/Omegaplexx/Happwner) ⭐ 142 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-20** - Decrypts and exports Happ proxy subscriptions for use in other VPN clients. `FOSS` `[LSP]`
 * **[VPNHide Next](https://github.com/soranerai/vpnhide_next) ⭐ 115 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Hides VPN connections from selected apps using LSPosed and a matching kernel backend, whose source is private. `Proprietary` `[LSP]`
-* **[NoVPNDetect Enhanced](https://github.com/BlueCat300/NoVPNDetectEnhanced/) ⭐ 106 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-06** - Hides VPN status from selected apps by intercepting system APIs; some low-level detection methods are not covered. `FOSS` `[LSP]`
+* **[NoVPNDetect Enhanced](https://github.com/BlueCat300/NoVPNDetectEnhanced/) ⭐ 107 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-06** - Hides VPN status from selected apps by intercepting system APIs; some low-level detection methods are not covered. `FOSS` `[LSP]`
 * **[NoVPNDetect](https://github.com/RuslanUC/NoVPNDetect) ⭐ 86 | 🐛 2 | 🌐 Kotlin | 📅 2026-04-12** - Prevents some apps from detecting your phone is connected to a VPN. `FOSS` `[LSP]`
 * **[Github-direct](https://github.com/FxxkLocation/Github-direct) ⭐ 80 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-20** - Per-app connectivity module combining pollution-resistant DNS, verified endpoint candidates and transparent TCP/TLS relaying over IPv4 and IPv6, with fail-open rollback and a VPN backend for devices without root. GitHub is the validated profile; Google, YouTube, Discord and OpenAI routing stays experimental and off by default. `FOSS` `[M]` `[K]` `[LSP]`
 * **[ZeroTier for KernelSU](https://github.com/powerAn2020/ZeroTierForKSU) ⭐ 70 | 🐛 6 | 🌐 Svelte | 📅 2026-11-16** - Runs a ZeroTier client from a module WebUI, with network and peer management through the legacy Central API. Magisk needs a standalone WebUI host. `FOSS` `[K]` `[A]`
-* **[Shellscaled](https://github.com/KyuubiRan/Shellscaled) ⭐ 41 | 🐛 2 | 🌐 Go | 📅 2026-11-21** - Runs Tailscale's tailscaled daemon natively on rooted Android. `FOSS` `[M]` `[K]`
+* **[Shellscaled](https://github.com/KyuubiRan/Shellscaled) ⭐ 42 | 🐛 2 | 🌐 Go | 📅 2026-11-21** - Runs Tailscale's tailscaled daemon natively on rooted Android. `FOSS` `[M]` `[K]`
 * **[WireGuard Plus](https://github.com/AliHaider704/wgplus) ⭐ 34 | 🐛 10 | 🌐 Java | 📅 2026-11-27** - Runs a userspace WireGuard and AmneziaWG tunnel for Telegram only, keeping Android's single VPN slot free for other apps. Rootless through LSPatch or rooted through LSPosed; a Windows build is included upstream. `FOSS` `[LSP]`
 * **[Tailscale-android-cli](https://github.com/anasfanani/tailscale-android-cli) ⭐ 29 | 🐛 2 | 🌐 Go | 📅 2026-07-13** - Provides a Tailscale command-line interface for Android. `FOSS`
 * **[Aurora](https://github.com/Tkocean/Aurora) ⭐ 8 | 🐛 0 | 🌐 Shell | 📅 2026-07-01** - Deploys sing-box and Mihomo proxy services on rooted Android. `FOSS` `[M]` `[K]` `[A]`
@@ -4136,9 +4136,9 @@ more), network diagnostics, Wi-Fi & mobile data utilities and Bluetooth & NFC ap
 ## Wi-Fi & Mobile Data
 
 * **[Network Switch](https://github.com/aunchagaonkar/NetworkSwitch#installation) ⭐ 504 | 🐛 26 | 🌐 Kotlin | 📅 2026-09-27** - Changes 4G and 5G network modes. `FOSS` | [🌱](https://apt.izzysoft.de/packages/com.supernova.networkswitch)
-* **[WiFi Password Manager](https://github.com/Khh-vu/wifi-password-manager) ⭐ 350 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-23** - Manages saved Wi-Fi networks and passwords using root or Shizuku. `FOSS` | [🌱](https://apt.izzysoft.de/packages/io.github.wifi_password_manager)
+* **[WiFi Password Manager](https://github.com/Khh-vu/wifi-password-manager) ⭐ 351 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-23** - Manages saved Wi-Fi networks and passwords using root or Shizuku. `FOSS` | [🌱](https://apt.izzysoft.de/packages/io.github.wifi_password_manager)
 * **[VirtualAP](https://github.com/ravindu644/VirtualAP) ⭐ 154 | 🐛 4 | 🌐 C | 📅 2026-11-07** - Creates a Wi-Fi access point with a static gateway and selectable upstream on rooted Android. `FOSS` `[LSP]`
-* **[NetToggle](https://github.com/Dhangofa/NetToggle) ⭐ 89 | 🐛 3 | 🌐 Java | 📅 2026-10-13** - Quick Settings tile that switches cellular network modes (5G Only, 4G/LTE Only, Preferred 5G/4G/3G, 2G Only) through root or Shizuku, with dual-SIM targeting. `FOSS` | [🌱](https://f-droid.org/packages/com.dhangofa.networktoggle)
+* **[NetToggle](https://github.com/Dhangofa/NetToggle) ⭐ 90 | 🐛 3 | 🌐 Java | 📅 2026-10-13** - Quick Settings tile that switches cellular network modes (5G Only, 4G/LTE Only, Preferred 5G/4G/3G, 2G Only) through root or Shizuku, with dual-SIM targeting. `FOSS` | [🌱](https://f-droid.org/packages/com.dhangofa.networktoggle)
 * **[QCOM Band Menu](https://github.com/Fronsipswu/qcom-band-menu) ⭐ 84 | 🐛 2 | 🌐 C | 📅 2026-11-20** - Locks a Qualcomm phone to chosen network types and 4G/5G bands, and shows the serving cell, carrier aggregation and neighbour cells the modem reports. Root required. `FOSS`
 * **[WiFi Password Viewer for MMRL](https://github.com/Googlers-Repo/wpd) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-10** - Displays saved Wi-Fi passwords in MMRL using WebUI X. `FOSS`
 * **[Hyper 5G Switch](https://github.com/buffcow/Hyper5GSwitch) ⭐ 38 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-20** - Adds a 5G switch to the mobile network panel on supported HyperOS devices. `FOSS` `[LSP]`
@@ -4159,18 +4159,18 @@ game-specific tools, mixing root apps, Magisk/KernelSU modules and LSPosed modul
 
 ## Game Modifications & Tools
 
-* **[Bannerlator](https://github.com/The412Banner/Bannerlator) ⭐ 573 | 🐛 109 | 🌐 Kotlin | 📅 2026-11-28** - Runs Windows games and apps on Android through Wine and Box64/Box86, with optional root-only performance extras. A personal build tuned for the author's devices. `FOSS`
-* **[CatSmoker](https://github.com/catsmoker/catsmoker-app) ⭐ 153 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Combines device spoofing to unlock higher graphics settings and FPS, resolution and DPI changes, etc. `Proprietary` `[LSP]`
-* **[iUnlocker GLTool](https://github.com/i-Taylo/iUnlockerGL) ⭐ 113 | 🐛 18 | 🌐 Shell | 📅 2025-12-29** - Spoofs GPU information for game graphics unlocking and testing. `FOSS` `[M]`
+* **[Bannerlator](https://github.com/The412Banner/Bannerlator) ⭐ 575 | 🐛 60 | 🌐 Kotlin | 📅 2026-11-29** - Runs Windows games and apps on Android through Wine and Box64/Box86, with optional root-only performance extras. A personal build tuned for the author's devices. `FOSS`
+* **[CatSmoker](https://github.com/catsmoker/catsmoker-app) ⭐ 155 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-27** - Combines device spoofing to unlock higher graphics settings and FPS, resolution and DPI changes, etc. `Proprietary` `[LSP]`
+* **[iUnlocker GLTool](https://github.com/i-Taylo/iUnlockerGL) ⭐ 114 | 🐛 18 | 🌐 Shell | 📅 2025-12-29** - Spoofs GPU information for game graphics unlocking and testing. `FOSS` `[M]`
 * **[CheatDroid](https://android-cheats.com/)** - Edits the data games keep on the device (shared preferences, Unity PlayerPrefs, SQLite databases, raw files) and searches, edits and freezes values in a running game's memory. Requires root. `Proprietary`
 * **[JoyCon Droid](https://joycondroid.gitbook.io/joycondroid)** - Uses an Android device as a Nintendo Switch controller. `FOSS`
 
 ## Gaming Optimization
 
-* **[AsoulOpt](https://github.com/nakixii/Magisk_AsoulOpt) ⭐ 2,774 | 🐛 1 | 🌐 Shell | 📅 2026-09-18** - Adjusts game threads for supported Android games. `FOSS` `[M]`
-* **[Uperf-Game-Turbo](https://github.com/yinwanxi/Uperf-Game-Turbo) ⭐ 1,591 | 🐛 0 | 🌐 Shell | 📅 2026-09-17** - Userspace performance controller for Android. `FOSS` `[M]`
-* **[Encore Tweaks](https://github.com/Rem01Gaming/encore) ⭐ 539 | 🐛 3 | 🌐 C++ | 📅 2026-11-27** - Applies performance settings for gaming and daily use. `FOSS` `[M]` `[A]`
-* **[FPS Unlocker](https://github.com/yadavnikhil03/GameUnlocker#fps-unlocker) ⭐ 51 | 🐛 11 | 🌐 C++ | 📅 2026-10-01** - Spoofs device identity to unlock higher frame-rate options in supported games. `FOSS` `[M]` `[A]`
+* **[AsoulOpt](https://github.com/nakixii/Magisk_AsoulOpt) ⭐ 2,776 | 🐛 1 | 🌐 Shell | 📅 2026-09-18** - Adjusts game threads for supported Android games. `FOSS` `[M]`
+* **[Uperf-Game-Turbo](https://github.com/yinwanxi/Uperf-Game-Turbo) ⭐ 1,592 | 🐛 0 | 🌐 Shell | 📅 2026-09-17** - Userspace performance controller for Android. `FOSS` `[M]`
+* **[Encore Tweaks](https://github.com/Rem01Gaming/encore) ⭐ 540 | 🐛 3 | 🌐 C++ | 📅 2026-11-27** - Applies performance settings for gaming and daily use. `FOSS` `[M]` `[A]`
+* **[FPS Unlocker](https://github.com/yadavnikhil03/GameUnlocker#fps-unlocker) ⭐ 52 | 🐛 11 | 🌐 C++ | 📅 2026-10-01** - Spoofs device identity to unlock higher frame-rate options in supported games. `FOSS` `[M]` `[A]`
 
 # Development & Automation
 
@@ -4180,7 +4180,7 @@ automation apps (**Tasker, MacroDroid, Automate**) and hardware/sensor utilities
 
 ## ADB & Debugging
 
-* **[LADB](https://github.com/tytydraco/LADB) ⭐ 2,491 | 🐛 58 | 🌐 Kotlin | 📅 2026-07-26** - Local ADB shell with a built-in terminal interface. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.draco.ladb)
+* **[LADB](https://github.com/tytydraco/LADB) ⭐ 2,492 | 🐛 58 | 🌐 Kotlin | 📅 2026-07-26** - Local ADB shell with a built-in terminal interface. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.draco.ladb)
 * **[Wireless ADB Switch](https://github.com/Smooth-E/wireless-adb-switch) ⭐ 693 | 🐛 10 | 🌐 Kotlin | 📅 2026-09-30** - Toggles wireless debugging using a widget or Quick Settings tile. `FOSS` | [🌱](https://f-droid.org/ru/packages/com.smoothie.wirelessDebuggingSwitch)
 * **[ADB Root](https://github.com/evdenis/adb_root) ⭐ 508 | 🐛 2 | 🌐 Shell | 📅 2026-06-19** - Runs the adbd daemon as root and skips USB authentication. `FOSS` `[M]`
 * **[Enable MIUI ADB](https://github.com/Ylarod/enable-miui-adb) ⭐ 130 | 🐛 1 | 🌐 Shell | 📅 2026-10-14** - Enables adb install on MIUI/HyperOS without Xiaomi account login or SIM verification via a one-shot KernelSU/Magisk script. `FOSS` `[M]` `[K]` `[A]`
@@ -4199,11 +4199,11 @@ automation apps (**Tasker, MacroDroid, Automate**) and hardware/sensor utilities
 
 ## Automation
 
-* **[FIRERPA (lamda)](https://github.com/firerpa/lamda) ⭐ 8,776 | 🐛 50 | 🌐 Python | 📅 2026-11-22** - On-device control platform driven by a Python client: remote desktop streaming, UI/OCR automation, traffic capture, built-in Frida and proxy/VPN networking. Runs with or without root. `FOSS`
-* **[Eta](https://github.com/Mangi-11/Eta/blob/main/README_EN.md) ⭐ 3,244 | 🐛 100 | 🌐 Kotlin | 📅 2026-11-28** - System-level BYOK AI agent with direct Android API calls, a GUI agent, terminal and Alpine/Debian environments, Skills and MCP. Core features run without root; root and LSPosed add system access and assistant entry points. Android 14+. `FOSS` `[LSP]`
-* **[Geto](https://github.com/T31n/Geto) ⭐ 1,393 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-24** - Applies device settings automatically when selected apps are launched, using `WRITE_SECURE_SETTINGS` granted through Shizuku or root. `FOSS` | [🌱](https://f-droid.org/en/packages/com.android.geto/)
-* **[Zafiro](https://github.com/niki914/zafiro) ⭐ 404 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-28** - BYOK AI agent with phone control, native Shell and Python 3, and Skills and MCP support. Runs via Shizuku with root optional. `FOSS` `[LSP]`
-* **[Rootless Store](https://github.com/Resilien-Mobile/RootlessStore) ⭐ 353 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-16** - Manages and runs plugins and automations through the app shell, Shizuku/ADB or optional root. Inspect plugins before granting elevated access. `FOSS`
+* **[FIRERPA (lamda)](https://github.com/firerpa/lamda) ⭐ 8,778 | 🐛 50 | 🌐 Python | 📅 2026-11-22** - On-device control platform driven by a Python client: remote desktop streaming, UI/OCR automation, traffic capture, built-in Frida and proxy/VPN networking. Runs with or without root. `FOSS`
+* **[Eta](https://github.com/Mangi-11/Eta/blob/main/README_EN.md) ⭐ 3,266 | 🐛 103 | 🌐 Kotlin | 📅 2026-11-28** - System-level BYOK AI agent with direct Android API calls, a GUI agent, terminal and Alpine/Debian environments, Skills and MCP. Core features run without root; root and LSPosed add system access and assistant entry points. Android 14+. `FOSS` `[LSP]`
+* **[Geto](https://github.com/T31n/Geto) ⭐ 1,396 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-24** - Applies device settings automatically when selected apps are launched, using `WRITE_SECURE_SETTINGS` granted through Shizuku or root. `FOSS` | [🌱](https://f-droid.org/en/packages/com.android.geto/)
+* **[Zafiro](https://github.com/niki914/zafiro) ⭐ 405 | 🐛 31 | 🌐 Kotlin | 📅 2026-11-28** - BYOK AI agent with phone control, native Shell and Python 3, and Skills and MCP support. Runs via Shizuku with root optional. `FOSS` `[LSP]`
+* **[Rootless Store](https://github.com/Resilien-Mobile/RootlessStore) ⭐ 355 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-16** - Manages and runs plugins and automations through the app shell, Shizuku/ADB or optional root. Inspect plugins before granting elevated access. `FOSS`
 * **[crond4Android](https://github.com/powerAn2020/crond4android) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-07** - Cron daemon for scheduled jobs on KernelSU, APatch, and Magisk. `FOSS` `[M]` `[K]` `[A]`
 * **[⭐ MacroDroid](https://play.google.com/store/search?q=macrodroid\&c=apps)** - Automates tasks on Android. `Proprietary`
 * **[⭐ Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)** - Automates tasks on Android. `Proprietary`
@@ -4215,26 +4215,26 @@ automation apps (**Tasker, MacroDroid, Automate**) and hardware/sensor utilities
 * **[Nano for Android NDK](https://github.com/Magisk-Modules-Repo/nano-ndk) ⭐ 203 | 🐛 0 | 🌐 Shell | 📅 2026-10-26** - Installs the nano text editor for Android, with temporary use from custom recovery. `FOSS` `[M]`
 * **[StethoX](https://github.com/5ec1cff/StethoX) ⭐ 182 | 🐛 0 | 🌐 Java | 📅 2026-09-11** - Inspects any app from Chrome DevTools over ADB: view hierarchy, screen mirroring, JavaScript that reaches the app's Java objects, and an option to hold an app at startup until you attach. `FOSS` `[LSP]`
 * **[Dhizuku API for Xposed](https://github.com/iamr0s/Dhizuku-API-Xposed) ⭐ 149 | 🐛 0 | 🌐 Java | 📅 2026-11-17** - Adds Dhizuku support to apps. `FOSS` `[LSP]`
-* **[SQLite3 for Android](https://github.com/rojenzaman/sqlite3-magisk-module) ⭐ 94 | 🐛 0 | 🌐 Shell | 📅 2026-07-15** - Provides a statically linked `sqlite3` binary for arm64-v8a, armeabi-v7a, x86 and x86\_64. `Proprietary` `[M]`
+* **[SQLite3 for Android](https://github.com/rojenzaman/sqlite3-magisk-module) ⭐ 95 | 🐛 0 | 🌐 Shell | 📅 2026-07-15** - Provides a statically linked `sqlite3` binary for arm64-v8a, armeabi-v7a, x86 and x86\_64. `Proprietary` `[M]`
 * **[Py2Droid](https://github.com/Mrakorez/py2droid) ⭐ 77 | 🐛 0 | 🌐 Python | 📅 2026-11-25** - Installs Python 3 and its standard library on Android. `FOSS` `[M]` `[A]`
 * **[Bluetooth Hook](https://github.com/jingyu233/bluetoothhook#english) ⭐ 61 | 🐛 6 | 🌐 Kotlin | 📅 2025-12-22** - Injects virtual BLE devices into Bluetooth scan results for app debugging. `FOSS` `[LSP]`
-* **[KSUPatcher](https://github.com/AkuaTech/ksupatcher) ⭐ 55 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-13** - Patches boot images for KernelSU or KernelSU-Next on device, including flashing to the inactive slot to survive OTA updates. `FOSS`
+* **[KSUPatcher](https://github.com/AkuaTech/ksupatcher) ⭐ 56 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-13** - Patches boot images for KernelSU or KernelSU-Next on device, including flashing to the inactive slot to survive OTA updates. `FOSS`
 * **[AndroidSpect](https://github.com/thecybersandeep/androidspect) ⭐ 34 | 🐛 0 | 🌐 Kotlin | 📅 2026-05-23** - Live runtime audit for installed Android apps, serves a browser dashboard. `FOSS` `[LSP]`
-* **[DuckPolicy](https://github.com/Xposed-Modules-Repo/com.strawing.duckdevicepolicy) ⭐ 34 | 🐛 0 | 📅 2026-10-13** - Makes apps see no device-policy restrictions on your own device. `Proprietary` `[LSP]`
+* **[DuckPolicy](https://github.com/Xposed-Modules-Repo/com.strawing.duckdevicepolicy) ⭐ 34 | 🐛 0 | 📅 2026-11-29** - Makes apps see no device-policy restrictions on your own device. `Proprietary` `[LSP]`
 * **[AA Experiments](https://github.com/HighwindBR/AA-Experiments) ⭐ 22 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-14** - Lists the hidden experiment flags inside the installed Android Auto app and lets you change their values, without patching or reinstalling it. `FOSS` `[LSP]`
 * **[Covalent](https://github.com/PalmDevs/covalent) ⭐ 22 | 🐛 0 | 🌐 C++ | 📅 2026-10-22** - Modification framework for React Native apps that runs custom Hermes bytecode before the app's own, forces DevSupport on and exposes React Native DevTools for live inspection and editing. Targets React Native 0.86.3 with Hermes V1. `FOSS` `[LSP]`
 
 ### Shizuku Forks
 
-The official Shizuku app sees infrequent releases, and community trackers report it breaks on the newest Android versions. These forks keep the Shizuku API, so compatible apps work with them unchanged. Forks share the official package name (except Shizako), so uninstall the current Shizuku before installing one. See the [awesome-shizuku catalog](https://github.com/timschneeb/awesome-shizuku) ⭐ 11,046 | 🐛 9 | 🌐 Python | 📅 2026-11-26 for the full ecosystem.
+The official Shizuku app sees infrequent releases, and community trackers report it breaks on the newest Android versions. These forks keep the Shizuku API, so compatible apps work with them unchanged. Forks share the official package name (except Shizako), so uninstall the current Shizuku before installing one. See the [awesome-shizuku catalog](https://github.com/timschneeb/awesome-shizuku) ⭐ 11,068 | 🐛 5 | 🌐 Python | 📅 2026-11-29 for the full ecosystem.
 
-* **[Shizuku Fork](https://github.com/thedjchi/Shizuku) ⭐ 7,140 | 🐛 99 | 🌐 Kotlin | 📅 2026-07-15** - Fork with automatic startup, TCP mode, watchdog and stealth mode. Maintenance is currently paused, and many other forks build on it. `FOSS`
-* **[Shizuku Next](https://github.com/rushiranpise/Shizuku-Next) ⭐ 2,494 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-28** - Continuation of thedjchi's fork with improved setup, reliability, UI and additional start methods. `FOSS`
-* **[ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) ⭐ 1,926 | 🐛 54 | 🌐 Kotlin | 📅 2026-11-28** - Enhanced fork unifying root, ADB and Dhizuku privileges with an extended API suite and Android 16/17 compatibility fixes. `FOSS`
-* **[shevery](https://github.com/HmnDev-Tech/shevery) ⭐ 1,793 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28** - Material 3 fork with autostart, TCP mode, Dhizuku, module support and a built-in terminal. `FOSS`
-* **[Nightzuku](https://github.com/kerneldroid/Nightzuku) ⭐ 367 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-27** - Fork with a Material 3 Expressive UI and current Android SDK updates. `FOSS`
-* **[⭐ Porter](https://github.com/d4rken-org/porter) ⭐ 349 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-26** - Minimal maintained fork by the SD Maid developer that gives apps ADB access through the Shizuku APIs, with optional root and a compatibility companion for Shizuku-only apps. `FOSS`
-* **[Shizako](https://github.com/cr1437/Shizako) ⭐ 148 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28** - Drop-in replacement that ships a distinct package name, since upstream's license forbids forks from using the stock application ID. `FOSS`
+* **[Shizuku Fork](https://github.com/thedjchi/Shizuku) ⭐ 7,155 | 🐛 99 | 🌐 Kotlin | 📅 2026-07-15** - Fork with automatic startup, TCP mode, watchdog and stealth mode. Maintenance is currently paused, and many other forks build on it. `FOSS`
+* **[Shizuku Next](https://github.com/rushiranpise/Shizuku-Next) ⭐ 2,593 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-29** - Continuation of thedjchi's fork with improved setup, reliability, UI and additional start methods. `FOSS`
+* **[ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) ⭐ 1,946 | 🐛 59 | 🌐 Kotlin | 📅 2026-11-30** - Enhanced fork unifying root, ADB and Dhizuku privileges with an extended API suite and Android 16/17 compatibility fixes. `FOSS`
+* **[shevery](https://github.com/HmnDev-Tech/shevery) ⭐ 1,805 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-29** - Material 3 fork with autostart, TCP mode, Dhizuku, module support and a built-in terminal. `FOSS`
+* **[Nightzuku](https://github.com/kerneldroid/Nightzuku) ⭐ 371 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Fork with a Material 3 Expressive UI and current Android SDK updates. `FOSS`
+* **[⭐ Porter](https://github.com/d4rken-org/porter) ⭐ 351 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-26** - Minimal maintained fork by the SD Maid developer that gives apps ADB access through the Shizuku APIs, with optional root and a compatibility companion for Shizuku-only apps. `FOSS`
+* **[Shizako](https://github.com/cr1437/Shizako) ⭐ 149 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-29** - Drop-in replacement that ships a distinct package name, since upstream's license forbids forks from using the stock application ID. `FOSS`
 * **[Fork Shizuku](https://github.com/symbuzzer/fork-Shizuku) ⭐ 88 | 🐛 6 | 🌐 Kotlin | 📅 2026-10-03** - Easy-to-use variant of thedjchi's fork with watchdog auto-restart, TCP mode and stealth mode. `FOSS`
 
 ### Frida & Reverse Engineering
@@ -4245,27 +4245,27 @@ Frida allows you to inject your own scripts into black box processes, enabling y
 
 </details><br>
 
-* **[Florida](https://github.com/Ylarod/Florida) ⭐ 2,291 | 🐛 16 | 📅 2026-11-28** - Anti-detection build of frida-server for Android, patched and built automatically from Frida upstream. `FOSS`
-* **[MagiskFrida](https://github.com/ViRb3/magisk-frida) ⭐ 1,491 | 🐛 5 | 🌐 Shell | 📅 2026-11-28** - Lets you run frida-server on boot with multiple root solutions. `FOSS` `[M]` `[K]` `[A]`
+* **[Florida](https://github.com/Ylarod/Florida) ⭐ 2,292 | 🐛 16 | 📅 2026-11-28** - Anti-detection build of frida-server for Android, patched and built automatically from Frida upstream. `FOSS`
+* **[MagiskFrida](https://github.com/ViRb3/magisk-frida) ⭐ 1,491 | 🐛 5 | 🌐 Shell | 📅 2026-11-29** - Lets you run frida-server on boot with multiple root solutions. `FOSS` `[M]` `[K]` `[A]`
 * **[MagiskHluda](https://github.com/Exo1i/MagiskHluda) ⭐ 435 | 🐛 4 | 🌐 Shell | 📅 2026-02-04** - Starts a Florida-based, less detectable frida-server on boot, with a web UI to start, stop and configure it. `Proprietary` `[M]` `[K]` `[A]`
-* **[Undetected Frida](https://github.com/zer0def/undetected-frida) ⭐ 301 | 🐛 0 | 🌐 Shell | 📅 2026-11-28** - Frida builds with community anti-detection patches applied, also shipped as Magisk/KernelSU modules. `FOSS` `[M]` `[K]`
+* **[Undetected Frida](https://github.com/zer0def/undetected-frida) ⭐ 301 | 🐛 0 | 🌐 Shell | 📅 2026-11-29** - Frida builds with community anti-detection patches applied, also shipped as Magisk/KernelSU modules. `FOSS` `[M]` `[K]`
 * **[Jezail](https://github.com/zahidaz/jezail) ⭐ 283 | 🐛 1 | 🌐 Kotlin | 📅 2026-02-26** - On-device pentesting toolkit that exposes a REST API and web interface for device control, app management, Frida, ADB and logcat on a rooted phone. `FOSS`
 * **[ReShift](https://github.com/fzer0x/ReShift) ⭐ 23 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27** - On-device Frida and Zygisk dynamic analysis suite with script repository management, memory inspection, an IL2CPP Unity dumper, local or cloud LLM script assistance and anti-detection stealth controls. `FOSS` `[M]` `[K]` `[A]`
 
 ## Hardware & Sensors
 
-* **[Open Headunit](https://github.com/andreknieriem/open-headunit) ⭐ 3,549 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-26** - Turns an Android phone or tablet into an Android Auto receiver over a USB wireless dongle, Wi-Fi Direct or a headunit hotspot. Root is optional and only needed to re-enable Android Auto's wireless startup receiver on 17.4 and newer. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.andrerinas.headunitrevived)
+* **[Open Headunit](https://github.com/andreknieriem/open-headunit) ⭐ 3,571 | 🐛 70 | 🌐 Kotlin | 📅 2026-11-29** - Turns an Android phone or tablet into an Android Auto receiver over a USB wireless dongle, Wi-Fi Direct or a headunit hotspot. Root is optional and only needed to re-enable Android Auto's wireless startup receiver on 17.4 and newer. `FOSS` | [▶️](https://play.google.com/store/apps/details?id=com.andrerinas.headunitrevived)
 * **[USB HID Client](https://github.com/Arian04/android-hid-client) ⭐ 468 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-28** - Uses an Android device as a USB keyboard and mouse. `FOSS` | [🌱](https://apt.izzysoft.de/packages/me.arianb.usb_hid_client)
-* **[Input Leaf](https://github.com/anasvhora284/input-leaf) ⭐ 79 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-25** - Android client for Input Leap and compatible Deskflow setups that shares a PC's keyboard and mouse with a phone or tablet over Wi-Fi/LAN. Android 8.0+, no root required. `FOSS`
-* **[GyroHook Project](https://github.com/AFan4724/GyroHook) ⭐ 66 | 🐛 0 | 🌐 Kotlin | 📅 2026-07-25** - Modifies Android gyroscope sensor data. `FOSS` `[M]`
-* **[USB-Arsenal](https://github.com/ravindu644/USB-Arsenal) ⭐ 53 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-26** - Shows a rooted phone to a computer as a USB drive, CD-ROM, network adapter, keyboard or mouse over one cable, and gives the port back to Android when stopped. Needs a kernel with USB configfs. `FOSS`
+* **[Input Leaf](https://github.com/anasvhora284/input-leaf) ⭐ 80 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-25** - Android client for Input Leap and compatible Deskflow setups that shares a PC's keyboard and mouse with a phone or tablet over Wi-Fi/LAN. Android 8.0+, no root required. `FOSS`
+* **[GyroHook Project](https://github.com/AFan4724/GyroHook) ⭐ 67 | 🐛 0 | 🌐 Kotlin | 📅 2026-07-25** - Modifies Android gyroscope sensor data. `FOSS` `[M]`
+* **[USB-Arsenal](https://github.com/ravindu644/USB-Arsenal) ⭐ 55 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-26** - Shows a rooted phone to a computer as a USB drive, CD-ROM, network adapter, keyboard or mouse over one cable, and gives the port back to Android when stopped. Needs a kernel with USB configfs. `FOSS`
 * **[HID Gadget Module](https://github.com/kelexine/hid-gadget-module) ⭐ 45 | 🐛 1 | 🌐 C | 📅 2026-09-16** - Enables USB Human Interface Device emulation. `FOSS` `[M]`
 * **[OnePlus Flash Control](https://github.com/Bartixxx32/Opflashcontrol-app) ⭐ 31 | 🐛 8 | 🌐 Kotlin | 📅 2026-06-26** - Controls the brightness of dual-tone and quad-tone OnePlus LED flashes. `FOSS`
 * **[Lifeline](https://github.com/techbysakh963/Lifeline) ⭐ 5 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-01** - Repairs a broken PC over a USB cable with your own AI (Claude, ChatGPT, Gemini or an API key): SSH through USB tethering, the phone as a USB keyboard that sees the screen through its camera (BIOS, GRUB), or booting the PC from ISOs stored on the phone. Every change on the PC needs your approval; keyboard and boot modes need USB HID / mass-storage gadget support in the kernel. `FOSS`
 
 ## Linux Environments
 
-* **[⭐ Droidspaces](https://github.com/ravindu644/Droidspaces-OSS) ⭐ 2,645 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-24** - Runs Linux environments on Android with init system support. `FOSS`
+* **[⭐ Droidspaces](https://github.com/ravindu644/Droidspaces-OSS) ⭐ 2,649 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-24** - Runs Linux environments on Android with init system support. `FOSS`
 * **[Chroot Distro](https://github.com/Magisk-Modules-Alt-Repo/chroot-distro) ⭐ 510 | 🐛 29 | 🌐 Shell | 📅 2025-12-18** - Installs GNU/Linux distributions in a chroot on Android. `FOSS` `[M]` `[A]`
 * **[DebDroid](https://github.com/NICUP14/DebDroid) ⭐ 278 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-15** - Debian Container Runtime for Android. `FOSS`
 * **[Ubuntu Chroot](https://github.com/ravindu644/Ubuntu-Chroot) ⚠️ Archived** - Runs Ubuntu 24.04 in a chroot on Android. `FOSS` `[M]` `[K]` `[A]`
@@ -4276,13 +4276,13 @@ Frida allows you to inject your own scripts into black box processes, enabling y
 
 ## Terminal & Shell
 
-* **[⭐ Termux](https://github.com/termux/termux-app) ⭐ 65,931 | 🐛 665 | 🌐 Java | 📅 2026-11-05** - Provides a terminal emulator and installable command-line packages for Android. `FOSS` | [🌱](https://f-droid.org/en/packages/com.termux)
-* **[aShell You](https://github.com/DP-Hridayan/aShellYou) ⭐ 2,671 | 🐛 35 | 🌐 Kotlin | 📅 2026-11-28** - Android shell utility app with Material Design 3 UI, letting you run ADB, root and shell commands. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/in.hridayan.ashell)
+* **[⭐ Termux](https://github.com/termux/termux-app) ⭐ 66,008 | 🐛 666 | 🌐 Java | 📅 2026-11-05** - Provides a terminal emulator and installable command-line packages for Android. `FOSS` | [🌱](https://f-droid.org/en/packages/com.termux)
+* **[aShell You](https://github.com/DP-Hridayan/aShellYou) ⭐ 2,678 | 🐛 36 | 🌐 Kotlin | 📅 2026-11-29** - Android shell utility app with Material Design 3 UI, letting you run ADB, root and shell commands. `FOSS` | [🌱](https://apt.izzysoft.de/fdroid/index/apk/in.hridayan.ashell)
 * **[ReTerminal](https://github.com/RohitKushvaha01/ReTerminal) ⭐ 668 | 🐛 12 | 🌐 C | 📅 2026-09-26** - Material 3 terminal emulator built on Termux's TerminalView, with multiple sessions, virtual keys and Alpine Linux support. `FOSS`
 * **[Termux-Root-Recovery-Tool](https://github.com/Ishu43642/Termux-Root-Recovery-Tool) ⭐ 291 | 🐛 8 | 🌐 Shell | 📅 2026-03-17** - Flashes GSIs, fastboot ROMs, TWRP, boot images and vbmeta images from Termux. `FOSS`
 * **[TermuxRootMods](https://github.com/rompelhd/TermuxRootMods) ⭐ 198 | 🐛 1 | 🌐 C++ | 📅 2026-05-12** - Integrates root access and custom shell startup into Termux. `FOSS` `[M]`
 * **[Android 16 Linux Terminal VM Persistence](https://github.com/DigijEth/VM_Magisk_Module) ⭐ 21 | 🐛 0 | 🌐 Shell | 📅 2026-06-30** - Keeps the Android Linux terminal running in the background. `FOSS` `[M]`
-* **[ssh-ksu](https://github.com/jtnqr/ssh-ksu) ⭐ 11 | 🐛 0 | 🌐 Shell | 📅 2026-09-23** - Statically compiled musl builds of OpenSSH, Bash, rsync, tmux, htop and nano for KernelSU and Magisk, running the SSH daemon in an isolated mount namespace with a WebUI for logs, config and host keys. `FOSS` `[M]` `[K]`
+* **[ssh-ksu](https://github.com/jtnqr/ssh-ksu) ⭐ 12 | 🐛 0 | 🌐 Shell | 📅 2026-11-29** - Statically compiled musl builds of OpenSSH, Bash, rsync, tmux, htop and nano for KernelSU and Magisk, running the SSH daemon in an isolated mount namespace with a WebUI for logs, config and host keys. `FOSS` `[M]` `[K]`
 * **[TermRover CF Access](https://github.com/xboto/termrover-cfaccess) ⭐ 0 | 🐛 0 | 🌐 Java | 📅 2026-11-28** - Adds Cloudflare Access hosts, RSA SHA-2 user keys, custom terminal themes and analytics blocking to the TermRover SSH client. Scoped to TermRover. `FOSS` `[LSP]`
 
 # General Utilities
@@ -4293,7 +4293,7 @@ tools, sharing & intent tweaks, communication helpers and all-in-one power-user 
 ## Communication & Messaging
 
 * **[Basic Call Recorder](https://github.com/chenxiaolong/BCR) ⭐ 2,986 | 🐛 16 | 🌐 Kotlin | 📅 2026-11-19** - Automatically records incoming and outgoing calls on rooted devices or supported custom firmware; see [GUI for BCR ↗](https://github.com/nicorac/bcr-gui) ⭐ 389 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-23. `FOSS` `[M]` `[K]`
-* **[Xinyi Relay](https://github.com/magisk317/xinyi-relay) ⭐ 159 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Forwards SMS, app notifications and call notifications to multiple channels with rule filtering and auto OTP handling via LSPosed Enhanced mode. `FOSS` `[LSP]` | [▶️](https://play.google.com/store/apps/details?id=io.github.magisk317.xinyi.relay)
+* **[Xinyi Relay](https://github.com/magisk317/xinyi-relay) ⭐ 159 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Forwards SMS, app notifications and call notifications to multiple channels with rule filtering and auto OTP handling via LSPosed Enhanced mode. `FOSS` `[LSP]` | [▶️](https://play.google.com/store/apps/details?id=io.github.magisk317.xinyi.relay)
 * **[XposedSmsCode by Rove24](https://github.com/Rove24/XposedSmsCode) ⭐ 29 | 🐛 0 | 🌐 Java | 📅 2026-09-06** - Automatically recognizes and parses SMS verification codes, copies them to the clipboard, and auto-fills them into active text fields. `FOSS` `[LSP]`
 * **[ACR Phone](https://play.google.com/store/apps/details?id=com.nll.cb)** - Records calls using root on Android 10 and above. `Proprietary`
 * **[Contacts Sync](https://play.google.com/store/apps/details?id=com.lb.contacts_sync)** - Syncs contact photos from WhatsApp using root. `Proprietary`
@@ -4301,13 +4301,13 @@ tools, sharing & intent tweaks, communication helpers and all-in-one power-user 
 
 ## General Toolboxes
 
-* **[⭐ Essentials](https://github.com/sameerasw/essentials) ⭐ 4,053 | 🐛 239 | 🌐 Kotlin | 📅 2026-11-28** - Multi-purpose tweaks for display, notifications and alerts, security and privacy, sound and haptics, and app freezing. `FOSS`
-* **[UotanToolbox NT](https://github.com/Uotan-Dev/UotanToolboxNT) ⭐ 2,835 | 🐛 3 | 🌐 C# | 📅 2026-11-25** - A modern toolbox for Android power users and geeks. `FOSS`
+* **[⭐ Essentials](https://github.com/sameerasw/essentials) ⭐ 4,064 | 🐛 241 | 🌐 Kotlin | 📅 2026-11-29** - Multi-purpose tweaks for display, notifications and alerts, security and privacy, sound and haptics, and app freezing. `FOSS`
+* **[UotanToolbox NT](https://github.com/Uotan-Dev/UotanToolboxNT) ⭐ 2,838 | 🐛 3 | 🌐 C# | 📅 2026-11-25** - A modern toolbox for Android power users and geeks. `FOSS`
 * **[SwitchAI - Switch AI Digital Assistant](https://github.com/WSTxda/SwitchAI) ⭐ 1,484 | 🐛 11 | 🌐 Kotlin | 📅 2026-10-17** - Selects and launches installed digital assistants. `FOSS`
-* **[Zygisk Sui](https://github.com/XiaoTong6666/Sui) ⭐ 852 | 🐛 3 | 🌐 Java | 📅 2026-11-27** - Provides Shizuku-compatible privileged Android APIs and services through Zygisk; requires root. `FOSS` `[M]` `[K]` `[A]`
+* **[Zygisk Sui](https://github.com/XiaoTong6666/Sui) ⭐ 854 | 🐛 3 | 🌐 Java | 📅 2026-11-29** - Provides Shizuku-compatible privileged Android APIs and services through Zygisk; requires root. `FOSS` `[M]` `[K]` `[A]`
 * **[APatch Utilities](https://github.com/lzghzr/APatch_kpm) ⭐ 456 | 🐛 2 | 🌐 C | 📅 2026-11-22** - Collection of utility modules for APatch. `FOSS`
 * **[Kaorios Toolbox](https://github.com/Wuang26/Kaorios-Toolbox) ⚠️ Archived** - Toolbox for the Kaorios ROM with Play Integrity fix, device and per-app property spoofing, Google Photos unlimited backup, payload dumper and high-FPS unlock. `Proprietary`
-* **[XposedModulets](https://github.com/binarynoise/XposedModulets) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-26** - Provides a collection of small Xposed modules. `FOSS` `[LSP]`
+* **[XposedModulets](https://github.com/binarynoise/XposedModulets) ⭐ 223 | 🐛 4 | 🌐 Kotlin | 📅 2026-11-29** - Provides a collection of small Xposed modules. `FOSS` `[LSP]`
 * **[IslandRecorder](https://github.com/wxxsfxyzm/IslandRecorder) ⭐ 138 | 🐛 2 | 🌐 Kotlin | 📅 2026-11-28** - Records the screen through HyperOS Super Island with a countdown, timer and local-only storage. Needs root or Shizuku on Android 15 and newer. `FOSS`
 * **[KernelSU Grant Toast](https://github.com/NativeStar/KernelSUGrantToast) ⭐ 65 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21** - Shows a toast when KernelSU grants root access. `FOSS` `[K]`
 * **[SvcHub](https://github.com/LimpidMo/SvcHub) ⭐ 39 | 🐛 0 | 🌐 Shell | 📅 2026-11-18** - Keeps Termux and binary services running and aggregates their WebUIs. `FOSS` `[M]` `[K]` `[A]`
@@ -4326,12 +4326,12 @@ tools, sharing & intent tweaks, communication helpers and all-in-one power-user 
 ## Sharing & Intent Tools
 
 * **[HyperCopy](https://github.com/1812z/HyperCopy) ⭐ 208 | 🐛 4 | 🌐 Kotlin | 📅 2026-08-05** - Opens copied links, addresses and tracking numbers in matching apps using configurable rules. LSPosed or Shizuku; cloud rules are fetched online. `Proprietary` `[LSP]`
-* **[⭐ CleanShare](https://github.com/hxreborn/cleanshare) ⭐ 137 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-01** - Removes Direct Share's suggested contact/conversation shortcuts from Android's Share Sheet. `FOSS` `[LSP]`
+* **[⭐ CleanShare](https://github.com/hxreborn/cleanshare) ⭐ 138 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-01** - Removes Direct Share's suggested contact/conversation shortcuts from Android's Share Sheet. `FOSS` `[LSP]`
 * **[No Photo Picker API](https://github.com/yureitzk/NoPhotoPickerAPI) ⭐ 64 | 🐛 1 | 🌐 Kotlin | 📅 2026-02-19** - Bypasses the Android Photo Picker API and lets apps use the classic document/file picker. `FOSS` `[LSP]`
 * **[ClipVault](https://github.com/kaduvert/AClipBoardManager) ⭐ 16 | 🐛 3 | 🌐 Kotlin | 📅 2026-10-15** - Keeps a searchable local clipboard history using a privileged service or LSPosed. `FOSS` `[M]` `[K]` `[LSP]`
 * **[Clipboard Whitelist](https://github.com/fei-ke/ClipboardWhitelist) ⭐ 14 | 🐛 1 | 🌐 Kotlin | 📅 2025-09-03** - Lets whitelisted apps read the clipboard in the background on Android 10 and newer. `FOSS` `[LSP]`
-* **[NoBrowser](https://github.com/SoL01St/exlindev) ⭐ 12 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-24** - Opens links from supported apps in an external browser instead of their built-in browsers. `FOSS` `[LSP]`
-* **[FerryQR](https://github.com/lcebot/ferryqr) ⭐ 4 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28** - Scans QR codes and opens them in the relevant app, with LSPosed support for selected in-app scanners. `FOSS` `[LSP]`
+* **[NoBrowser](https://github.com/SoL01St/exlindev) ⭐ 13 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Opens links from supported apps in an external browser instead of their built-in browsers. `FOSS` `[LSP]`
+* **[FerryQR](https://github.com/lcebot/ferryqr) ⭐ 4 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Scans QR codes and opens them in the relevant app, with LSPosed support for selected in-app scanners. `FOSS` `[LSP]`
 
 ## Sync & File Transfer
 
@@ -4377,12 +4377,12 @@ Android version alone does not determine which root framework works. Check the e
 
 | Framework         | Upstream requirements                                                                                                                                        | What to verify                                                                                                                                                                         |
 | :---------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Magisk**        | Check Android and platform requirements in [upstream releases](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24 | Ramdisk location and whether to patch `boot`, `init_boot`, `vendor_boot`, recovery, or Samsung AP firmware                                                                             |
+| **Magisk**        | Check Android and platform requirements in [upstream releases](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24 | Ramdisk location and whether to patch `boot`, `init_boot`, `vendor_boot`, recovery, or Samsung AP firmware                                                                             |
 | **KernelSU**      | Official GKI 2.0 support (kernel 5.10+); older 4.14+ kernels require manual builds                                                                           | Kernel compatibility and supported LKM/GKI installation mode in the [installation guide](https://kernelsu.org/guide/installation.html)                                                 |
-| **KernelSU Next** | Separate fork with its own kernel integration requirements                                                                                                   | Exact kernel build, installation mode, and manager compatibility in [upstream documentation](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 \| 🐛 29 \| 🌐 C \| 📅 2026-11-28 |
-| **APatch**        | ARM64, kernels 3.18–6.12, required kernel configuration                                                                                                      | `CONFIG_KALLSYMS` requirements and device restrictions in the [README](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,249 \| 🐛 71 \| 🌐 Kotlin \| 📅 2026-11-28            |
+| **KernelSU Next** | Separate fork with its own kernel integration requirements                                                                                                   | Exact kernel build, installation mode, and manager compatibility in [upstream documentation](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 \| 🐛 31 \| 🌐 C \| 📅 2026-11-29 |
+| **APatch**        | ARM64, kernels 3.18–6.12, required kernel configuration                                                                                                      | `CONFIG_KALLSYMS` requirements and device restrictions in the [README](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,257 \| 🐛 72 \| 🌐 Kotlin \| 📅 2026-11-29            |
 
-Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 for changes relevant to your Android build and Zygisk. Support for an Android release does not imply support for every phone running it.
+Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 for changes relevant to your Android build and Zygisk. Support for an Android release does not imply support for every phone running it.
 
 ***
 
@@ -4392,12 +4392,12 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 
 | Solution                                                                                                                          | Purpose                                                           | Important limits                                                                 | Source                                                                                              |
 | :-------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------- | :------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- |
-| **[Magisk](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/magisk-guide.md)**          | Image-based root, systemless modules, built-in Zygisk             | DenyList is not a guarantee of undetectable root                                 | [GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24       |
-| **[KernelSU](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)**      | Kernel-based root with per-app profiles                           | Match the kernel; systemless mounting uses metamodules                           | [GitHub](https://github.com/tiann/KernelSU) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28         |
-| **[KernelSU Next](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)** | Alternative kernel-based root implementation                      | Use this fork's own manager and compatibility instructions                       | [GitHub](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 \| 🐛 29 \| 🌐 C \| 📅 2026-11-28  |
-| **[SukiSU Nova](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)**   | KernelSU fork with KPM support and built-in SUSFS controls        | Developed independently of KernelSU; kernel support differs from upstream        | [GitHub](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,543 \| 🐛 22 \| 🌐 Kotlin \| 📅 2026-11-17 |
-| **[APatch](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/apatch-guide.md)**          | Kernel patching, Android modules and kernel patch modules         | ARM64 and kernel configuration requirements; protect the SuperKey                | [GitHub](https://github.com/bmax121/APatch) ⭐ 8,249 \| 🐛 71 \| 🌐 Kotlin \| 📅 2026-11-28          |
-| **[Vector](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/lsposed-guide.md)**         | Xposed-compatible ART hooking, formerly JingMatrix's LSPosed fork | Requires a supported root and Zygisk environment; not a standalone root solution | [GitHub](https://github.com/JingMatrix/Vector) ⭐ 13,368 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24      |
+| **[Magisk](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/magisk-guide.md)**          | Image-based root, systemless modules, built-in Zygisk             | DenyList is not a guarantee of undetectable root                                 | [GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24       |
+| **[KernelSU](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)**      | Kernel-based root with per-app profiles                           | Match the kernel; systemless mounting uses metamodules                           | [GitHub](https://github.com/tiann/KernelSU) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29         |
+| **[KernelSU Next](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)** | Alternative kernel-based root implementation                      | Use this fork's own manager and compatibility instructions                       | [GitHub](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 \| 🐛 31 \| 🌐 C \| 📅 2026-11-29  |
+| **[SukiSU Nova](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)**   | KernelSU fork with KPM support and built-in SUSFS controls        | Developed independently of KernelSU; kernel support differs from upstream        | [GitHub](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,569 \| 🐛 25 \| 🌐 Kotlin \| 📅 2026-11-17 |
+| **[APatch](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/apatch-guide.md)**          | Kernel patching, Android modules and kernel patch modules         | ARM64 and kernel configuration requirements; protect the SuperKey                | [GitHub](https://github.com/bmax121/APatch) ⭐ 8,257 \| 🐛 72 \| 🌐 Kotlin \| 📅 2026-11-29          |
+| **[Vector](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/lsposed-guide.md)**         | Xposed-compatible ART hooking, formerly JingMatrix's LSPosed fork | Requires a supported root and Zygisk environment; not a standalone root solution | [GitHub](https://github.com/JingMatrix/Vector) ⭐ 13,378 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24      |
 
 > \[!WARNING]
 > No root framework guarantees banking-app compatibility or invisibility. Exploit-based temporary root is firmware-specific and is not a general alternative to bootloader unlocking. Verify exploit claims independently before running an APK with kernel privileges.
@@ -4406,10 +4406,10 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 
 | Tool                       | Purpose                                         | Compatibility            | Source                                                                                                   |
 | :------------------------- | :---------------------------------------------- | :----------------------- | :------------------------------------------------------------------------------------------------------- |
-| **Magisk Built-in Zygisk** | Default Zygisk in Magisk                        | Magisk 24+               | Built into [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24 |
-| **ZygiskNext**             | Standalone Zygisk; closed source since v4-0.9.2 | Magisk, KernelSU, APatch | [GitHub](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,204 \| 🐛 7 \| 🌐 C \| 📅 2026-11-08                |
-| **ReZygisk**               | Transparent, open-source Zygisk fork            | Magisk, KernelSU, APatch | [GitHub](https://github.com/PerformanC/ReZygisk) ⭐ 4,185 \| 🐛 11 \| 🌐 C \| 📅 2026-11-21               |
-| **NeoZygisk**              | Open-source Zygisk based on ptrace injection    | Magisk, KernelSU, APatch | [GitHub](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,669 \| 🐛 11 \| 🌐 C++ \| 📅 2026-11-10            |
+| **Magisk Built-in Zygisk** | Default Zygisk in Magisk                        | Magisk 24+               | Built into [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24 |
+| **ZygiskNext**             | Standalone Zygisk; closed source since v4-0.9.2 | Magisk, KernelSU, APatch | [GitHub](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,217 \| 🐛 7 \| 🌐 C \| 📅 2026-11-08                |
+| **ReZygisk**               | Transparent, open-source Zygisk fork            | Magisk, KernelSU, APatch | [GitHub](https://github.com/PerformanC/ReZygisk) ⭐ 4,188 \| 🐛 11 \| 🌐 C \| 📅 2026-11-21               |
+| **NeoZygisk**              | Open-source Zygisk based on ptrace injection    | Magisk, KernelSU, APatch | [GitHub](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,673 \| 🐛 11 \| 🌐 C++ \| 📅 2026-11-10            |
 
 > \[!TIP]
 > Use one Zygisk implementation at a time. ZygiskNext and ReZygisk require Magisk's built-in Zygisk to be turned off.
@@ -4418,9 +4418,9 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 
 | Tool           | Purpose                                                           | Root Required | Source                                                                                            |
 | :------------- | :---------------------------------------------------------------- | :------------ | :------------------------------------------------------------------------------------------------ |
-| **Shizuku**    | Delegated ADB/system API access without full root                 | No            | [GitHub](https://github.com/RikkaApps/Shizuku) ⭐ 34,973 \| 🐛 550 \| 🌐 Kotlin \| 📅 2025-06-18   |
-| **Dhizuku**    | Delegates DeviceOwner permissions after separate owner activation | No            | [GitHub](https://github.com/iamr0s/Dhizuku) ⭐ 4,347 \| 🐛 1 \| 🌐 Kotlin \| 📅 2026-11-27         |
-| **aShell You** | Modern ADB shell interface                                        | No            | [GitHub](https://github.com/DP-Hridayan/aShellYou) ⭐ 2,671 \| 🐛 35 \| 🌐 Kotlin \| 📅 2026-11-28 |
+| **Shizuku**    | Delegated ADB/system API access without full root                 | No            | [GitHub](https://github.com/RikkaApps/Shizuku) ⭐ 35,092 \| 🐛 552 \| 🌐 Kotlin \| 📅 2025-06-18   |
+| **Dhizuku**    | Delegates DeviceOwner permissions after separate owner activation | No            | [GitHub](https://github.com/iamr0s/Dhizuku) ⭐ 4,401 \| 🐛 0 \| 🌐 Kotlin \| 📅 2026-11-28         |
+| **aShell You** | Modern ADB shell interface                                        | No            | [GitHub](https://github.com/DP-Hridayan/aShellYou) ⭐ 2,678 \| 🐛 36 \| 🌐 Kotlin \| 📅 2026-11-29 |
 
 ### Recovery and flashing tools
 
@@ -4440,19 +4440,19 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 | **ADB & Fastboot**     | Core Android debug/flash tools                                                                                                      | All                                                 | [Android SDK](https://developer.android.com/studio/releases/platform-tools)                          |
 | **Android Flash Tool** | Web-based flashing (Pixel/AOSP)                                                                                                     | Web                                                 | [flash.android.com](https://flash.android.com/)                                                      |
 | **Heimdall**           | Open-source Samsung flashing (maintained fork)                                                                                      | Linux; macOS and Windows untested by the maintainer | [SourceHut](https://git.sr.ht/~grimler/Heimdall)                                                     |
-| **samloader**          | Samsung firmware download, decryption and Download Mode flashing                                                                    | Windows/macOS/Linux                                 | [GitHub](https://github.com/topjohnwu/samloader-rs) ⭐ 455 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-26        |
-| **brokkr-flash**       | Cross-platform modern alternative for Odin. (GUI)                                                                                   | Windows/macOS/Linux                                 | [GitHub](https://github.com/Gabriel2392/brokkr-flash) ⭐ 466 \| 🐛 1 \| 🌐 C++ \| 📅 2026-11-14       |
+| **samloader**          | Samsung firmware download, decryption and Download Mode flashing                                                                    | Windows/macOS/Linux                                 | [GitHub](https://github.com/topjohnwu/samloader-rs) ⭐ 459 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-26        |
+| **brokkr-flash**       | Cross-platform modern alternative for Odin. (GUI)                                                                                   | Windows/macOS/Linux                                 | [GitHub](https://github.com/Gabriel2392/brokkr-flash) ⭐ 467 \| 🐛 0 \| 🌐 C++ \| 📅 2026-11-14       |
 | **Odin**               | Samsung Download Mode flashing                                                                                                      | Windows                                             | Follow a trusted device guide; avoid repackaged binaries                                             |
 | **Mi Flash Tool**      | Xiaomi fastboot flashing                                                                                                            | Windows                                             | Obtain via Xiaomi support/device documentation, not lookalike download sites                         |
-| **MiUnlockTool**       | Third-party Xiaomi bootloader unlock client that signs in with your Xiaomi account; same official process, no waiting-period bypass | All (Python)                                        | [GitHub](https://github.com/MiForge/MiUnlockTool) ⭐ 1,637 \| 🐛 17 \| 🌐 Python \| 📅 2026-11-12     |
+| **MiUnlockTool**       | Third-party Xiaomi bootloader unlock client that signs in with your Xiaomi account; same official process, no waiting-period bypass | All (Python)                                        | [GitHub](https://github.com/MiForge/MiUnlockTool) ⭐ 1,644 \| 🐛 17 \| 🌐 Python \| 📅 2026-11-12     |
 | **SP Flash Tool**      | MediaTek flashing with device-specific scatter/DA files                                                                             | Windows/Linux                                       | Use the device vendor's documented package                                                           |
-| **MTK Client**         | Open-source MediaTek bypass/flash                                                                                                   | Python                                              | [GitHub](https://github.com/bkerler/mtkclient) ⭐ 1,622 \| 🐛 83 \| 🌐 Python \| 📅 2026-11-25        |
+| **MTK Client**         | Open-source MediaTek bypass/flash                                                                                                   | Python                                              | [GitHub](https://github.com/bkerler/mtkclient) ⭐ 1,631 \| 🐛 81 \| 🌐 Python \| 📅 2026-11-25        |
 | **QFIL (Qualcomm)**    | Qualcomm EDL mode flashing                                                                                                          | Windows                                             | Qualcomm package                                                                                     |
-| **QDL**                | Qualcomm's open-source EDL flasher; needs a matching flash loader                                                                   | Windows/macOS/Linux                                 | [GitHub](https://github.com/qualcomm/qdl) ⭐ 473 \| 🐛 24 \| 🌐 C \| 📅 2026-11-22                    |
+| **QDL**                | Qualcomm's open-source EDL flasher; needs a matching flash loader                                                                   | Windows/macOS/Linux                                 | [GitHub](https://github.com/qualcomm/qdl) ⭐ 476 \| 🐛 24 \| 🌐 C \| 📅 2026-11-22                    |
 | **LineageOS Recovery** | Official LineageOS recovery builds                                                                                                  | Device-specific                                     | [LineageOS Wiki](https://wiki.lineageos.org/devices/)                                                |
-| **PixelFlasher**       | Desktop firmware, boot-image patching and flashing workflow                                                                         | Windows/macOS/Linux; check supported devices        | [GitHub](https://github.com/badabing2005/PixelFlasher) ⭐ 2,369 \| 🐛 3 \| 🌐 Python \| 📅 2026-11-27 |
-| **scrcpy**             | Display/control Android over USB or TCP/IP for diagnosis                                                                            | Windows/macOS/Linux; Android 5+                     | [GitHub](https://github.com/Genymobile/scrcpy) ⭐ 156,023 \| 🐛 2,966 \| 🌐 C \| 📅 2026-11-26        |
-| **EDL**                | Qualcomm Sahara/Firehose research and recovery tooling                                                                              | Python; compatible loader/device required           | [GitHub](https://github.com/bkerler/edl) ⭐ 2,738 \| 🐛 292 \| 🌐 Python \| 📅 2026-11-26             |
+| **PixelFlasher**       | Desktop firmware, boot-image patching and flashing workflow                                                                         | Windows/macOS/Linux; check supported devices        | [GitHub](https://github.com/badabing2005/PixelFlasher) ⭐ 2,370 \| 🐛 2 \| 🌐 Python \| 📅 2026-11-29 |
+| **scrcpy**             | Display/control Android over USB or TCP/IP for diagnosis                                                                            | Windows/macOS/Linux; Android 5+                     | [GitHub](https://github.com/Genymobile/scrcpy) ⭐ 156,111 \| 🐛 2,966 \| 🌐 C \| 📅 2026-11-26        |
+| **EDL**                | Qualcomm Sahara/Firehose research and recovery tooling                                                                              | Python; compatible loader/device required           | [GitHub](https://github.com/bkerler/edl) ⭐ 2,740 \| 🐛 292 \| 🌐 Python \| 📅 2026-11-26             |
 
 > \[!WARNING]
 > Desktop GUIs do not remove flashing risks. EDL and MTK tools are not universal unbrick utilities: authentication, loaders, chipset support and firmware must match. Never erase calibration/security partitions or flash another device's EFS/persist backup.
@@ -4462,10 +4462,10 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 | Brand            | Official Source                                                                                                             | Alternative                                                                                                                                                                     | Notes                                  |
 | :--------------- | :-------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------- |
 | **Google Pixel** | [Factory Images](https://developers.google.com/android/images)                                                              | [OTA Images](https://developers.google.com/android/ota)                                                                                                                         | Direct from Google                     |
-| **Samsung**      | Samsung update servers via [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 455 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-26 | [Bifrost](https://github.com/zacharee/Bifrost) ⭐ 1,699 \| 🐛 19 \| 🌐 Kotlin \| 📅 2026-09-26, [Frija](https://github.com/SlackingVeteran/frija) ⭐ 771 \| 🐛 0 \| 📅 2026-05-22 | Match model and CSC/region             |
+| **Samsung**      | Samsung update servers via [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 459 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-26 | [Bifrost](https://github.com/zacharee/Bifrost) ⭐ 1,699 \| 🐛 19 \| 🌐 Kotlin \| 📅 2026-09-26, [Frija](https://github.com/SlackingVeteran/frija) ⭐ 771 \| 🐛 0 \| 📅 2026-05-22 | Match model and CSC/region             |
 | **Xiaomi**       | [MIUI/HyperOS ROM](https://c.mi.com/global/miuidownload/index)                                                              | [XM Firmware Updater](https://xmfirmwareupdater.com/)                                                                                                                           | Fastboot & Recovery                    |
 | **OnePlus**      | [OnePlus Support](https://service.oneplus.com/)                                                                             | [OS Updater](https://github.com/oxygen-updater/os-updater) ⭐ 775 \| 🐛 6 \| 🌐 Kotlin \| 📅 2026-10-27 (formerly Oxygen Updater)                                                | payload.bin format                     |
-| **Nothing**      | [Nothing Support](https://nothing.tech/support)                                                                             | [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,308 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-11-28                                                                | Match model and exact Nothing OS build |
+| **Nothing**      | [Nothing Support](https://nothing.tech/support)                                                                             | [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,309 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-11-28                                                                | Match model and exact Nothing OS build |
 | **Motorola**     | [Software Fix](https://en-us.support.motorola.com/app/softwarefix)                                                          | [Lolinet Mirrors](https://mirrors.lolinet.com/firmware/lenomola/)                                                                                                               | Verify region                          |
 | **ASUS**         | [ASUS Support](https://www.asus.com/support/)                                                                               | Direct downloads                                                                                                                                                                | ROG & Zenfone                          |
 | **Realme**       | [Realme Support](https://www.realme.com/support/software-update)                                                            | [OS Updater](https://github.com/oxygen-updater/os-updater) ⭐ 775 \| 🐛 6 \| 🌐 Kotlin \| 📅 2026-10-27                                                                          | Match model and region                 |
@@ -4474,7 +4474,7 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 
 | Repository                  | Type                            | Content                                                            | Link                                                                                                                |
 | :-------------------------- | :------------------------------ | :----------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------ |
-| **MMRL**                    | Multi-repository module manager | Supports Magisk, KernelSU and APatch; inspect each module's source | [GitHub](https://github.com/MMRLApp/MMRL) ⭐ 2,279 \| 🐛 11 \| 🌐 Kotlin \| 📅 2026-11-12                            |
+| **MMRL**                    | Multi-repository module manager | Supports Magisk, KernelSU and APatch; inspect each module's source | [GitHub](https://github.com/MMRLApp/MMRL) ⭐ 2,281 \| 🐛 11 \| 🌐 Kotlin \| 📅 2026-11-12                            |
 | **Magisk Modules Alt Repo** | Magisk module repository        | Community-submitted modules, browsable with MMRL                   | [GitHub](https://github.com/Magisk-Modules-Alt-Repo)                                                                |
 | **LSPosed Modules**         | Xposed modules                  | App modifications                                                  | [Repository](https://github.com/Xposed-Modules-Repo)                                                                |
 | **Apps & Modules Index**    | Curated collection              | 800+ apps and modules                                              | [Collection](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/index.md) |
@@ -4485,15 +4485,15 @@ Check the [Magisk release notes](https://github.com/topjohnwu/Magisk/releases) �
 
 | Tool                                            | Purpose                                                                                                                                                                                 | Source                                                                                                                                               |
 | :---------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Payload-Dumper-Android**                      | Extract partitions from OTA.zip or payload.bin on Android without a PC                                                                                                                  | [GitHub](https://github.com/rajmani7584/Payload-Dumper-Android) ⭐ 457 \| 🐛 7 \| 🌐 Kotlin \| 📅 2026-11-24                                          |
-| **payload-dumper-go**                           | Extract payload.bin                                                                                                                                                                     | [GitHub](https://github.com/ssut/payload-dumper-go) ⭐ 3,649 \| 🐛 1 \| 🌐 Go \| 📅 2026-09-23                                                        |
+| **Payload-Dumper-Android**                      | Extract partitions from OTA.zip or payload.bin on Android without a PC                                                                                                                  | [GitHub](https://github.com/rajmani7584/Payload-Dumper-Android) ⭐ 458 \| 🐛 7 \| 🌐 Kotlin \| 📅 2026-11-24                                          |
+| **payload-dumper-go**                           | Extract payload.bin                                                                                                                                                                     | [GitHub](https://github.com/ssut/payload-dumper-go) ⭐ 3,650 \| 🐛 1 \| 🌐 Go \| 📅 2026-09-23                                                        |
 | **payload-dumper-rust**                         | Android OTA payload dumper                                                                                                                                                              | [GitHub](https://github.com/rhythmcache/payload-dumper-rust) ⭐ 111 \| 🐛 1 \| 🌐 Rust \| 📅 2026-11-04                                               |
-| **AnyKernel3**                                  | Kernel packaging/flashing framework                                                                                                                                                     | [GitHub](https://github.com/osm0sis/AnyKernel3) ⭐ 1,487 \| 🐛 0 \| 🌐 Shell \| 📅 2026-10-27                                                         |
+| **AnyKernel3**                                  | Kernel packaging/flashing framework                                                                                                                                                     | [GitHub](https://github.com/osm0sis/AnyKernel3) ⭐ 1,488 \| 🐛 0 \| 🌐 Shell \| 📅 2026-10-27                                                         |
 | **magiskboot**                                  | Magisk's tool for unpacking, patching and repacking boot images                                                                                                                         | [Docs](https://topjohnwu.github.io/Magisk/tools.html)                                                                                                |
-| **Android\_boot\_image\_editor**                | Unpack and repack boot, init\_boot, vendor\_boot, recovery and vbmeta images on a PC; not a substitute for framework-specific patching                                                  | [GitHub](https://github.com/cfig/Android_boot_image_editor) ⭐ 1,336 \| 🐛 26 \| 🌐 Java \| 📅 2026-08-06                                             |
-| **Universal Android Debloater Next Generation** | ADB-based package management with community package descriptions; no root needed                                                                                                        | [GitHub](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) ⭐ 10,398 \| 🐛 291 \| 🌐 Rust \| 📅 2026-11-28 |
-| **Neo Backup**                                  | Root-based app and app-data backup/restore; test restores and copy backups off-device                                                                                                   | [GitHub](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,946 \| 🐛 232 \| 🌐 Kotlin \| 📅 2026-11-27                                              |
-| **SD Maid SE**                                  | Storage analysis and cleanup with optional root/ADB access                                                                                                                              | [GitHub](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,298 \| 🐛 32 \| 🌐 Kotlin \| 📅 2026-11-28                                                     |
+| **Android\_boot\_image\_editor**                | Unpack and repack boot, init\_boot, vendor\_boot, recovery and vbmeta images on a PC; not a substitute for framework-specific patching                                                  | [GitHub](https://github.com/cfig/Android_boot_image_editor) ⭐ 1,335 \| 🐛 26 \| 🌐 Java \| 📅 2026-08-06                                             |
+| **Universal Android Debloater Next Generation** | ADB-based package management with community package descriptions; no root needed                                                                                                        | [GitHub](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) ⭐ 10,430 \| 🐛 292 \| 🌐 Rust \| 📅 2026-11-28 |
+| **Neo Backup**                                  | Root-based app and app-data backup/restore; test restores and copy backups off-device                                                                                                   | [GitHub](https://github.com/NeoApplications/Neo-Backup) ⭐ 3,953 \| 🐛 232 \| 🌐 Kotlin \| 📅 2026-11-27                                              |
+| **SD Maid SE**                                  | Storage analysis and cleanup with optional root/ADB access                                                                                                                              | [GitHub](https://github.com/d4rken-org/sdmaid-se) ⭐ 8,315 \| 🐛 29 \| 🌐 Kotlin \| 📅 2026-11-29                                                     |
 | **Pixel Prop Builder**                          | Auto-updated archive of the full Pixel build.prop (every partition, with ro.boot.vbmeta.digest) from Google's factory and OTA images, indexed in index.json; can also build one locally | [GitHub](https://github.com/VictorGabriel7Dev/build.prop) ⭐ 27 \| 🐛 0 \| 🌐 Python \| 📅 2026-11-18                                                 |
 
 Prefer full OTA payloads when extracting standalone images; incremental updates may require the original partition data. Back up before debloating, keep a record of package changes, and do not disable core system components in bulk.
@@ -4506,10 +4506,10 @@ Community kernels are not manufacturer firmware. Verify Android kernel branch, K
 
 | Project                 | Features                                                                                               | Source                                                                                                       |
 | :---------------------- | :----------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
-| **WildKernels GKI**     | Community GKI kernel builds with KernelSU and SUSFS; check each release's KMI and manager requirements | [GitHub](https://github.com/WildKernels/GKI_KernelSU_SUSFS) ⭐ 1,783 \| 🐛 10 \| 📅 2026-11-28                |
-| **WildKernels OnePlus** | KSU + SUSFS builds for OnePlus GKI devices                                                             | [GitHub](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS) ⭐ 770 \| 🐛 12 \| 🌐 Python \| 📅 2026-11-28 |
+| **WildKernels GKI**     | Community GKI kernel builds with KernelSU and SUSFS; check each release's KMI and manager requirements | [GitHub](https://github.com/WildKernels/GKI_KernelSU_SUSFS) ⭐ 1,788 \| 🐛 9 \| 📅 2026-11-28                 |
+| **WildKernels OnePlus** | KSU + SUSFS builds for OnePlus GKI devices                                                             | [GitHub](https://github.com/WildKernels/OnePlus_KernelSU_SUSFS) ⭐ 771 \| 🐛 12 \| 🌐 Python \| 📅 2026-11-29 |
 | **WildKernels Pixel**   | KernelSU and SUSFS kernels for specific Pixel devices, built from Sultan sources                       | [GitHub](https://github.com/WildKernels/Sultan_KernelSU_SUSFS) ⭐ 189 \| 🐛 12 \| 🌐 C \| 📅 2026-08-02       |
-| **WildKernels Samsung** | KernelSU and SUSFS kernels built from Samsung sources                                                  | [GitHub](https://github.com/WildKernels/Samsung_KernelSU_SUSFS) ⭐ 62 \| 🐛 1 \| 📅 2026-11-27                |
+| **WildKernels Samsung** | KernelSU and SUSFS kernels built from Samsung sources                                                  | [GitHub](https://github.com/WildKernels/Samsung_KernelSU_SUSFS) ⭐ 66 \| 🐛 1 \| 📅 2026-11-27                |
 | **SUSFS (susfs4ksu)**   | Upstream SUSFS kernel patches and userspace module; current code lives in the per-kernel branches      | [GitLab](https://gitlab.com/simonpunk/susfs4ksu)                                                             |
 
 ***
@@ -4567,9 +4567,9 @@ Project documentation is the reference for installation steps and requirements. 
 | :----------------------- | :-------------------------------------- | :--------------------------------------------------------------------------------------------------------- |
 | **Android Developers**   | Official documentation                  | [developer.android.com](https://developer.android.com/)                                                    |
 | **AOSP**                 | Android Open Source                     | [source.android.com](https://source.android.com/)                                                          |
-| **KernelSU Discussions** | KernelSU questions and development      | [GitHub](https://github.com/tiann/KernelSU/discussions) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28    |
-| **APatch Discussions**   | APatch questions and development        | [GitHub](https://github.com/bmax121/APatch/discussions) ⭐ 8,249 \| 🐛 71 \| 🌐 Kotlin \| 📅 2026-11-28     |
-| **Vector Discussions**   | Xposed framework and module development | [GitHub](https://github.com/JingMatrix/Vector/discussions) ⭐ 13,368 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 |
+| **KernelSU Discussions** | KernelSU questions and development      | [GitHub](https://github.com/tiann/KernelSU/discussions) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29    |
+| **APatch Discussions**   | APatch questions and development        | [GitHub](https://github.com/bmax121/APatch/discussions) ⭐ 8,257 \| 🐛 72 \| 🌐 Kotlin \| 📅 2026-11-29     |
+| **Vector Discussions**   | Xposed framework and module development | [GitHub](https://github.com/JingMatrix/Vector/discussions) ⭐ 13,378 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 |
 
 ***
 
@@ -4590,7 +4590,7 @@ Unlock eligibility depends on the exact model, carrier, region, account and firm
 
 For other brands, confirm the manufacturer's current policy for your model before buying tools or requesting codes. Do not assume an old ASUS/Realme/Huawei/OPPO tutorial still works. Warranty coverage and statutory consumer rights depend on local law and the cause of the fault, not just unlock status.
 
-The community-maintained [Bootloader Unlock Wall of Shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) ⭐ 5,771 | 🐛 8 | 📅 2026-11-21 tracks how each manufacturer handles unlocking. Check it before buying a device.
+The community-maintained [Bootloader Unlock Wall of Shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) ⭐ 5,772 | 🐛 8 | 📅 2026-11-21 tracks how each manufacturer handles unlocking. Check it before buying a device.
 
 ### Popular custom ROMs
 
@@ -4686,9 +4686,9 @@ Vendor kernel source is needed to build KernelSU into a non-GKI kernel. Use the 
 | Vendor       | Content                                                                          | Source                                                                                              |
 | :----------- | :------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------- |
 | **Google**   | Android Common Kernel, the base of GKI builds                                    | [AOSP](https://android.googlesource.com/kernel/common/)                                             |
-| **Xiaomi**   | Kernel source with one branch per device and Android release                     | [GitHub](https://github.com/MiCode/Xiaomi_Kernel_OpenSource) ⭐ 10,002 \| 🐛 14,662 \| 📅 2026-11-27 |
+| **Xiaomi**   | Kernel source with one branch per device and Android release                     | [GitHub](https://github.com/MiCode/Xiaomi_Kernel_OpenSource) ⭐ 10,003 \| 🐛 14,662 \| 📅 2026-11-27 |
 | **OnePlus**  | Kernel, module and device-tree repositories per SoC platform                     | [GitHub](https://github.com/OnePlusOSS)                                                             |
-| **Motorola** | Kernel for MSM-based Motorola devices                                            | [GitHub](https://github.com/MotorolaMobilityLLC/kernel-msm) ⭐ 697 \| 🐛 9 \| 🌐 C \| 📅 2026-11-27  |
+| **Motorola** | Kernel for MSM-based Motorola devices                                            | [GitHub](https://github.com/MotorolaMobilityLLC/kernel-msm) ⭐ 696 \| 🐛 9 \| 🌐 C \| 📅 2026-11-27  |
 | **Nothing**  | Kernel and module repositories per platform                                      | [GitHub](https://github.com/NothingOSS)                                                             |
 | **Samsung**  | Source packages per model and firmware version, searchable in the Release Center | [Samsung Open Source](https://opensource.samsung.com/uploadList?menuItem=mobile)                    |
 
@@ -4713,7 +4713,7 @@ Vendor kernel source is needed to build KernelSU into a non-GKI kernel. Use the 
 | :------------------- | :---------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- |
 | **Emergency Help**   | [Troubleshooting](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/troubleshooting.md)       | [XDA Device Forums](https://xdaforums.com/)                           |
 | **Root Apps**        | [App Collection](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/index.md) | [F-Droid](https://f-droid.org/)                                       |
-| **Module Discovery** | [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,279 \| 🐛 11 \| 🌐 Kotlin \| 📅 2026-11-12                                  | [Magisk Modules Alt Repo](https://github.com/Magisk-Modules-Alt-Repo) |
+| **Module Discovery** | [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,281 \| 🐛 11 \| 🌐 Kotlin \| 📅 2026-11-12                                  | [Magisk Modules Alt Repo](https://github.com/Magisk-Modules-Alt-Repo) |
 | **Firmware**         | Manufacturer site                                                                                                       | [Firmware databases](#firmware-sources)                               |
 
 ***
@@ -4860,7 +4860,7 @@ Root ad blocking operates by modifying the **hosts file** (`/system/etc/hosts`),
 
 ### **Installation**
 
-* **GitHub:** [AdAway releases](https://github.com/AdAway/AdAway/releases) ⭐ 9,689 | 🐛 676 | 🌐 C | 📅 2026-11-11
+* **GitHub:** [AdAway releases](https://github.com/AdAway/AdAway/releases) ⭐ 9,692 | 🐛 676 | 🌐 C | 📅 2026-11-11
 * **F-Droid (recommended):** [AdAway on F-Droid](https://f-droid.org/packages/org.adaway)
 * Or install the APK directly with `adb install adaway.apk`
 
@@ -4913,7 +4913,7 @@ Navigate to **Hosts Sources**. AdAway ships with defaults (AdAway hosts, StevenB
 
 ### **Installation**
 
-1. Download the module zip from [GitHub releases](https://github.com/bindhosts/bindhosts/releases) ⭐ 1,570 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-22
+1. Download the module zip from [GitHub releases](https://github.com/bindhosts/bindhosts/releases) ⭐ 1,572 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-29
 2. Flash it in your root manager (Magisk, KernelSU, or APatch)
 3. Reboot, then open the module action button or Web UI
 
@@ -4929,7 +4929,7 @@ Bindhosts probes the best mode automatically. You can override it in the develop
 | `3`           | hosts\_file\_redirect                  | APatch              | In-kernel redirect; requires the KPM               |
 | `4`           | ZN-hostsredirect                       | All with ZygiskNext | No mount; recommended by the author                |
 
-Higher SuSFS modes (overlay, bind + spoof, source mod) exist for KernelSU. See the [official modes documentation](https://github.com/bindhosts/bindhosts/blob/master/Documentation/modes.md) ⭐ 1,570 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-22 for the full table.
+Higher SuSFS modes (overlay, bind + spoof, source mod) exist for KernelSU. See the [official modes documentation](https://github.com/bindhosts/bindhosts/blob/master/Documentation/modes.md) ⭐ 1,572 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-29 for the full table.
 
 ### **Web UI and Terminal**
 
@@ -4981,7 +4981,7 @@ Apps that may need whitelisting when they break:
 
 #### Issue: Ads Still Appearing
 
-1. **Hardcoded DNS apps:** apps using DoH or fixed DNS servers bypass hosts blocking; use a DNS filter such as [RethinkDNS](https://github.com/celzero/rethink-app) ⭐ 6,003 | 🐛 661 | 🌐 Kotlin | 📅 2026-11-23 for those
+1. **Hardcoded DNS apps:** apps using DoH or fixed DNS servers bypass hosts blocking; use a DNS filter such as [RethinkDNS](https://github.com/celzero/rethink-app) ⭐ 6,008 | 🐛 661 | 🌐 Kotlin | 📅 2026-11-23 for those
 2. **Confirm the blocker applied:** check the blocked domain count in AdAway or run `bindhosts --query doubleclick.net`
 3. **Reboot the device** after applying
 4. **Check the Chrome/WebView umount setting** on KernelSU (see above)
@@ -5030,7 +5030,7 @@ Hosts lists focus on ads. For malware and phishing, pair your blocker with a DNS
 
 ### **Complementary Root Tools**
 
-* [AdGuard Home for Root](https://github.com/twoone-3/AdGuardHomeForRoot) ⭐ 1,622 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-20 - runs a full DNS filter on the device
+* [AdGuard Home for Root](https://github.com/twoone-3/AdGuardHomeForRoot) ⭐ 1,625 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-20 - runs a full DNS filter on the device
 * [ForceDNS Cloudflare](https://github.com/LuferOS/forcedns_Magisk-kernelsu) ⭐ 14 | 🐛 2 | 🌐 Shell | 📅 2026-09-14 - forces all DNS traffic to Cloudflare via iptables
 
 ***
@@ -5135,7 +5135,7 @@ App Manager includes a built-in debloater that uses the comprehensive [Android D
 
 #### For Root Users
 
-1. Install App Manager from [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager) or [GitHub](https://github.com/MuntashirAkon/AppManager/releases) ⭐ 9,755 | 🐛 197 | 🌐 Java | 📅 2026-11-03
+1. Install App Manager from [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager) or [GitHub](https://github.com/MuntashirAkon/AppManager/releases) ⭐ 9,764 | 🐛 198 | 🌐 Java | 📅 2026-11-03
 2. Grant root permission when prompted
 3. Open App Manager - it will automatically detect root access
 
@@ -5227,7 +5227,7 @@ Canta is a modern, user-friendly debloating tool that works without root using t
 
 Download from:
 
-* [GitHub Releases](https://github.com/samolego/Canta/releases) ⭐ 7,896 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26
+* [GitHub Releases](https://github.com/samolego/Canta/releases) ⭐ 7,932 | 🐛 43 | 🌐 Kotlin | 📅 2026-11-26
 * [F-Droid](https://f-droid.org/en/packages/io.github.samolego.canta/)
 * [Google Play Store](https://play.google.com/store/apps/details?id=io.github.samolego.canta) (testing)
 
@@ -5365,8 +5365,8 @@ When removing OEM apps, consider these open-source alternatives (explore more in
 
 ### Core Apps
 
-* **File Manager**: [Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,583 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15 (see [file managers](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/file-management))
-* **Gallery**: [Fossify Gallery](https://github.com/FossifyOrg/Gallery) ⭐ 3,963 | 🐛 344 | 🌐 Kotlin | 📅 2026-11-23
+* **File Manager**: [Material Files](https://github.com/zhanghai/MaterialFiles) ⭐ 9,586 | 🐛 631 | 🌐 Kotlin | 📅 2026-10-15 (see [file managers](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/file-management))
+* **Gallery**: [Fossify Gallery](https://github.com/FossifyOrg/Gallery) ⭐ 3,970 | 🐛 342 | 🌐 Kotlin | 📅 2026-11-23
 * **Launcher**: [Lawnchair](https://lawnchair.app/), [Nova Launcher](https://novalauncher.com/) (see [more launchers](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/customization))
 * **Camera**: [Open Camera](https://opencamera.sourceforge.io/)
 
@@ -5378,8 +5378,8 @@ When removing OEM apps, consider these open-source alternatives (explore more in
 
 ### Productivity
 
-* **Keyboard**: [HeliBoard](https://github.com/HeliBorg/HeliBoard) ⭐ 6,703 | 🐛 896 | 🌐 Kotlin | 📅 2026-11-15
-* **Calendar**: [Simple Calendar](https://github.com/SimpleMobileTools/Simple-Calendar) ⭐ 3,652 | 🐛 307 | 🌐 Kotlin | 📅 2024-06-26
+* **Keyboard**: [HeliBoard](https://github.com/HeliBorg/HeliBoard) ⭐ 6,708 | 🐛 897 | 🌐 Kotlin | 📅 2026-11-15
+* **Calendar**: [Simple Calendar](https://github.com/SimpleMobileTools/Simple-Calendar) ⭐ 3,651 | 🐛 307 | 🌐 Kotlin | 📅 2024-06-26
 * **Notes**: [Standard Notes](https://standardnotes.com/), [Joplin](https://joplinapp.org/)
 
 ## Monitoring and Maintenance
@@ -5447,10 +5447,10 @@ Unlocking the bootloader usually wipes data, weakens device security, and can br
 
 | Project                                                                                       | Authoritative requirements                                                                                                                                                                                                                                                                   | Installation details                                                      |
 | --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24 | [Upstream installation guide](https://topjohnwu.github.io/Magisk/install.html) and [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24                                                                                             | Device-specific image/firmware patching; special Samsung workflow         |
-| [KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28 | [Installation requirements](https://kernelsu.org/guide/installation.html) and [release assets](https://github.com/tiann/KernelSU/releases) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28                                                                                                   | Supported kernel/KMI, matching manager and installation mode              |
+| [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24 | [Upstream installation guide](https://topjohnwu.github.io/Magisk/install.html) and [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24                                                                                             | Device-specific image/firmware patching; special Samsung workflow         |
+| [KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29 | [Installation requirements](https://kernelsu.org/guide/installation.html) and [release assets](https://github.com/tiann/KernelSU/releases) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29                                                                                                   | Supported kernel/KMI, matching manager and installation mode              |
 | KernelSU variants                                                                             | Each fork's current README and releases; see [variant selection](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)                                                                                                               | Kernel and manager compatibility are not interchangeable across forks     |
-| [APatch](https://github.com/bmax121/APatch) ⭐ 8,249 \| 🐛 71 \| 🌐 Kotlin \| 📅 2026-11-28    | [Supported versions/configuration](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,249 \| 🐛 71 \| 🌐 Kotlin \| 📅 2026-11-28 and [install requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 134 \| 🐛 0 \| 📅 2026-11-28 | Kernel-containing `boot.img`, supported architecture/kernel configuration |
+| [APatch](https://github.com/bmax121/APatch) ⭐ 8,257 \| 🐛 72 \| 🌐 Kotlin \| 📅 2026-11-29    | [Supported versions/configuration](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,257 \| 🐛 72 \| 🌐 Kotlin \| 📅 2026-11-29 and [install requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 136 \| 🐛 0 \| 📅 2026-11-28 | Kernel-containing `boot.img`, supported architecture/kernel configuration |
 
 **Maintenance rule:** verify these upstream requirements whenever updating a recommendation. Avoid copying transient version/kernel ranges here; if a release-specific restriction is needed, cite the exact release and record the verification date. Commit activity or a version badge alone does not establish device compatibility or safety.
 
@@ -5474,7 +5474,7 @@ Temporary root is a **method**, not a fourth framework. Some loaders use KernelS
 | **Install model**      | Patches `boot.img`, `init_boot.img`, recovery, or `vendor_boot.img`                                                                        | LKM module into the stock kernel, or a KernelSU-enabled kernel                | Patches the stock `boot.img` with KernelPatch                                 | Runs a compatible exploit loader; some late-load KernelSU                         |
 | **Bootloader**         | Normally unlocked                                                                                                                          | Normally unlocked for standard installation                                   | Normally unlocked                                                             | Can stay locked on supported builds                                               |
 | **Best for**           | Beginners, daily drivers, module-heavy setups                                                                                              | Power users on GKI devices                                                    | KernelPatch use cases and edge cases                                          | Session root on a specific vulnerable build                                       |
-| **Main requirement**   | Unlocked bootloader; check [upstream Android support](https://github.com/topjohnwu/Magisk) ⭐ 64,387 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-24 | Verify upstream kernel/KMI requirements and Manager result                    | Verify upstream architecture, kernel range and `CONFIG_KALLSYMS` requirements | Exact vulnerable kernel and compatible loader, profile or module                  |
+| **Main requirement**   | Unlocked bootloader; check [upstream Android support](https://github.com/topjohnwu/Magisk) ⭐ 64,408 \| 🐛 63 \| 🌐 Kotlin \| 📅 2026-11-24 | Verify upstream kernel/KMI requirements and Manager result                    | Verify upstream architecture, kernel range and `CONFIG_KALLSYMS` requirements | Exact vulnerable kernel and compatible loader, profile or module                  |
 | **Full reboot**        | Root returns with the required boot sequence; recovery installs need special steps                                                         | Root normally returns after standard installation                             | Root normally returns                                                         | Active root ends; some loaders can re-run it                                      |
 | **Modules**            | Magisk modules, Zygisk modules                                                                                                             | Systemless mounts require a compatible metamodule; check the selected variant | APModules and KPModules; check release-specific module support                | Compatible session modules if the loader supports them; some provide a shell only |
 | **Root control**       | Explicit MagiskSU grants in the Superuser tab                                                                                              | App Profiles with fine-grained privileges                                     | SuperKey-based access control                                                 | Depends on loader and manager; some offer only a root shell                       |
@@ -5490,7 +5490,7 @@ A full reboot ends active temporary root, but files and settings changed during 
 
 **Best default.** Magisk is the most mature and widely documented root solution: MagiskSU, Magisk modules, MagiskBoot, and optional Zygisk for code in app processes.
 
-**Choose a channel deliberately:** stable ![Magisk stable](https://img.shields.io/github/v/release/topjohnwu/Magisk?label=stable) or the beta line ![Magisk including betas](https://img.shields.io/github/v/release/topjohnwu/Magisk?include_prereleases\&label=incl.%20betas). Check the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 for Android and Zygisk support. The current app can patch supported firmware packages and grants superuser access ahead of time rather than showing interactive root prompts.
+**Choose a channel deliberately:** stable ![Magisk stable](https://img.shields.io/github/v/release/topjohnwu/Magisk?label=stable) or the beta line ![Magisk including betas](https://img.shields.io/github/v/release/topjohnwu/Magisk?include_prereleases\&label=incl.%20betas). Check the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 for Android and Zygisk support. The current app can patch supported firmware packages and grants superuser access ahead of time rather than showing interactive root prompts.
 
 **Use Magisk when:**
 
@@ -5522,7 +5522,7 @@ A full reboot ends active temporary root, but files and settings changed during 
 
 **Best as an advanced alternative.** APatch is KernelPatch-based, runs root control in kernel space, and supports APModule plus KPModule for kernel code injection (inline-hook and syscall-table-hook).
 
-**Requirements:** check the [official README](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28 and [installation requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 134 | 🐛 0 | 📅 2026-11-28 for architecture, kernel/configuration and device restrictions. Android version or manufacturer alone does not establish support.
+**Requirements:** check the [official README](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 and [installation requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 136 | 🐛 0 | 📅 2026-11-28 for architecture, kernel/configuration and device restrictions. Android version or manufacturer alone does not establish support.
 
 **Use APatch when:**
 
@@ -5629,7 +5629,7 @@ Pick **no root** if banking, wallet, enterprise, or anti-cheat reliability matte
 Magisk for most users. KernelSU for GKI power users. KernelSU Next or SukiSU Nova for non-GKI kernels. APatch for KernelPatch use cases.
 
 **Is Magisk still maintained?**
-Yes. Compare the stable ![Magisk stable](https://img.shields.io/github/v/release/topjohnwu/Magisk?label=stable) and beta-inclusive ![Magisk including betas](https://img.shields.io/github/v/release/topjohnwu/Magisk?include_prereleases\&label=incl.%20betas) channels with the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 before updating.
+Yes. Compare the stable ![Magisk stable](https://img.shields.io/github/v/release/topjohnwu/Magisk?label=stable) and beta-inclusive ![Magisk including betas](https://img.shields.io/github/v/release/topjohnwu/Magisk?include_prereleases\&label=incl.%20betas) channels with the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 before updating.
 
 **Does Android 17 change the choice?**
 Check each project's release notes and the actual device kernel. Magisk supports Android 17 Zygisk in releases that include that change; KernelSU LKM support depends on the KMI and architecture. APatch's documented kernel ceiling is 6.12, so devices using 6.18 are out of scope.
@@ -5648,10 +5648,10 @@ Usually no. Relocking with modified partitions can brick or wipe the device. Ret
 
 ## Official resources
 
-* **Magisk:** [GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 · [Docs](https://topjohnwu.github.io/Magisk/) · [Install guide](https://topjohnwu.github.io/Magisk/install.html) · [FAQ](https://topjohnwu.github.io/Magisk/faq.html)
-* **KernelSU:** [GitHub](https://github.com/tiann/KernelSU) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28 · [Docs](https://kernelsu.org/) · [Installation](https://kernelsu.org/guide/installation.html) · [Metamodules](https://kernelsu.org/guide/metamodule.html)
-* **APatch:** [GitHub](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28 · [Docs](https://apatch.dev/) · [Installation](https://apatch.dev/install.html) · [KernelPatch](https://github.com/bmax121/KernelPatch) ⭐ 1,621 | 🐛 62 | 🌐 C | 📅 2026-11-28
-* **KernelSU Next:** [GitHub](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 | 🐛 29 | 🌐 C | 📅 2026-11-28
+* **Magisk:** [GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 · [Docs](https://topjohnwu.github.io/Magisk/) · [Install guide](https://topjohnwu.github.io/Magisk/install.html) · [FAQ](https://topjohnwu.github.io/Magisk/faq.html)
+* **KernelSU:** [GitHub](https://github.com/tiann/KernelSU) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29 · [Docs](https://kernelsu.org/) · [Installation](https://kernelsu.org/guide/installation.html) · [Metamodules](https://kernelsu.org/guide/metamodule.html)
+* **APatch:** [GitHub](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 · [Docs](https://apatch.dev/) · [Installation](https://apatch.dev/install.html) · [KernelPatch](https://github.com/bmax121/KernelPatch) ⭐ 1,623 | 🐛 61 | 🌐 C | 📅 2026-11-29
+* **KernelSU Next:** [GitHub](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 | 🐛 31 | 🌐 C | 📅 2026-11-29
 * **Google:** [Play Integrity verdicts](https://developer.android.com/google/play/integrity/verdicts) · [GKI release builds](https://source.android.com/docs/core/architecture/kernel/gki-release-builds)
 * **In this repo:** [SUSFS Root Hiding Guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/susfs-guide.md) · [Temporary Root Solutions](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/temporary-root-solutions.md)
 
@@ -5708,13 +5708,13 @@ Compare installation models, compatibility requirements and tradeoffs in the [fr
 
 Complete the [universal preparation checklist](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md), including [bootloader eligibility and unlocking](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/how-to-unlock-bootloader.md), backups, Platform Tools and the device-specific restore plan. For Magisk, also:
 
-* Install the official [Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 on the device being patched.
+* Install the official [Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 on the device being patched.
 * Use [image selection below](#step-1-download-required-files) as the source of truth for the matching firmware, image and partition. Keep the original images off-device.
 * Check the [manufacturer guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md) for exceptions, especially Samsung's AP/Download Mode workflow.
 
 ### Compatibility
 
-The official release requires Android 7.0 or newer. Minimum requirements can change, so check the [official project](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 and [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 before installing. An unlockable bootloader alone does not guarantee device compatibility.
+The official release requires Android 7.0 or newer. Minimum requirements can change, so check the [official project](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 and [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 before installing. An unlockable bootloader alone does not guarantee device compatibility.
 
 Check the [upstream installation guide](https://topjohnwu.github.io/Magisk/install.html) and [device-specific guides](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md) for partition layout and known restrictions.
 
@@ -5728,7 +5728,7 @@ The image-patching workflow below is for a supported, unlocked device. Samsung a
 
 #### Step 1: Download Required Files
 
-1. Get the official Magisk APK from [GitHub Releases](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 and install it on the device you intend to root.
+1. Get the official Magisk APK from [GitHub Releases](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 and install it on the device you intend to root.
 2. Download stock firmware for the exact device variant and installed build. Keep an independent copy of the complete firmware and original images needed for recovery.
 3. Identify the image and partition using the device's layout and [upstream instructions](https://topjohnwu.github.io/Magisk/install.html#getting-started):
    * If the device has a boot ramdisk, Magisk patches the image containing it: `boot.img`, `init_boot.img` or `vendor_boot.img`, depending on the device.
@@ -5824,7 +5824,7 @@ If stock firmware is unavailable, do not assume a dump of an already-patched par
 
 **1. Grant and verify root access**
 
-In the current Magisk app, open **Superuser**, use the add button and explicitly grant access to the trusted app before it calls `su`. Interactive superuser request prompts are no longer provided. Older releases may behave differently; see the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24.
+In the current Magisk app, open **Superuser**, use the add button and explicitly grant access to the trusted app before it calls `su`. Interactive superuser request prompts are no longer provided. Older releases may behave differently; see the [release notes](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24.
 
 To test from ADB, grant the **ADB shell** entry access first, then run:
 
@@ -5861,7 +5861,7 @@ Only install modules from trusted sources. Malicious modules can damage your sys
 
 **Where to research modules:**
 
-* [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,279 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 and [our curated module collection](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules)
+* [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,281 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 and [our curated module collection](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules)
 * The module developer's official release page
 * XDA Developers forums for device-specific reports
 
@@ -6012,7 +6012,7 @@ and [tutorial](https://github.com/awesome-android-root/awesome-android-root/blob
 
 **Official Resources:**
 
-* [Magisk GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 - Source code and releases
+* [Magisk GitHub](https://github.com/topjohnwu/Magisk) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 - Source code and releases
 * [Magisk Documentation](https://topjohnwu.github.io/Magisk/) - Official docs
 * [XDA Magisk Forum](https://forum.xda-developers.com/f/magisk.5903/) - Community support
 
@@ -6076,7 +6076,7 @@ KernelSU uses a kernel-side allowlist and app profiles to control root access. T
 * **`ksud` CLI** - provides image patching, module management and other commands such as `late-load` and `soft-reboot`.
 * **Optional kernel features** - supported builds can offer ADB root and a kernel-side event log (`sulog`). Enable privileged features only when needed.
 
-Use the [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28 for the Manager and matching tools or LKM artifacts. Check the Manager's compatibility warnings and use a compatible Manager and kernel from the same variant.
+Use the [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29 for the Manager and matching tools or LKM artifacts. Check the Manager's compatibility warnings and use a compatible Manager and kernel from the same variant.
 
 ### KernelSU vs Alternatives
 
@@ -6086,9 +6086,9 @@ Use the [framework comparison](https://github.com/awesome-android-root/awesome-a
 
 | Variant                                                                                                   | Main reason to consider it                      | Compatibility                                                                                                                                                                                                      |
 | --------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Official KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28    | Official upstream implementation                | Check official kernel/KMI requirements and Manager result                                                                                                                                                          |
-| [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 \| 🐛 29 \| 🌐 C \| 📅 2026-11-28 | Additional fork-specific features               | Verify a matching kernel and manager in the fork's documentation                                                                                                                                                   |
-| [SukiSU Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,543 \| 🐛 22 \| 🌐 Kotlin \| 📅 2026-11-17  | Alternative kernel integration and KPM features | Verify the exact supported kernel and required configuration                                                                                                                                                       |
+| [Official KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29    | Official upstream implementation                | Check official kernel/KMI requirements and Manager result                                                                                                                                                          |
+| [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 \| 🐛 31 \| 🌐 C \| 📅 2026-11-29 | Additional fork-specific features               | Verify a matching kernel and manager in the fork's documentation                                                                                                                                                   |
+| [SukiSU Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) ⭐ 7,569 \| 🐛 25 \| 🌐 Kotlin \| 📅 2026-11-17  | Alternative kernel integration and KPM features | Verify the exact supported kernel and required configuration                                                                                                                                                       |
 | Other forks (for example BakaSU)                                                                          | Specialized or legacy use                       | Verify upstream status, kernel, manager and recovery instructions; do not flash archived projects (Wild KSU was archived in 2026, though the WildKernels kernel repos still publish KernelSU/KernelSU-Next builds) |
 
 A fork is not a compatibility workaround by itself. Check its current README and release notes rather than assuming features or manager compatibility carry across forks. Use the [root-management catalog](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules/root-management.md) for project links; release-specific feature inventories belong upstream, not in this installation guide.
@@ -6113,7 +6113,7 @@ Upstream describes patching `boot.img` or `init_boot.img` depending on the devic
 
 GKI mode replaces the kernel rather than merely loading an LKM, and may lose device-specific kernel tuning. A matching KMI is necessary but not sufficient: kernel compression, device-specific requirements, security patch level and anti-rollback rules also matter. Keep the matching stock firmware ready.
 
-The [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28 provide the Manager, `ksud`/`ksuinit` and architecture/KMI-specific LKM assets. Check the assets actually offered for the release you choose; older installation pages may still describe GKI images that are no longer provided. Upstream's [GKI build guide](https://kernelsu.org/guide/how-to-build.html) is archived and says official GKI-image support was dropped; it recommends [DDK](https://github.com/Ylarod/ddk) ⭐ 184 | 🐛 1 | 🌐 Shell | 📅 2026-08-28 for LKM builds instead. For a KernelSU-enabled kernel, use a trusted device-compatible build.
+The [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29 provide the Manager, `ksud`/`ksuinit` and architecture/KMI-specific LKM assets. Check the assets actually offered for the release you choose; older installation pages may still describe GKI images that are no longer provided. Upstream's [GKI build guide](https://kernelsu.org/guide/how-to-build.html) is archived and says official GKI-image support was dropped; it recommends [DDK](https://github.com/Ylarod/ddk) ⭐ 185 | 🐛 2 | 🌐 Shell | 📅 2026-08-28 for LKM builds instead. For a KernelSU-enabled kernel, use a trusted device-compatible build.
 
 Samsung's Knox protections can prevent LKM loading, but GKI mode is not a guaranteed workaround. A custom image still requires a compatible, unlockable device, can trip Knox permanently and has its own recovery procedure.
 
@@ -6136,7 +6136,7 @@ Complete the [universal preparation checklist](https://github.com/awesome-androi
 
 ### Compatibility Check
 
-1. Install the official Manager from [GitHub Releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28, or the Manager specified by your chosen variant.
+1. Install the official Manager from [GitHub Releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29, or the Manager specified by your chosen variant.
 2. `Not installed` indicates that the Manager considers the kernel supported; it is not a guarantee that every image, firmware or flashing method will work.
 3. `Unsupported` means the official project does not support the current kernel as-is. Research a compatible custom kernel or build one; a fork is not automatically compatible either. See the [unofficial device list](https://kernelsu.org/guide/unofficially-support-devices.html).
 
@@ -6192,7 +6192,7 @@ fastboot flash init_boot kernelsu_patched.img
 
 ### Method 2: ksud from a PC
 
-Download the `ksud` executable for your computer from [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,161 | 🐛 83 | 🌐 Kotlin | 📅 2026-11-28 and check its options. On macOS or Linux, make the downloaded executable runnable; the examples below assume it has been named `ksud`. On Windows run the corresponding `.exe`.
+Download the `ksud` executable for your computer from [official releases](https://github.com/tiann/KernelSU/releases) ⭐ 21,213 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-29 and check its options. On macOS or Linux, make the downloaded executable runnable; the examples below assume it has been named `ksud`. On Windows run the corresponding `.exe`.
 
 ```bash
 ./ksud boot-patch --help
@@ -6230,11 +6230,11 @@ A [metamodule](https://kernelsu.org/guide/metamodule.html) provides the mounting
 | Metamodule                                                                                                          | Approach                                                       | Notes                                                                                                                                                                                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **[meta-overlayfs](https://kernelsu.org/guide/metamodule.html)**                                                    | OverlayFS + ext4 image                                         | The reference implementation named in the KernelSU docs. Its repository has moved between owners, so follow the link in the official docs rather than an old bookmark                                                                                   |
-| **[Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) ⭐ 1,882 \| 🐛 2 \| 🌐 Rust \| 📅 2026-11-28**   | OverlayFS + Magic Mount + VFS, per module and per path         | Listed as a metamodule in the official module repository, WebUI, config via `config.toml`                                                                                                                                                               |
+| **[Hybrid Mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) ⭐ 1,887 \| 🐛 2 \| 🌐 Rust \| 📅 2026-11-28**   | OverlayFS + Magic Mount + VFS, per module and per path         | Listed as a metamodule in the official module repository, WebUI, config via `config.toml`                                                                                                                                                               |
 | **[mountify](https://github.com/backslashxx/mountify)**                                                             | OverlayFS with tmpfs/ext4 sparse storage                       | Works on APatch and Magisk as well as KernelSU                                                                                                                                                                                                          |
-| **[Magic Mount RS](https://github.com/Tools-cx-app/meta-magic_mount-rs) ⭐ 642 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-28** | Magic Mount semantics                                          | Check the project's manager and device requirements                                                                                                                                                                                                     |
+| **[Magic Mount RS](https://github.com/Tools-cx-app/meta-magic_mount-rs) ⭐ 645 \| 🐛 3 \| 🌐 Rust \| 📅 2026-11-29** | Magic Mount semantics                                          | Check the project's manager and device requirements                                                                                                                                                                                                     |
 | **[ZeroMount](https://github.com/Enginex0/zeromount) ⭐ 148 \| 🐛 3 \| 🌐 Rust \| 📅 2026-04-15**                    | VFS path redirection, with OverlayFS and Magic Mount fallbacks | Optional SUSFS integration; the project marks it beta                                                                                                                                                                                                   |
-| **[NoMount](https://github.com/maxsteeel/nomount) ⭐ 757 \| 🐛 5 \| 🌐 C \| 📅 2026-11-26**                          | Mountless: VFS path redirection with per-app UID isolation     | Requires kernel integration; check whether a prebuilt module supports your exact kernel. The newer [NoMount Suite](https://github.com/Bouteillepleine/NoMount-Suite) ⭐ 33 \| 🐛 1 \| 🌐 Rust \| 📅 2026-11-27 uses its own kernel engine and is in beta |
+| **[NoMount](https://github.com/maxsteeel/nomount) ⭐ 769 \| 🐛 6 \| 🌐 C \| 📅 2026-11-26**                          | Mountless: VFS path redirection with per-app UID isolation     | Requires kernel integration; check whether a prebuilt module supports your exact kernel. The newer [NoMount Suite](https://github.com/Bouteillepleine/NoMount-Suite) ⭐ 33 \| 🐛 1 \| 🌐 Rust \| 📅 2026-11-27 uses its own kernel engine and is in beta |
 
 > **Starting point:** consult the [official module repository](https://modules.kernelsu.org/) and the [upstream metamodule guide](https://kernelsu.org/guide/metamodule.html). Check each project's requirements and security implications before choosing one.
 
@@ -6259,7 +6259,7 @@ To uninstall instead of disabling, use `ksud module uninstall MODULE_ID`. Check 
 | Module type                     | Requirement                                                                                                                                                                                                                                                                  |
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Magisk-style systemless modules | A metamodule for anything mounted                                                                                                                                                                                                                                            |
-| Zygisk modules                  | An external compatible implementation such as [ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,204 \| 🐛 7 \| 🌐 C \| 📅 2026-11-08 or [ReZygisk](https://github.com/PerformanC/ReZygisk) ⭐ 4,185 \| 🐛 11 \| 🌐 C \| 📅 2026-11-21; check the module's requirements |
+| Zygisk modules                  | An external compatible implementation such as [ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext) ⭐ 11,217 \| 🐛 7 \| 🌐 C \| 📅 2026-11-08 or [ReZygisk](https://github.com/PerformanC/ReZygisk) ⭐ 4,188 \| 🐛 11 \| 🌐 C \| 📅 2026-11-21; check the module's requirements |
 | KPM (kernel patch modules)      | A compatible KPM-capable setup, such as SukiSU Nova with `CONFIG_KPM=y` or [KPatch-Next](https://github.com/KernelSU-Next/KPatch-Next-Module) ⭐ 536 \| 🐛 9 \| 🌐 JavaScript \| 📅 2026-03-05; check each project's requirements                                             |
 | WebUI modules                   | Manager with WebUI support; the module ships `webroot/index.html`                                                                                                                                                                                                            |
 | Kernel modules (`.ko`)          | `ksud insmod` with kallsyms access, used by SUSFS LKM loaders                                                                                                                                                                                                                |
@@ -6270,7 +6270,7 @@ Browse modules at the [official module repository](https://modules.kernelsu.org/
 
 Modules can expose a small web interface that the Manager renders in its embedded WebView. The module places its page at `webroot/index.html` and uses KernelSU's JavaScript APIs for module actions. Treat a WebUI page like executable code from the module author: it can perform privileged actions.
 
-* Standalone hosts exist for modules with WebUI support outside the Manager: [KsuWebUIStandalone](https://github.com/5ec1cff/KsuWebUIStandalone) ⚠️ Archived, [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,279 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 and its portable [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable) ⭐ 719 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-28 runtime.
+* Standalone hosts exist for modules with WebUI support outside the Manager: [KsuWebUIStandalone](https://github.com/5ec1cff/KsuWebUIStandalone) ⚠️ Archived, [MMRL](https://github.com/MMRLApp/MMRL) ⭐ 2,281 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-12 and its portable [WebUI X](https://github.com/MMRLApp/WebUI-X-Portable) ⭐ 720 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-29 runtime.
 * Open it from the module card in the Manager, not from an arbitrary URL.
 * Check the module's own documentation for the Manager or host version it expects.
 
@@ -6350,9 +6350,9 @@ To remove it instead, use `ksud module uninstall MODULE_ID`. If Android cannot b
 | Resource                   | Link                                                                                                                               |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Official Website           | [kernelsu.org](https://kernelsu.org/)                                                                                              |
-| Official GitHub            | [github.com/tiann/KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,161 \| 🐛 83 \| 🌐 Kotlin \| 📅 2026-11-28                     |
+| Official GitHub            | [github.com/tiann/KernelSU](https://github.com/tiann/KernelSU) ⭐ 21,213 \| 🐛 85 \| 🌐 Kotlin \| 📅 2026-11-29                     |
 | Official Module Repository | [modules.kernelsu.org](https://modules.kernelsu.org/)                                                                              |
-| KernelSU-Next              | [github.com/KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 \| 🐛 29 \| 🌐 C \| 📅 2026-11-28 |
+| KernelSU-Next              | [github.com/KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 \| 🐛 31 \| 🌐 C \| 📅 2026-11-29 |
 | Telegram (Official)        | [@KernelSU](https://t.me/KernelSU)                                                                                                 |
 | Reddit                     | [r/KernelSU](https://www.reddit.com/r/KernelSU/) and [r/androidroot](https://www.reddit.com/r/androidroot/)                        |
 | Awesome KernelSU Resources | [github.com/fynks/awesome-kernelsu](https://github.com/fynks/awesome-kernelsu) ⭐ 129 \| 🐛 0 \| 📅 2026-11-23                      |
@@ -6364,7 +6364,7 @@ To remove it instead, use `ksud module uninstall MODULE_ID`. If Android cannot b
 APatch is a kernel-based root solution for modern Android devices. This guide covers compatibility checks, patching, installation and recovery.
 
 > \[!CAUTION]
-> APatch patches the kernel in **`boot.img`**. Do not patch or flash `init_boot` or another partition for an APatch installation, even if your device has a separate `init_boot`. See the [official installation instructions](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#preparations) ⭐ 134 | 🐛 0 | 📅 2026-11-28. If you already flashed a different partition by mistake, see [Uninstallation](#uninstallation) for recovery guidance.
+> APatch patches the kernel in **`boot.img`**. Do not patch or flash `init_boot` or another partition for an APatch installation, even if your device has a separate `init_boot`. See the [official installation instructions](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#preparations) ⭐ 136 | 🐛 0 | 📅 2026-11-28. If you already flashed a different partition by mistake, see [Uninstallation](#uninstallation) for recovery guidance.
 
 ## Quick Navigation
 
@@ -6404,13 +6404,13 @@ Use the [framework comparison](https://github.com/awesome-android-root/awesome-a
 
 ### Officially Relevant Compatibility Signals
 
-Check the official [APatch README requirements](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28 and [installation requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 134 | 🐛 0 | 📅 2026-11-28 for the release being installed. Architecture, supported kernel versions, `CONFIG_KALLSYMS` / `CONFIG_KALLSYMS_ALL` configuration and device security restrictions matter; Android version or manufacturer alone cannot establish compatibility.
+Check the official [APatch README requirements](https://github.com/bmax121/APatch#supported-versions) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 and [installation requirements](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/install.md#install-requirements) ⭐ 136 | 🐛 0 | 📅 2026-11-28 for the release being installed. Architecture, supported kernel versions, `CONFIG_KALLSYMS` / `CONFIG_KALLSYMS_ALL` configuration and device security restrictions matter; Android version or manufacturer alone cannot establish compatibility.
 
 <span id="tools-you-need"></span>
 
 ### Must-Have Prerequisites
 
-Complete the [universal preparation checklist](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md), including an unlocked bootloader, off-device backup, Platform Tools and a device-specific restore plan. Obtain the official [APatch manager](https://github.com/bmax121/APatch/releases/latest) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28 and extraction tools for your firmware package. Keep the exact-build stock **kernel-containing `boot.img`** available for recovery; see the partition distinction below before patching.
+Complete the [universal preparation checklist](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md), including an unlocked bootloader, off-device backup, Platform Tools and a device-specific restore plan. Obtain the official [APatch manager](https://github.com/bmax121/APatch/releases/latest) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29 and extraction tools for your firmware package. Keep the exact-build stock **kernel-containing `boot.img`** available for recovery; see the partition distinction below before patching.
 
 ## Boot vs Init Boot: What to Patch
 
@@ -6564,7 +6564,7 @@ Follow the canonical [module safety checklist](https://github.com/awesome-androi
 
 ### If a Module Causes Boot Problems
 
-1. Try [APatch's module rescue procedure](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/rescue-bootloop.md) ⭐ 134 | 🐛 0 | 📅 2026-11-28 to disable modules.
+1. Try [APatch's module rescue procedure](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/rescue-bootloop.md) ⭐ 136 | 🐛 0 | 📅 2026-11-28 to disable modules.
 2. If that does not work, follow your device's recovery instructions to restore the matching stock `boot.img` to the affected slot. See [Uninstallation](#uninstallation) if a different partition was also flashed.
 3. Once the device is working, use the documented recovery or manager procedure to remove the problematic module. Restoring stock boot also removes active APatch root, so the manager may not be able to remove it until root is restored safely.
 
@@ -6579,7 +6579,7 @@ An OTA may replace APatch's boot image. Follow your device's update instructions
 3. Extract the updated build's stock `boot.img`, patch it with APatch, and use the documented method to flash the correct boot slot.
 4. Reboot and verify root; keep the updated stock boot image for recovery.
 
-APatch also documents an [inactive-slot post-OTA option](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/update.md#ota-update-with-apatch-retention) ⭐ 134 | 🐛 0 | 📅 2026-11-28, but upstream warns that it can be unstable. Use it only when the device-specific procedure and recovery options are understood.
+APatch also documents an [inactive-slot post-OTA option](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/update.md#ota-update-with-apatch-retention) ⭐ 136 | 🐛 0 | 📅 2026-11-28, but upstream warns that it can be unstable. Use it only when the device-specific procedure and recovery options are understood.
 
 ### Non-A/B Devices
 
@@ -6629,7 +6629,7 @@ For a fully stock state, follow the manufacturer or device-specific instructions
 
 ### Xiaomi/Redmi/POCO
 
-* Respect anti-rollback constraints. Some updates require the stock boot image first; see [upstream's update notes](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/update.md#ota-update-with-apatch-retention) ⭐ 134 | 🐛 0 | 📅 2026-11-28.
+* Respect anti-rollback constraints. Some updates require the stock boot image first; see [upstream's update notes](https://github.com/AndroidPatch/APatchDocs/blob/main/docs/update.md#ota-update-with-apatch-retention) ⭐ 136 | 🐛 0 | 📅 2026-11-28.
 * Patch `boot.img` for APatch, even if the device also has `init_boot`.
 
 ### Samsung
@@ -6681,8 +6681,8 @@ Start with only essential modules, and keep the stock image plus your exact buil
 
 **Official:**
 
-* [APatch GitHub](https://github.com/bmax121/APatch) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28
-* [Latest Releases](https://github.com/bmax121/APatch/releases/latest) ⭐ 8,249 | 🐛 71 | 🌐 Kotlin | 📅 2026-11-28
+* [APatch GitHub](https://github.com/bmax121/APatch) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29
+* [Latest Releases](https://github.com/bmax121/APatch/releases/latest) ⭐ 8,257 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-29
 * [APatch Docs](https://apatch.dev/)
 * [Official Telegram Channel](https://t.me/APatchChannel)
 
@@ -6711,8 +6711,8 @@ This is a project directory, not an installation guide. For exact device/build c
 
 | Project family    | Compatibility / status notes                                                            | Source                                                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| DirtyFrag loaders | Vulnerable kernel plus loader-specific targets; some require a matching KernelSU module | [Project directory and upstream tables](https://github.com/fynks/awesome-temporary-root) ⭐ 233 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-11-28 |
-| GhostLock loaders | Exact device/build or documented kernel profile; updates can invalidate support         | [Project directory and upstream tables](https://github.com/fynks/awesome-temporary-root) ⭐ 233 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-11-28 |
+| DirtyFrag loaders | Vulnerable kernel plus loader-specific targets; some require a matching KernelSU module | [Project directory and upstream tables](https://github.com/fynks/awesome-temporary-root) ⭐ 239 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-11-29 |
+| GhostLock loaders | Exact device/build or documented kernel profile; updates can invalidate support         | [Project directory and upstream tables](https://github.com/fynks/awesome-temporary-root) ⭐ 239 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-11-29 |
 
 Use that directory to locate a loader, then verify its **own** target list and releases. A community report or matching Android version alone is not proof of support. Run instructions belong in the [usage guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-without-unlocking-bootloader.md).
 
@@ -6720,7 +6720,7 @@ Use that directory to locate a loader, then verify its **own** target list and r
 
 See the loader's current README for requirements, manager/transport and testing status. These differ by project.
 
-* **[Shark](https://github.com/Yunnijian/Shark-Releases) ⭐ 54 | 🐛 9 | 📅 2026-11-27** - Uses Shizuku or Stellar and the distinct [CVE-2026-98260](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/98xxx/CVE-2026-98260.json) ⭐ 3,338 | 🐛 52 | 📅 2026-11-28 POSIX CPU-timer bug to late-load a KernelSU-compatible module for the chosen manager. Check its upstream README for exact supported device and kernel targets.
+* **[Shark](https://github.com/Yunnijian/Shark-Releases) ⭐ 59 | 🐛 10 | 📅 2026-11-27** - Uses Shizuku or Stellar and the distinct [CVE-2026-98260](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/98xxx/CVE-2026-98260.json) ⭐ 3,339 | 🐛 52 | 📅 2026-11-30 POSIX CPU-timer bug to late-load a KernelSU-compatible module for the chosen manager. Check its upstream README for exact supported device and kernel targets.
 
 ## Comparison
 
@@ -6747,14 +6747,14 @@ Session behavior, module compatibility, persistent changes and recovery are cove
 These tools modify the MediaTek boot chain rather than the boot or init\_boot partition. Kaeru injects code into LK (Little Kernel) to add fastboot commands and change boot-mode key mappings. Fenrir patches `bl2_ext` so the Preloader skips verification on supported devices and can spoof the reported lock state.
 
 * **[Fenrir](https://github.com/R0rt1z2/fenrir) ⚠️ Archived** - Proof-of-concept exploit for a secure-boot flaw on the Nothing Phone (2a), CMF Phone 1, and a small set of other MediaTek devices. It patches `bl2_ext` so the Preloader skips verification, breaking the chain of trust from EL3 onward, and can spoof the device's reported lock state. `FOSS` (AGPL-3.0)
-* **[Kaeru](https://github.com/R0rt1z2/kaeru) ⭐ 366 | 🐛 27 | 🌐 C | 📅 2026-11-25** - ARMv7 payload that gets arbitrary code execution inside MediaTek LK bootloaders. It can register custom fastboot commands, remap key-combo boot modes, and remove the unlocked-bootloader boot warning. Bootloader-lock spoofing is opt-in, toggled from fastboot. `FOSS` (AGPL-3.0)
+* **[Kaeru](https://github.com/R0rt1z2/kaeru) ⭐ 367 | 🐛 27 | 🌐 C | 📅 2026-11-25** - ARMv7 payload that gets arbitrary code execution inside MediaTek LK bootloaders. It can register custom fastboot commands, remap key-combo boot modes, and remove the unlocked-bootloader boot warning. Bootloader-lock spoofing is opt-in, toggled from fastboot. `FOSS` (AGPL-3.0)
 
 <span id="supporting-toolchain"></span>
 
 ### BootROM/preloader exploitation and flashing tools
 
-* **[mtkclient](https://github.com/bkerler/mtkclient) ⭐ 1,622 | 🐛 83 | 🌐 Python | 📅 2026-11-25** - MediaTek reverse-engineering and flashing tool for BROM/preloader read-write, partition dumping, and seccfg unlock. Includes the `kamakiri` exploit chain used to get code execution during flashing. `FOSS`
-* **[amonet](https://github.com/R0rt1z2/amonet) ⭐ 209 | 🐛 7 | 🌐 C | 📅 2026-09-11** - Older BootROM and LK exploit chain, mainly for Amazon-branded MediaTek devices with locked-down BROM stages that mtkclient alone cannot reach. `FOSS`
+* **[mtkclient](https://github.com/bkerler/mtkclient) ⭐ 1,631 | 🐛 81 | 🌐 Python | 📅 2026-11-25** - MediaTek reverse-engineering and flashing tool for BROM/preloader read-write, partition dumping, and seccfg unlock. Includes the `kamakiri` exploit chain used to get code execution during flashing. `FOSS`
+* **[amonet](https://github.com/R0rt1z2/amonet) ⭐ 210 | 🐛 7 | 🌐 C | 📅 2026-09-11** - Older BootROM and LK exploit chain, mainly for Amazon-branded MediaTek devices with locked-down BROM stages that mtkclient alone cannot reach. `FOSS`
 
 ### LK image parsing, patching and supporting libraries
 
@@ -6767,17 +6767,17 @@ These support image analysis and modification; they are not standalone temporary
 
 These are boot-chain research references, **not temporary-root tools**. Samsung's [November 2026 security bulletin](https://security.samsungmobile.com/securityUpdate.smsb) describes CVE-2026-21155 / SVE-2026-3546 as a bootloader out-of-bounds write requiring physical access and lists a fix in SMR Nov-2026 Release 1.
 
-* **[SVE-2026-3546 S-LK proof of concept](https://github.com/Gabriel2392/SVE-2026-3546) ⭐ 239 | 🐛 7 | 🌐 Rust | 📅 2026-11-14** - Research code for the `s5e8825` platform that fuses Secure Boot KEY2 and flashes re-signed bootloader files; it is not a general Galaxy root method.
+* **[SVE-2026-3546 S-LK proof of concept](https://github.com/Gabriel2392/SVE-2026-3546) ⭐ 241 | 🐛 7 | 🌐 Rust | 📅 2026-11-14** - Research code for the `s5e8825` platform that fuses Secure Boot KEY2 and flashes re-signed bootloader files; it is not a general Galaxy root method.
 * **[CVE-2026-21155 / SVE-2026-3546 writeup](https://github.com/UnsignedChad/CVE-2026-21155-SVE-2026-3546) ⭐ 60 | 🐛 1 | 🌐 Shell | 📅 2026-11-18** - The researcher reports an unsigned partition flash and a boot-logo decoder issue on a Galaxy S25 FE `SM-S731U1`. The reported hardware test is specific to that model.
 
 > \[!CAUTION]
-> Fusing a custom Secure Boot key is [irreversible](https://github.com/henr1kas/Exynos#optional-key-fusing) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-11-01 and can leave the device dependent on custom-signed images. Rebooting does not undo it. Wrong images, lost keys or unsupported hardware can prevent recovery; do not downgrade security updates to pursue an exploit.
+> Fusing a custom Secure Boot key is [irreversible](https://github.com/henr1kas/Exynos#optional-key-fusing) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-01 and can leave the device dependent on custom-signed images. Rebooting does not undo it. Wrong images, lost keys or unsupported hardware can prevent recovery; do not downgrade security updates to pursue an exploit.
 
 Verify the exact bootloader version, offsets and stock LK/preloader restore path before boot-chain research. These tools are not substitutes for a temporary-root loader. See [Legal & Safety](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/legal-disclaimer.md).
 
 ## Related Resources
 
-* [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 233 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28) - maintained device/build sections and practical guidance
+* [Awesome Temporary Root](https://awesome-temporary-root.pages.dev/) ([GitHub](https://github.com/fynks/awesome-temporary-root) ⭐ 239 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29) - maintained device/build sections and practical guidance
 * [DirtyFrag and GhostLock temporary-root guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-without-unlocking-bootloader.md)
 * [Root framework comparison](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/root-framework-comparison.md)
 * [Bootloader unlocking guide](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/how-to-unlock-bootloader.md)
@@ -6833,9 +6833,9 @@ Unlocking bootloader **erases everything** on your device. Backup all data first
 
 **Software Downloads:**
 
-1. **[Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24** - Latest stable
-   * **First-generation Pixel / Pixel XL:** a [reported issue](https://github.com/topjohnwu/Magisk/issues/9808) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 describes an oversized image on Pixel XL with v30.7; a commenter reports success with [v30.6](https://github.com/topjohnwu/Magisk/releases/tag/v30.6) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24. Check the discussion and patched image size for your device; do not assume later releases have fixed it.
-2. **[Pixel Flasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27** - GUI tool (optional)
+1. **[Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24** - Latest stable
+   * **First-generation Pixel / Pixel XL:** a [reported issue](https://github.com/topjohnwu/Magisk/issues/9808) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 describes an oversized image on Pixel XL with v30.7; a commenter reports success with [v30.6](https://github.com/topjohnwu/Magisk/releases/tag/v30.6) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24. Check the discussion and patched image size for your device; do not assume later releases have fixed it.
+2. **[Pixel Flasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29** - GUI tool (optional)
 3. **[Android Platform Tools](https://developer.android.com/studio/releases/platform-tools)** - ADB/Fastboot
 4. **[Google USB Drivers](https://developer.android.com/studio/run/win-usb)** - Windows only
 
@@ -6878,7 +6878,7 @@ Many Pixel devices can be unlocked and rooted, but carrier policy and the exact 
 | Pixel 7, 8, 9 and 10 series     | Commonly `init_boot.img`.                                                 |
 | Other models or custom firmware | Verify the actual ramdisk image and target partition for the exact build. |
 
-These are examples, not a substitute for checking the firmware and device instructions. Android 13 upgrades do not necessarily change the original partition layout ([AOSP](https://source.android.com/docs/core/architecture/partitions/generic-boot)); see also [PixelFlasher's image-selection notes](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27. Magisk's Ramdisk field or the mere presence of `init_boot.img` does not by itself identify the right target.
+These are examples, not a substitute for checking the firmware and device instructions. Android 13 upgrades do not necessarily change the original partition layout ([AOSP](https://source.android.com/docs/core/architecture/partitions/generic-boot)); see also [PixelFlasher's image-selection notes](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29. Magisk's Ramdisk field or the mere presence of `init_boot.img` does not by itself identify the right target.
 
 ***
 
@@ -6921,7 +6921,7 @@ Use the [quick reference](#image-type-quick-reference) as a starting point, then
 
 ### Method 0: Pixel Flasher (GUI Tool) {#method-0-pixel-flasher-gui-tool-easiest}
 
-[PixelFlasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27 is a third-party GUI for processing factory images or full OTAs, patching images and flashing supported Pixels. Follow its [current workflow](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27:
+[PixelFlasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29 is a third-party GUI for processing factory images or full OTAs, patching images and flashing supported Pixels. Follow its [current workflow](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29:
 
 1. Install Platform Tools and the tool, and connect the device with USB debugging authorized.
 2. Select firmware for the exact Pixel model and intended build. Process the package and verify the selected stock image and the image patched on this device.
@@ -7007,7 +7007,7 @@ For the first-generation Pixel version exception noted above, consult that relea
 
 ### Automatic Method (Pixel Flasher)
 
-PixelFlasher supports full OTA and factory-image workflows. Follow its [documentation](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27, verify the package and flash mode, and review whether it will patch or flash an image. Do not assume root will be preserved or that every mode keeps data.
+PixelFlasher supports full OTA and factory-image workflows. Follow its [documentation](https://github.com/badabing2005/PixelFlasher#usage) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29, verify the package and flash mode, and review whether it will patch or flash an image. Do not assume root will be preserved or that every mode keeps data.
 
 ### Manual Method (Magisk)
 
@@ -7078,8 +7078,8 @@ Relocking can erase data and can leave the device unbootable if any required par
 
 **Tools:**
 
-* [Magisk](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 - Root solution
-* [Pixel Flasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,369 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - GUI rooting tool
+* [Magisk](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 - Root solution
+* [Pixel Flasher](https://github.com/badabing2005/PixelFlasher) ⭐ 2,370 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - GUI rooting tool
 * [Platform Tools](https://developer.android.com/studio/releases/platform-tools) - ADB/Fastboot
 
 **Community:**
@@ -7110,7 +7110,7 @@ For flashing, use the conditional commands in [Manual Boot Image Patching](#meth
 * **Optional extensions:** **[LSPosed](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/lsposed-guide.md)** · **[Custom ROM installation](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/custom-rom-installation.md)**
 
 ::: warning
-First-generation Pixel owners should check the [patched-image size issue](https://github.com/topjohnwu/Magisk/issues/9808) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24 and its current status before flashing.
+First-generation Pixel owners should check the [patched-image size issue](https://github.com/topjohnwu/Magisk/issues/9808) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24 and its current status before flashing.
 :::
 
 # Samsung Root Guide
@@ -7229,14 +7229,14 @@ Complete the [universal preparation checklist](https://github.com/awesome-androi
 * Patched Odin builds modify behavior and can bypass checks; use one only when device-specific instructions explicitly require it. Extract the archive before running Odin.
 
 3. **Stock Firmware**
-   * Upstream recommends [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 455 | 🐛 3 | 🌐 Rust | 📅 2026-11-26, which downloads Samsung firmware and can also flash supported devices. Community downloaders include [Bifrost](https://github.com/zacharee/Bifrost) ⭐ 1,699 | 🐛 19 | 🌐 Kotlin | 📅 2026-09-26 and [Frija](https://github.com/SlackingVeteran/frija/releases) ⭐ 771 | 🐛 0 | 📅 2026-05-22.
+   * Upstream recommends [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 459 | 🐛 3 | 🌐 Rust | 📅 2026-11-26, which downloads Samsung firmware and can also flash supported devices. Community downloaders include [Bifrost](https://github.com/zacharee/Bifrost) ⭐ 1,699 | 🐛 19 | 🌐 Kotlin | 📅 2026-09-26 and [Frija](https://github.com/SlackingVeteran/frija/releases) ⭐ 771 | 🐛 0 | 📅 2026-05-22.
    * Match the exact model, CSC/region and installed build. Keep the complete firmware package for recovery; do not substitute an incompatible or older build.
    * Typical packages contain AP, BL, CP and CSC files.
 
 **On Device:**
 
 1. **Magisk APK**
-   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
+   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
    * Latest stable version
 
 2. **File Manager**
@@ -7299,11 +7299,11 @@ An FRP or "custom binary blocked" error is not a normal success message. Resolve
 
 **Step 1: Download matching firmware**
 
-Check the phone's exact model, installed build and CSC/region in its software information. Use [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 455 | 🐛 3 | 🌐 Rust | 📅 2026-11-26 or another trusted firmware source to obtain the matching package. The AP tar contains multiple firmware images; it is not simply a system image. Keep the original `AP`, `BL`, `CP` and `CSC` files. If a matching build is unavailable, stop rather than patching another build.
+Check the phone's exact model, installed build and CSC/region in its software information. Use [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 459 | 🐛 3 | 🌐 Rust | 📅 2026-11-26 or another trusted firmware source to obtain the matching package. The AP tar contains multiple firmware images; it is not simply a system image. Keep the original `AP`, `BL`, `CP` and `CSC` files. If a matching build is unavailable, stop rather than patching another build.
 
 **Step 2: Patch AP on the phone**
 
-1. Copy the original `AP_...tar.md5` to the phone and install the official [Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24.
+1. Copy the original `AP_...tar.md5` to the phone and install the official [Magisk APK](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24.
 2. In Magisk, select **Install > Patch firmware / image > Select from storage**, then choose the AP tar. If the device has no boot ramdisk, select **Recovery Mode** as described in the [upstream guide](https://topjohnwu.github.io/Magisk/install.html#samsung-devices).
 3. Copy the resulting patched tar back with ADB, not MTP, which upstream warns can corrupt large files. Replace the example with the actual filename:
 
@@ -7456,7 +7456,7 @@ Once Knox trips to 0x1, it is permanent. Flashing stock firmware does NOT reset 
 **Samsung Resources:**
 
 * [SamFrew](https://samfrew.com/) and [Frija](https://github.com/SlackingVeteran/frija) ⭐ 771 | 🐛 0 | 📅 2026-05-22 - Community firmware sources
-* [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 455 | 🐛 3 | 🌐 Rust | 📅 2026-11-26 - Firmware downloader and flashing tool recommended by Magisk upstream
+* [samloader](https://github.com/topjohnwu/samloader-rs) ⭐ 459 | 🐛 3 | 🌐 Rust | 📅 2026-11-26 - Firmware downloader and flashing tool recommended by Magisk upstream
 * [Samsung Developers](https://developer.samsung.com/) - Drivers and tools
 
 **Community Forums:**
@@ -7566,7 +7566,7 @@ Note on waiting time: Xiaomi’s timer is variable now. Users report 72h, 168h (
 
 ### Required Tools
 
-1. Magisk APK (latest stable): <https://github.com/topjohnwu/Magisk/releases> ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
+1. Magisk APK (latest stable): <https://github.com/topjohnwu/Magisk/releases> ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
 2. Mi Unlock Tool (Windows-only): <https://www.miui.com/unlock/index_en.html>
 3. Stock Firmware for your exact model/build:
    * Xiaomi Firmware Updater: <https://xmfirmwareupdater.com/>
@@ -7577,8 +7577,8 @@ Note on waiting time: Xiaomi’s timer is variable now. Users report 72h, 168h (
 Optional but recommended:
 
 * Payload extraction tools:
-  * payload-dumper-go: <https://github.com/ssut/payload-dumper-go> ⭐ 3,649 | 🐛 1 | 🌐 Go | 📅 2026-09-23
-  * payload-dumper-ng: <https://github.com/vm03/payload_dumper> ⭐ 1,803 | 🐛 28 | 🌐 Python | 📅 2025-04-18
+  * payload-dumper-go: <https://github.com/ssut/payload-dumper-go> ⭐ 3,650 | 🐛 1 | 🌐 Go | 📅 2026-09-23
+  * payload-dumper-ng: <https://github.com/vm03/payload_dumper> ⭐ 1,804 | 🐛 28 | 🌐 Python | 📅 2025-04-18
 
 ### Device Preparation
 
@@ -7668,7 +7668,7 @@ Magisk patches the image containing the relevant ramdisk, which may be `boot.img
 
 #### Step 1: Get the correct image(s)
 
-1. For a supported full payload, [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,649 | 🐛 1 | 🌐 Go | 📅 2026-09-23 can extract images. An incremental OTA may require its exact base images and the extractor's `-old` option; it is not interchangeable with a full package.
+1. For a supported full payload, [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,650 | 🐛 1 | 🌐 Go | 📅 2026-09-23 can extract images. An incremental OTA may require its exact base images and the extractor's `-old` option; it is not interchangeable with a full package.
 2. Download stock firmware matching the exact model, region and installed build. A Fastboot ROM may include images directly; some recovery or OTA packages contain `payload.bin`.
 3. Verify the image, partition and intended slot in a trusted guide for the exact device and firmware. Keep an independent copy of the unpatched image and full firmware. Check anti-rollback restrictions; do not downgrade just because a flash package exists.
 
@@ -7977,7 +7977,7 @@ On specific OnePlus, OPPO and realme builds, **ghostlock-oneplus** uses GhostLoc
 **On Device:**
 
 1. **Magisk APK**
-   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
+   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
    * Latest stable version
 
 ::: tip Alternative Root Methods
@@ -8076,7 +8076,7 @@ Download firmware for the exact device, region and **installed build**. [Oxygen 
 
 **Step 2: Extract and verify the image**
 
-Some full update packages contain `payload.bin`. The [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,649 | 🐛 1 | 🌐 Go | 📅 2026-09-23 utility can extract supported payloads:
+Some full update packages contain `payload.bin`. The [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,650 | 🐛 1 | 🌐 Go | 📅 2026-09-23 utility can extract supported payloads:
 
 ```bash
 payload-dumper-go -o extracted payload.bin
@@ -8315,10 +8315,10 @@ Unlock eligibility and flashing instructions depend on the exact model and firmw
 * Phone (3): `Metroid` · Phone (3a): `Asteroids` · Phone (3a) Pro: `AsteroidsPro`
 * CMF Phone (1): `Tetris` · CMF Phone (2) Pro: `Galaga`
 
-The community-maintained [Nothing Archive device index](https://github.com/spike0en/nothing_archive/blob/main/website/docs/devices.md) ⭐ 1,308 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 lists model numbers and firmware links; verify region and build as well as codename.
+The community-maintained [Nothing Archive device index](https://github.com/spike0en/nothing_archive/blob/main/website/docs/devices.md) ⭐ 1,309 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 lists model numbers and firmware links; verify region and build as well as codename.
 
 > \[!TIP]
-> **Don't want to unlock?** [Root My Nothing](https://github.com/ang3lo-azevedo/root-my-nothing) ⭐ 23 | 🐛 0 | 🌐 C | 📅 2026-08-07 lists its Nothing Phone (1) GhostLock port as **in progress**, with an end-to-end exploit still unchecked. Do not assume the model is supported; check its upstream status and the sister project's [Nothing section](https://awesome-temporary-root.pages.dev/guide/#xiaomi-asus-nothing-and-honor).
+> **Don't want to unlock?** [Root My Nothing](https://github.com/ang3lo-azevedo/root-my-nothing) ⭐ 24 | 🐛 0 | 🌐 C | 📅 2026-08-07 lists its Nothing Phone (1) GhostLock port as **in progress**, with an end-to-end exploit still unchecked. Do not assume the model is supported; check its upstream status and the sister project's [Nothing section](https://awesome-temporary-root.pages.dev/guide/#xiaomi-asus-nothing-and-honor).
 
 ***
 
@@ -8349,13 +8349,13 @@ Complete the [universal preparation checklist](https://github.com/awesome-androi
    * Or download generic Android drivers
 
 2. **Stock Firmware** (for recovery)
-   * The community-maintained [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,308 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 indexes firmware and OTA packages. Verify model, region and exact installed build before using a file.
+   * The community-maintained [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,309 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 indexes firmware and OTA packages. Verify model, region and exact installed build before using a file.
    * [Nothing Support](https://support.nothing.tech/hc/en-us/articles/43114751704209-How-do-I-download-the-latest-firmware) describes the normal system-update path. An OTA package is not necessarily a complete factory recovery package.
 
 **On Device:**
 
 1. **Magisk APK**
-   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,387 | 🐛 62 | 🌐 Kotlin | 📅 2026-11-24
+   * Download: [Magisk GitHub](https://github.com/topjohnwu/Magisk/releases) ⭐ 64,408 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24
 
 ### Device Preparation
 
@@ -8427,7 +8427,7 @@ Other Nothing/CMF models may use `init_boot` or another layout. Check the exact 
 
 **Step 1: Obtain the stock image**
 
-Get a full firmware or OTA package matching the exact model, region and installed build, for example through the community [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,308 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28. Keep a separate copy of the original firmware and the verified image. Some packages contain `payload.bin`; [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,649 | 🐛 1 | 🌐 Go | 📅 2026-09-23 can extract supported payloads:
+Get a full firmware or OTA package matching the exact model, region and installed build, for example through the community [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,309 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28. Keep a separate copy of the original firmware and the verified image. Some packages contain `payload.bin`; [payload-dumper-go](https://github.com/ssut/payload-dumper-go#usage) ⭐ 3,650 | 🐛 1 | 🌐 Go | 📅 2026-09-23 can extract supported payloads:
 
 ```bash
 payload-dumper-go -o extracted payload.bin
@@ -8561,7 +8561,7 @@ If Android boots and the required stock backups exist, use **Uninstall > Complet
 
 ### Flash Stock Firmware
 
-Obtain the complete compatible firmware and recovery procedure for the exact model, region and build. The community [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,308 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 indexes device-specific packages and guides; an OTA or a pair of `boot` images is not necessarily a complete stock restore. A full restore may wipe data. If the correct method is unclear, contact [Nothing Support](https://nothing.tech/support) rather than flashing every image blindly.
+Obtain the complete compatible firmware and recovery procedure for the exact model, region and build. The community [Nothing Archive](https://github.com/spike0en/nothing_archive) ⭐ 1,309 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 indexes device-specific packages and guides; an OTA or a pair of `boot` images is not necessarily a complete stock restore. A full restore may wipe data. If the correct method is unclear, contact [Nothing Support](https://nothing.tech/support) rather than flashing every image blindly.
 
 ### Relock Bootloader
 
@@ -8694,7 +8694,7 @@ App detaching removes the connection between installed apps and Google Play Stor
 
 ### Step 1: Install Zygisk Detach Module
 
-1. **Download** [Zygisk Detach Module](https://github.com/j-hc/zygisk-detach/releases) ⭐ 2,226 | 🐛 2 | 🌐 Rust | 📅 2026-09-20 (latest `.zip` file)
+1. **Download** [Zygisk Detach Module](https://github.com/j-hc/zygisk-detach/releases) ⭐ 2,227 | 🐛 2 | 🌐 Rust | 📅 2026-09-20 (latest `.zip` file)
 2. **Flash in Magisk/KernelSU:**
    * Open your root manager → Modules → Install from storage
    * Select the downloaded zip file
@@ -8794,8 +8794,8 @@ Vector and LSPosed are ART hooking frameworks: modules can change application an
 
 ## Essential Resources
 
-* [Legacy LSPosed README](https://github.com/LSPosed/LSPosed#readme) ⭐ 25,699 | 🐛 5 | 🌐 Java | 📅 2026-10-14 and [GitHub releases](https://github.com/LSPosed/LSPosed/releases) ⭐ 25,699 | 🐛 5 | 🌐 Java | 📅 2026-10-14
-* [Vector README](https://github.com/JingMatrix/Vector#readme) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24, [stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 and [master CI builds](https://github.com/JingMatrix/Vector/actions/workflows/core.yml?query=branch%3Amaster) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24
+* [Legacy LSPosed README](https://github.com/LSPosed/LSPosed#readme) ⭐ 25,718 | 🐛 5 | 🌐 Java | 📅 2026-10-14 and [GitHub releases](https://github.com/LSPosed/LSPosed/releases) ⭐ 25,718 | 🐛 5 | 🌐 Java | 📅 2026-10-14
+* [Vector README](https://github.com/JingMatrix/Vector#readme) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24, [stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 and [master CI builds](https://github.com/JingMatrix/Vector/actions/workflows/core.yml?query=branch%3Amaster) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24
 * [Root preparation](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md), [Magisk](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/magisk-guide.md) and [KernelSU](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/kernelsu-guide.md)
 * [Xposed/LSPosed modules](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules)
 
@@ -8816,7 +8816,7 @@ Choose by the target module's framework/API requirements and your exact Android/
 
 ### Mandatory Requirements
 
-1. Use a root manager supported by the chosen framework. Vector's [README](https://github.com/JingMatrix/Vector#compatibility) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 calls for a recent Magisk or KernelSU installation with a working Zygisk environment (for example [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,669 | 🐛 11 | 🌐 C++ | 📅 2026-11-10). KernelSU needs a separately installed compatible provider; root alone is insufficient. Use one provider at a time and follow its requirements.
+1. Use a root manager supported by the chosen framework. Vector's [README](https://github.com/JingMatrix/Vector#compatibility) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 calls for a recent Magisk or KernelSU installation with a working Zygisk environment (for example [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) ⭐ 2,673 | 🐛 11 | 🌐 C++ | 📅 2026-11-10). KernelSU needs a separately installed compatible provider; root alone is insufficient. Use one provider at a time and follow its requirements.
 2. Complete the [universal preparation checklist](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/rooting-guides/index.md) and have a module-disable/recovery plan.
 3. Check Android support in the chosen release. At review on **2026-11-26**, Vector's README lists **Android 8.1–17 Beta** and the legacy LSPosed README lists **8.1–14**. These upstream ranges do not guarantee compatibility with every vendor ROM or module.
 4. Verify the module API against the table below and its author's requirements.
@@ -8834,9 +8834,9 @@ Use upstream release notes and issue reports for the exact ROM and build. Brand-
 | Module API             | Verified upstream information                                                                                                                                   | What to check before installing                                                                     |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | Legacy Xposed API      | Both project READMEs describe legacy Xposed support                                                                                                             | Module's Android/ROM requirements and scope; legacy Xposed is not libxposed API 100                 |
-| libxposed API 100      | [Vector v2.1 notes](https://github.com/JingMatrix/Vector/releases/tag/v2.1) ⭐ 13,368 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 identify v2.0 as the API 100 line   | Author's required build; do not downgrade blindly for an old module                                 |
-| libxposed API 101      | [Vector v2.1](https://github.com/JingMatrix/Vector/releases/tag/v2.1) ⭐ 13,368 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 migrated to API 101 with breaking changes | Exact framework release required by the module; newer APIs do not establish backwards compatibility |
-| libxposed API 102      | [Vector v2.2](https://github.com/JingMatrix/Vector/releases/tag/v2.2) ⭐ 13,368 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 introduced API 102                        | Module's API target and release requirements; do not infer support for other API generations        |
+| libxposed API 100      | [Vector v2.1 notes](https://github.com/JingMatrix/Vector/releases/tag/v2.1) ⭐ 13,378 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 identify v2.0 as the API 100 line   | Author's required build; do not downgrade blindly for an old module                                 |
+| libxposed API 101      | [Vector v2.1](https://github.com/JingMatrix/Vector/releases/tag/v2.1) ⭐ 13,378 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 migrated to API 101 with breaking changes | Exact framework release required by the module; newer APIs do not establish backwards compatibility |
+| libxposed API 102      | [Vector v2.2](https://github.com/JingMatrix/Vector/releases/tag/v2.2) ⭐ 13,378 \| 🐛 89 \| 🌐 Kotlin \| 📅 2026-11-24 introduced API 102                        | Module's API target and release requirements; do not infer support for other API generations        |
 | Experimental / CI APIs | Vector's README ties CI support to the module/service API submodule commits in that build                                                                       | Exact commits and module build; CI features are not a stable-release guarantee                      |
 
 API information was checked on **2026-11-26**. When changing this table, check the tagged release notes and API submodule revisions together; do not infer API support in the legacy LSPosed distribution from Vector's version numbers.
@@ -8847,23 +8847,23 @@ API information was checked on **2026-11-26**. When changing this table, check t
 
 ### Method 1: Vector with Magisk {#method-1-magisk-manager-installation-recommended}
 
-1. Download the **system-module ZIP** from [Vector stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24. Read its release notes before updating. For example, v2.2 requires removing a separately installed v2.1 manager before upgrading; its parasitic manager needs no such removal.
+1. Download the **system-module ZIP** from [Vector stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24. Read its release notes before updating. For example, v2.2 requires removing a separately installed v2.1 manager before upgrading; its parasitic manager needs no such removal.
 2. Establish a working Zygisk environment using Magisk's built-in implementation or a provider supported by Vector. Follow the provider's instructions and disable conflicting providers. Reboot and verify it is active.
 3. In Magisk, open **Modules > Install from storage**, select the ZIP and review the installer result.
 4. Reboot, open the framework manager from its system notification and confirm that the framework is active before enabling modules.
 
-For debugging only, use the separate [master CI channel](https://github.com/JingMatrix/Vector/actions/workflows/core.yml?query=branch%3Amaster) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24. GitHub requires login to download artifacts. Follow upstream artifact instructions, use the matching manager, and do not install arbitrary PR artifacts.
+For debugging only, use the separate [master CI channel](https://github.com/JingMatrix/Vector/actions/workflows/core.yml?query=branch%3Amaster) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24. GitHub requires login to download artifacts. Follow upstream artifact instructions, use the matching manager, and do not install arbitrary PR artifacts.
 
 ### Method 2: Vector with KernelSU {#method-2-kernelsu-installation}
 
-1. Download the Vector system-module ZIP from [stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24, not a legacy LSPosed ZIP.
+1. Download the Vector system-module ZIP from [stable releases](https://github.com/JingMatrix/Vector/releases) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24, not a legacy LSPosed ZIP.
 2. Verify a working KernelSU installation and the module support required by your selected variant.
 3. Install a Vector-compatible Zygisk provider through the manager, following that provider's instructions. Reboot and verify it is active.
 4. Install through **KernelSU Manager > Modules**, then reboot and open Vector from its system notification. Verify activation before adding modules.
 
 ### Method 3: Legacy LSPosed with Magisk
 
-1. Check the [legacy README](https://github.com/LSPosed/LSPosed#install) ⭐ 25,699 | 🐛 5 | 🌐 Java | 📅 2026-10-14 and the chosen [GitHub release](https://github.com/LSPosed/LSPosed/releases) ⭐ 25,699 | 🐛 5 | 🌐 Java | 📅 2026-10-14 for Android and Magisk requirements. This is not the Vector installation path.
+1. Check the [legacy README](https://github.com/LSPosed/LSPosed#install) ⭐ 25,718 | 🐛 5 | 🌐 Java | 📅 2026-10-14 and the chosen [GitHub release](https://github.com/LSPosed/LSPosed/releases) ⭐ 25,718 | 🐛 5 | 🌐 Java | 📅 2026-10-14 for Android and Magisk requirements. This is not the Vector installation path.
 2. For the Zygisk distribution, enable Magisk Zygisk and reboot. Download the release's **Zygisk ZIP**, not the Riru flavor. Riru is a separate legacy setup and is not covered here.
 3. Remove any other ART hooking framework using its documented uninstall process before installing this one; reboot between changes.
 4. Install the ZIP through **Magisk > Modules > Install from storage**, reboot and open LSPosed from its notification. Use only the manager belonging to that release.
@@ -8916,7 +8916,7 @@ Disable hooked modules first. Remove the framework through the same root manager
 
 ## Next Steps
 
-* [Vector upstream support](https://github.com/JingMatrix/Vector#support-and-contribution) ⭐ 13,368 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 - debugging and issue-report requirements.
+* [Vector upstream support](https://github.com/JingMatrix/Vector#support-and-contribution) ⭐ 13,378 | 🐛 89 | 🌐 Kotlin | 📅 2026-11-24 - debugging and issue-report requirements.
 * [Module catalog](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/apps-and-modules) - select modules for the installed framework and ROM.
 * [Troubleshooting](https://github.com/awesome-android-root/awesome-android-root/blob/HEAD/docs/troubleshooting.md) - shared app compatibility and recovery guidance.
 
@@ -8997,8 +8997,8 @@ Run `ksu_susfs` with no arguments in a root shell for the full command list. Mos
 
 Two community modules ship the tool plus curated rule sets, so you get sensible defaults instead of an empty rule table:
 
-* **[SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,810 | 🐛 4 | 🌐 HTML | 📅 2026-11-22** - the well established option. Ships `ksu_susfs`, a config file and a WebUI, hides the usual suspects (root app folders, recovery folders, `/data/local/tmp` entries, `Android/data`, `Android/media`, `Android/obb`), and includes optional kernel string spoofing.
-* **[BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 455 | 🐛 5 | 🌐 HTML | 📅 2026-11-25** - a hardening-focused alternative. Beyond hiding it also hides traces left by custom kernels, font and Zygisk modules' map entries, and spoofs selected system properties, with settings surfaced in the Manager.
+* **[SUSFS for KernelSU](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,814 | 🐛 4 | 🌐 HTML | 📅 2026-11-22** - the well established option. Ships `ksu_susfs`, a config file and a WebUI, hides the usual suspects (root app folders, recovery folders, `/data/local/tmp` entries, `Android/data`, `Android/media`, `Android/obb`), and includes optional kernel string spoofing.
+* **[BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 456 | 🐛 5 | 🌐 HTML | 📅 2026-11-29** - a hardening-focused alternative. Beyond hiding it also hides traces left by custom kernels, font and Zygisk modules' map entries, and spoofs selected system properties, with settings surfaced in the Manager.
 
 > \[!WARNING]
 > Both modules apply aggressive hiding by default. Hiding a path also hides it from your own file managers and backup apps, which is the most common source of "my storage looks empty" reports. Start with the defaults, then add rules one at a time.
@@ -9056,7 +9056,7 @@ These files participate in GKI ABI/export protection. Before modifying them, ver
 
 The newest route, and the reason SUSFS no longer forces a kernel rebuild on GKI devices. A loadable SUSFS module, commonly named `susfs_guard_lkm`, is loaded into a stock or lightly modified GKI kernel through `ksud insmod`, with the loader filling in symbol addresses from `kallsyms` at load time.
 
-* **Other variants** The kernel modules themselves are published by [susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) ⭐ 458 | 🐛 9 | 🌐 C | 📅 2026-11-28.
+* **Other variants** The kernel modules themselves are published by [susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) ⭐ 462 | 🐛 6 | 🌐 C | 📅 2026-11-29.
 * **KernelSU-Next** ships prebuilt SUSFS kernel modules for each KMI and manages them itself:
   ```bash
   ksud susfs load            # load for the detected KMI
@@ -9129,14 +9129,14 @@ Recovery basics live in the [KernelSU Guide](https://github.com/awesome-android-
 | Resource                                       | Link                                                                                                                               |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | SUSFS patches and tool (upstream)              | [gitlab.com/simonpunk/susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu)                                                           |
-| SUSFS for KernelSU (module)                    | [github.com/sidex15/susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,810 \| 🐛 4 \| 🌐 HTML \| 📅 2026-11-22     |
-| BRENE                                          | [github.com/rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 455 \| 🐛 5 \| 🌐 HTML \| 📅 2026-11-25                   |
-| SUSFS LKM source                               | [github.com/inforcqb/susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) ⭐ 458 \| 🐛 9 \| 🌐 C \| 📅 2026-11-28              |
-| KernelSU-Next (SUSFS kernel module management) | [github.com/KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,013 \| 🐛 29 \| 🌐 C \| 📅 2026-11-28 |
+| SUSFS for KernelSU (module)                    | [github.com/sidex15/susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module) ⭐ 2,814 \| 🐛 4 \| 🌐 HTML \| 📅 2026-11-22     |
+| BRENE                                          | [github.com/rrr333nnn333/BRENE](https://github.com/rrr333nnn333/BRENE) ⭐ 456 \| 🐛 5 \| 🌐 HTML \| 📅 2026-11-29                   |
+| SUSFS LKM source                               | [github.com/inforcqb/susfs4ksu-lkm](https://github.com/inforcqb/susfs4ksu-lkm) ⭐ 462 \| 🐛 6 \| 🌐 C \| 📅 2026-11-29              |
+| KernelSU-Next (SUSFS kernel module management) | [github.com/KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) ⭐ 5,026 \| 🐛 31 \| 🌐 C \| 📅 2026-11-29 |
 | Build a KernelSU kernel                        | [kernelsu.org/guide/how-to-build.html](https://kernelsu.org/guide/how-to-build.html)                                               |
 
 **Getting help:** include your device model, kernel release (`adb shell uname -r`), root variant, the output of `ksu_susfs show version` and `show enabled_features`, the userspace module you installed, and whether SUSFS came from the kernel or a loadable module.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
